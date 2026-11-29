@@ -1,9 +1,35 @@
--- Azeroth After Dark news edition 2026-11-28. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-11-29. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1795870870,
-  edition = "2026-11-28",
+  generated = 1795959439,
+  edition = "2026-11-29",
   stories = {
+    {
+      id = "s120aa01eef",
+      time = 1795880634,
+      category = "News",
+      headline = "Dire Maul Tribute chest now loses loot when you reset bosses",
+      dek = "Running DMT tonight? Resetting a guard or leaving the Captain at his post can cost you a blue item from the chest.",
+      body = { "The Dire Maul Tribute run works a little differently in Forever. Wowhead's testing suggests the Gordok Tribute chest now starts with three blue items and loses one for each penalty during the run, never dropping below one. Blizzard hasn't confirmed any of this, so treat it as early data from player testing.", "The suspected penalties: resetting any guard, Captain Kromcrush or King Gordok, and finishing without talking to the Captain to send him off his post. That means the old trick of having someone pull the Captain, die and let him reset now likely costs you loot.", "For a full chest, get past Kromcrush with a Gordok Ogre Suit, an invisibility potion or a stealth potion. There's also a handy wrinkle: the Captain turns friendly once the King dies, and dismissing him then, before the chest spawns, still counted as a full run in testing. Whether that stays is anyone's guess." },
+      bullets = { "Chest starts at three blue items, minus one per penalty, with a floor of one.", "Penalty: resetting a guard, Captain Kromcrush or King Gordok.", "Penalty: never talking to the Captain to remove him from his post.", "Trapping Guard Slip'kik had no effect on loot in testing." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s120aa01eef-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s120aa01eef-2",
+          credit = "Wowhead",
+          caption = "Captain After King",
+        },
+      },
+    },
     {
       id = "sbb46915839",
       time = 1795795082,
@@ -415,44 +441,6 @@ AzerothAfterDarkNews = {
           file = "news\\s9df48846fd-2",
           credit = "Wowhead",
           caption = "Altairus in the Vortex Pinnalcle dungeon",
-        },
-      },
-    },
-    {
-      id = "s3402ff0c44",
-      time = 1795609675,
-      category = "News",
-      headline = "New motion comic Al'Aketh Rising follows a Skyborne constable",
-      dek = "Blizzard's latest Forever comic adds story to the Skyborne and Zephras Isle, worth a watch before your next session.",
-      body = { "Blizzard has released a new World of Warcraft: Forever motion comic called Al'Aketh Rising, and this one belongs to the Skyborne. It follows Constable Aonda, who heads into a remote settlement while chasing down some thieves.", "What she finds is a village held under tight control: guarded prisoners, unsettlingly cheerful strangers and a quiet that hides something worse. Aonda plays along to get closer to the truth and ends up tangled in hidden agendas and fanatical devotion.", "Sam Slade reads Aonda, Robert Brooks wrote it, Stefano Porcu did the art and cover, Mauro Gulma the colors and AndWorld Design the letters. You can find it on the official World of Warcraft news site." },
-      bullets = { "Follows Skyborne Constable Aonda on Zephras Isle.", "Written by Robert Brooks, read by Sam Slade.", "Art and cover by Stefano Porcu, colors by Mauro Gulma." },
-      sources = {
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24317680",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383980/watch-alaketh-rising-new-motion-comic-for-wow-forever",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/new-skyborne-centric-wow-forever-motion-comic-alaketh-rising/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s3402ff0c44-1",
-          credit = "Blizzard",
-        },
-        {
-          file = "news\\s3402ff0c44-2",
-          credit = "Blizzard",
-          caption = "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”",
-        },
-        {
-          file = "news\\s3402ff0c44-3",
-          credit = "Wowhead",
         },
       },
     },
