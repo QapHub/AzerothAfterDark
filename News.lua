@@ -1,9 +1,194 @@
--- Azeroth After Dark news edition 2026-11-29. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-01. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1795959439,
-  edition = "2026-11-29",
+  generated = 1796131194,
+  edition = "2026-12-01",
   stories = {
+    {
+      id = "sfd4ad8c98a",
+      time = 1796079111,
+      category = "Community",
+      headline = "Forever is up for the Players' Voice award at The Game Awards",
+      dek = "Round 1 fan voting closes December 1 at 6:00 PM GMT, so tonight is your last chance to push Forever into the top 10.",
+      body = { "WoW: Forever missed out on a Best Ongoing Game nomination, which annoyed plenty of players given its huge launch. But it did land a spot in the Players' Voice Award, the one category decided entirely by fan votes.", "Voting runs in three rounds. Round 1 trims 30 contenders down to 10, and it ends December 1 at 6:00 PM GMT. The field is stacked, with names like Grand Theft Auto VI, Modern Warfare 4, Fortnite and Arc Raiders in the mix." },
+      bullets = { "Category: Players' Voice Award, decided by fan votes.", "Round 1 cuts 30 games to 10 and ends December 1, 6:00 PM GMT.", "Forever was not nominated for Best Ongoing Game." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards",
+        },
+      },
+      images = {
+        {
+          file = "news\\sfd4ad8c98a-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sfd4ad8c98a-2",
+          credit = "Wowhead",
+          caption = "Best Ongoing Game Nominees",
+        },
+        {
+          file = "news\\sfd4ad8c98a-3",
+          credit = "Wowhead",
+          caption = "Players' Voice Award",
+        },
+      },
+    },
+    {
+      id = "scf27f11da0",
+      time = 1796069272,
+      category = "News",
+      headline = "Reagent Economy Legacy talent switches off when you die",
+      dek = "If your Rebirth or raid buffs suddenly want reagents after a death, log out and back in to get Reagent Economy working again.",
+      body = { "Reagent Economy is one of the most popular Legacy talents, letting you skip reagents for things like Mage portals, Gift of the Wild and Rebirth. It sits in the Resourcefulness tree behind 10 points, including 2 in The Quick and the Dead.", "The catch: it is still bugged and stops working after you die. Wowhead showed a Druid unable to cast Rebirth after a death in Burning Steppes. Logging out and back in turns it back on, which is a pain after every raid wipe until Blizzard fixes it." },
+      bullets = { "Bug: Reagent Economy deactivates on death.", "Workaround: log out and log back in.", "Raiders may need to relog after wipes to rebuff without reagents." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384014/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\scf27f11da0-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\scf27f11da0-2",
+          credit = "Wowhead",
+          caption = "Reagent Economy Bugged",
+        },
+      },
+    },
+    {
+      id = "sdfaf4b380f",
+      time = 1796067054,
+      category = "Guides",
+      headline = "Three easy gold farms for Forever characters under level 30",
+      dek = "Spiders, gnolls and condors in Hillsbrad, Wetlands and Redridge can fund your leveling without gear or a level 60.",
+      body = { "Short on coin while leveling? Icy Veins picked three low-level farms. Forest Moss Creepers in Hillsbrad Foothills (level 20-21) drop spider meat, legs, silk and Spider Palps that vendor for over 3 silver.", "Mosshide Gnolls near Thelgen Rock in the Wetlands are a steady source of Wool Cloth. Dire Condors in Redridge drop Tough Condor Meat that sells well, though quest traffic means competition. Check Auction House prices before you settle in." },
+      bullets = { "Hillsbrad: Forest Moss Creepers around 53.6, 66.4 for spider mats.", "Wetlands: Mosshide Gnolls near Thelgen Rock (57.5, 73.5) for Wool Cloth.", "Redridge: Dire Condors around 41.5, 34.5 for Tough Condor Meat." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/broke-before-level-30-try-these-easy-gold-farms-in-wow-forever/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sdfaf4b380f-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sdfaf4b380f-2",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sdfaf4b380f-3",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s9ba50e6249",
+      time = 1796064575,
+      category = "Guides",
+      headline = "Winterspring Runecloth farm: Anguished Highborne at Lake Kel'Theril",
+      dek = "Level 55 or so? These ghosts near Everlook drop steady Runecloth and the only Icy Chill enchant formula in Forever.",
+      body = { "Anguished Highborne at Lake Kel'Theril in Winterspring, around 50.3, 42.7, are a strong Runecloth source. They are level 55-56 and share respawns with nearby Suffering Highborne, so kill both on a loop to keep mobs up.", "They are also the only Forever mobs that drop Formula: Enchant Weapon - Icy Chill, at a low rate. If the lake is crowded, the Winterfall furbolgs east of Everlook drop Runecloth too, plus Winterfall Firewater for the Auction House." },
+      bullets = { "Runecloth drops in stacks of 1-2 from the Highborne.", "Icy Chill formula drop rate is about 2.2 percent.", "Backup spot: Winterfall Village east of Everlook." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/this-runecloth-farm-can-make-you-easy-gold-in-wow-forever/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s9ba50e6249-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s45a0bd5525",
+      time = 1796062730,
+      category = "News",
+      headline = "WoW: Forever PTR appears in the Battle.net launcher",
+      dek = "The Forever Beta entry is gone and a PTR option has replaced it, a sign the next content update could be testable soon.",
+      body = { "The Battle.net launcher now lists a WoW: Forever PTR in place of the old Forever Beta. The PTR servers themselves have not been updated yet, so there is nothing new to play on just yet.", "The new raids arrive December 9, and Blizzard's roadmap points to updates every four months, with the next release planned for Spring 2027. Per the MrGM interview, the PTR is meant mainly for stability, raids likely won't be tested there, and some questlines may stay hidden." },
+      bullets = { "Forever Beta removed from the launcher, Forever PTR added.", "PTR servers have not been updated yet.", "Raids likely won't be tested on the PTR." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384019/wow-forever-ptr-added-to-battle-net-launcher",
+        },
+      },
+      images = {
+        {
+          file = "news\\s45a0bd5525-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s45a0bd5525-2",
+          credit = "Wowhead",
+          caption = "WoW Forever Roadmap",
+        },
+        {
+          file = "news\\s45a0bd5525-3",
+          credit = "Wowhead",
+          caption = "Forever PTR",
+        },
+      },
+    },
+    {
+      id = "s08a8e60fed",
+      time = 1796048188,
+      category = "Guides",
+      headline = "Bartering Legacy talent cuts vendor and Black Market prices 10%",
+      dek = "Planning a big purchase? One Professions-tree Legacy talent quietly takes 10 percent off, even at the Black Market Auction House.",
+      body = { "Bartering, in the Legacy System's Professions tree, lowers the gold cost of vendor purchases by 10 percent. A Reddit player found it also applies on the Black Market Auction House.", "It is easy to skip when you are pouring Legacy Points into leveling perks, but if you have points to spare and big spending ahead, it can pay for itself." },
+      bullets = { "Bartering: 10 percent off vendor purchases.", "The discount also works at the Black Market Auction House.", "Found in the account-wide Legacy System's Professions tree." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s08a8e60fed-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s2eb96f3505",
+      time = 1796045968,
+      category = "Community",
+      headline = "A fan built Sodapoppin a nine-Warlock summoning network",
+      dek = "While Blizzard keeps Summoning Stones off the table, one streamer gets free summons across both continents from a devoted fan.",
+      body = { "Blizzard has repeatedly said it is wary of anything that makes Forever's world feel smaller, which keeps the Summoning Stone debate alive. One fan found a workaround for a single lucky player.", "Streamer Sodapoppin has nine Warlocks parked across Kalimdor and the Eastern Kingdoms, all set up by one enthusiastic fan to summon him wherever he needs to go. Nothing stops players from offering summons, but most of us are still stuck with flight paths and Hearthstone cooldowns." },
+      bullets = {},
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/who-needs-summoning-stones-wow-forever-streamer-has-a-warlock-army/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s2eb96f3505-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s2eb96f3505-2",
+          credit = "Icy Veins",
+          caption = "Source: X",
+        },
+      },
+    },
     {
       id = "s120aa01eef",
       time = 1795880634,
@@ -143,6 +328,10 @@ AzerothAfterDarkNews = {
           name = "Wowhead",
           url = "https://www.wowhead.com/news=383988/players-can-once-again-use-night-watchmans-torch-while-mounted-in-wow-forever",
         },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/balance-druid-rework-class-fixes-profession-tweaks-wow-forever-weekly-hotfix-summary-november-23-30/",
+        },
       },
       images = {
         {
@@ -239,208 +428,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\s05e4df4655-2",
           credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sf4b4df3256",
-      time = 1795634404,
-      category = "Guides",
-      headline = "New Winterspring quest gives potions for a safer run to Hyjal",
-      dek = "Shrouding potions from an Everlook quest shrink mob aggro range, making the Darkwhisper Gorge elites much easier to slip past.",
-      body = { "Mount Hyjal opens for questing at level 57, but the only way in is through Darkwhisper Gorge and its nasty demon elites. A new Forever quest makes the trip far less painful.", "In Everlook, the alchemy supplier Evie Whirlbrew offers Shroud of the Winter Wilds. Bring her 5 Chillwind Chimaera Fur and 5 Winterspring Owl Feathers. The first turn-in gives three Potions of Winterspring Shrouding, and repeats give one each.", "Each potion cuts creature aggro range in Winterspring for 10 minutes. It is not invisibility, so do not brush past mobs in melee range, dismiss your pet since it gets no benefit, and remember it ends if you leave the zone." },
-      bullets = { "Quest: Shroud of the Winter Wilds from Evie Whirlbrew in Everlook.", "Needs 5 Chillwind Chimaera Fur and 5 Winterspring Owl Feathers.", "Potion lasts 10 minutes and only works in Winterspring; pets are not covered." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/this-quest-makes-the-run-to-mount-hyjal-in-wow-forever-much-easier/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sf4b4df3256-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sf4b4df3256-2",
-          credit = "Icy Veins",
-          caption = "Evie Whirlbrew in Everlook.",
-        },
-        {
-          file = "news\\sf4b4df3256-3",
-          credit = "Icy Veins",
-          caption = "An approximate route from Darkwhisper Gorge to Hyjal.",
-        },
-      },
-    },
-    {
-      id = "s673bf873ee",
-      time = 1795634040,
-      category = "Hotfixes",
-      headline = "Balance Druid rework is live: Moonkin Form gains 10% spell damage",
-      dek = "Balance Druids get new talents and a damage boost, and anyone with 3 or more points in Improved Starfire gets their talents reset.",
-      body = { "Moonkins, check your talent tree before you pull anything. Blizzard has reworked the Balance tree in WoW: Forever, renaming talents, adding new ones and making Starfire viable without sinking so many points into it.", "The big feel-good change is that Moonkin Form now raises Arcane and Nature damage by 10%. Wrath also picks up extra crit chance through Eclipse, and Moonfury has been swapped out for Dreamstate, which makes Innervate stronger when you cast it on someone else.", "Improved Starfire now costs 2 points instead of 5. If you had 3 or more in it, your talents have been reset and refunded, so log in and respec. Blizzard says the goal is to leave Balance with spare points for utility." },
-      bullets = { "Druid, Balance: Moonkin Form now increases Arcane and Nature damage by 10%.", "Druid, Balance: Improved Wrath becomes Starlight Wrath and also shortens Starfire's cast time.", "Druid, Balance: Improved Moonfire becomes Moon and Stars, adding pushback protection for Starfire.", "Druid, Balance: Improved Starfire is now 2 points; 3 or more spent means a full talent reset.", "Druid, Balance: Eclipse also adds 7/13/20% crit chance to Wrath at all times.", "Druid, Balance: Moonfury is replaced by Dreamstate, boosting Innervate cast on others.", "Druid, Balance: Genesis now boosts Hurricane damage and Tranquility healing as intended.", "Druid: Hurricane now lands its final hit." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/forever-balance-druid-talent-changes-and-tuning/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383992/balance-druid-talent-changes-now-live-buffs-to-moonkin-form",
-        },
-      },
-      images = {
-        {
-          file = "news\\s673bf873ee-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s673bf873ee-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s9e7186eb0c",
-      time = 1795631228,
-      category = "Guides",
-      headline = "Full Chain of the Scarlet Crusade set hides a self-resurrect",
-      dek = "Wear all six Scarlet pieces and players say you can get back up after dying, even outside dungeons and in PvP.",
-      body = { "The Chain of the Scarlet Crusade set from Scarlet Monastery was already a strong pick, and most pieces are bind-on-equip, so you can buy them on the Auction House. Players have now found a bonus the tooltip does not list.", "With all six pieces on, death can bring up a Scarlet Guardian resurrection prompt. Accepting it revives you at roughly 5 to 10% health, complete with the familiar Monastery voice line.", "Reports differ on the details. Some say it works every 9 minutes, others once per instance, and some players say it fires less often than expected, especially in PvP. It reportedly works in the open world, dungeons, raids and battlegrounds." },
-      bullets = { "Pieces: Gauntlets, Chestpiece, Belt, Leggings, Boots and Wristguards.", "Hidden 6-piece effect: self-resurrect prompt at about 5 to 10% health.", "Cooldown is unconfirmed; reports range from 9 minutes to once per instance." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/the-scarlet-monastery-chain-of-the-scarlet-crusade-set-has-a-hidden-set-bonus/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s9e7186eb0c-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s9e7186eb0c-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s9e7186eb0c-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sc0a99aa835",
-      time = 1795631046,
-      category = "News",
-      headline = "Celebration Pass: a full year of WoW game time for $120 until Dec 7",
-      dek = "A launch thank-you deal knocks the yearly sub down to $120 or 99 euros, good for Forever, Classic and modern WoW, one per account.",
-      body = { "To mark Forever's launch, Blizzard is selling 365 days of WoW game time at a discount called the WoW Celebration Pass. It costs $120 in the US or 99 euros, and you can stack it on top of time you already have.", "The pass covers WoW: Forever, Classic and modern WoW up to content before the Midnight expansion. Wowhead puts the savings at roughly 23% compared with paying $12.99 a month.", "It is limited to one purchase per account and runs through December 7, 2026." },
-      bullets = { "Price: $120 or 99 euros for 365 days of game time.", "Covers Forever, Classic and modern WoW before Midnight.", "One per account, available through December 7, 2026." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/limited-time-yearly-subscription-discount-wow-forever-celebration-pass/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383991/new-limited-time-shop-offer-buy-365-days-of-game-time-for-120-usd",
-        },
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315646",
-        },
-      },
-      images = {
-        {
-          file = "news\\sc0a99aa835-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sc0a99aa835-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sc0a99aa835-3",
-          credit = "Blizzard",
-        },
-      },
-    },
-    {
-      id = "sa2ec75bd4f",
-      time = 1795629306,
-      category = "Guides",
-      headline = "Season of Discovery Tanaris questline brings a 16-slot bag to all",
-      dek = "Once a Warrior-only chain, this quest series now lets any class earn the 16-slot Red Bag, though it lowers Stealth.",
-      body = { "A questline from Season of Discovery has landed in WoW: Forever, and unlike the original it is open to every class. The prize worth chasing is the Red Bag, a 16-slot bag, with extras like Sun Shades along the way.", "Start at the Half-Buried Mech on the southern coast of Tanaris, around 59.2, 91.5, for Beach Bot. Drink the swim speed potion it gives you and swim toward the lighthouse to find Sebastian Jurgens. Next comes Frosty Favors, sending you to Nami in Everlook, who gives Red Bag Blues.", "The bag sits on a table at a Burning Steppes camp around 53.0, 24.8. One warning for Rogues and Druids: the Red Bag lowers your effective Stealth." },
-      bullets = { "Start: Half-Buried Mech in southern Tanaris, around 59.2, 91.5.", "Chain: Beach Bot, Mechanical Romance, Frosty Favors, Red Bag Blues.", "Red Bag reduces effective Stealth for Rogues and Druids." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-adds-a-new-tanaris-quest-with-a-16-slot-bag-reward/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sa2ec75bd4f-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sa2ec75bd4f-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sa2ec75bd4f-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s4b78f36d96",
-      time = 1795622906,
-      category = "Hotfixes",
-      headline = "Revelation enchant nerfed: channeled AoE no longer crits all the way",
-      dek = "Mages, Warlocks and Druids lose a huge AoE trick, since the Revelation proc now covers only one tick of Blizzard or Hurricane.",
-      body = { "The Revelation weapon enchant, bought with Merchant's Favor from the Azeroth Commerce Authority or Durator Supply and Logistics, had a quirk that casters loved. Its guaranteed crit proc applied to an entire channeled spell, so Blizzard, Hellfire and Hurricane could crit on every tick.", "A recent hotfix ended that quietly. The proc is now used up on the first tick of a channeled AoE spell, which cuts the potential damage a lot.", "Wowhead points out that solo Mage dungeon farms are a bit slower as a result. If you were saving up Favor for this enchant purely for AoE, it is worth a rethink." },
-      bullets = { "Revelation's proc is now consumed by the first tick of channeled AoE spells.", "Hits Mage Blizzard, Warlock Hellfire and Druid Hurricane hardest." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383986/revelation-enchant-nerfed-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s4b78f36d96-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s9df48846fd",
-      time = 1795618800,
-      category = "Community",
-      headline = "Dawn Waker secret hunt leads to Altairus, a Cataclysm dragon",
-      dek = "The sleeping dragon on Zephras Isle seems to be a step in Forever's first big secret, not a boss you are meant to kill.",
-      body = { "Secret hunters chasing the Dawn Waker puzzle have tracked it to Zephras Isle and a sleeping dragon that veterans know well: Altairus from Cataclysm's Vortex Pinnacle.", "Members of the WoW Secret Finding Discord found that once you have the Ancient Hilt, Altairus needs to breathe on it. The trail stops after that for now, and it has been a little over a week since the last major breakthrough.", "With the Skyborne story tied to Al'Akir and the air elementals, players are wondering whether more of the Throne of the Four Winds cast will show up. If you like puzzles, the Discord hunt is still open." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383812/dawn-waker-secret-brings-players-to-a-cataclysm-boss-cameo-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s9df48846fd-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s9df48846fd-2",
-          credit = "Wowhead",
-          caption = "Altairus in the Vortex Pinnalcle dungeon",
         },
       },
     },
