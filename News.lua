@@ -1,9 +1,182 @@
--- Azeroth After Dark news edition 2026-12-01. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-02. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1796131194,
-  edition = "2026-12-01",
+  generated = 1796216540,
+  edition = "2026-12-02",
   stories = {
+    {
+      id = "s378696d71a",
+      time = 1796164088,
+      category = "Hotfixes",
+      headline = "Hotfixes: Stamina worth 15 health, but mobs now hit 20% harder",
+      dek = "You're about 25% beefier tonight, but outdoor mobs and 50+ dungeons hit harder too, so rethink those big pulls.",
+      body = { "Blizzard's December 1 hotfixes shake up the basic math of Forever. Every point of Stamina above 20 now grants 15 health instead of 10, and bandages, food and healing potions all heal 25% more. Drinks restore 25% more mana as well.", "Blizzard says a typical leveling character gains about 25% health, and a level 60 in dungeon or Honor gear should see roughly 35%. The other side of the coin: outdoor enemies now deal 20% more damage, and enemies in level 50+ dungeons deal 10% more. Lower-level dungeons were left alone.", "The health change is also aimed at PvP, where burst damage was ending fights too quickly, and Blizzard says more PvP tuning is likely. On top of that comes a long list of class fixes, several rare bosses that now respawn properly after resets, and a handful of item, profession and quest repairs." },
+      bullets = { "Stamina: each point above 20 now gives 15 health, up from 10.", "Consumables: bandages, food and healing potions heal 25% more; drinks restore 25% more mana.", "World: all outdoor enemies deal 20% more damage.", "Dungeons: enemies in level 50+ dungeons deal 10% more damage; lower-level dungeons unchanged.", "Mage: Fingers of Frost now rolls once per Blizzard wave instead of once per target hit.", "Mage: Arcane Frostfire Bolt no longer gets double the benefit from Arcane Blast stacks.", "Mage: Frigid Power is now a Magic effect and can be dispelled.", "Shaman: Windfury Totem now properly grants its attack power bonus.", "Rogue: Sap no longer has a chance to raise your weapon skill.", "Dungeons: Immol'thar, Tsu'zee, Rattlegore, Timmy the Cruel and Ramstein now respawn after resets.", "Items: Don Rodrigo's Band is no longer class restricted, but can't be worn alongside Don Julio's Band.", "Undead: Touch of the Grave no longer triggers on targets in breakable crowd control or roots." },
+      sources = {
+        {
+          name = "Blizzard",
+          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/big-hp-buffs-for-everyone-enemy-damage-increased-class-fixes-wow-forever-hotfixes-december-1st/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s378696d71a-1",
+          credit = "Blizzard",
+        },
+        {
+          file = "news\\s378696d71a-2",
+          credit = "Blizzard",
+          caption = "WoW: Forever Hotfixes - December 1, 2026",
+        },
+        {
+          file = "news\\s378696d71a-3",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s027c3ce05c",
+      time = 1796149252,
+      category = "News",
+      headline = "Raid teaser: Barrow Deeps has 8 bosses, Onyxia returns unchanged",
+      dek = "Blizzard's raid video lays out Forever's first three raids, including a reputation gate on the last part of Barrow Deeps.",
+      body = { "Blizzard has released a video previewing the first raids coming to WoW: Forever. The headliner is Barrow Deeps, a brand-new 10-player raid with eight bosses set in a prison.", "A huge locked door near the entrance leads to the final section, and it stays shut until you've beaten the first five bosses. Each boss drops a Fragment used to build the Broach of the Wardens, but you can only forge it once you have enough reputation with The Watchers, so some bosses may end up rep-locked.", "Alongside it, Hyjal Summit arrives as a new 20-player raid, and Onyxia's Lair returns as a 40-player raid. Blizzard's line is that Onyxia comes back just as players remember her, so no surprise changes there." },
+      bullets = { "Barrow Deeps: new 10-player raid with 8 bosses.", "Final section opens after the first 5 bosses; the Broach of the Wardens needs Watchers reputation.", "Hyjal Summit: new 20-player raid.", "Onyxia's Lair: returning 40-player raid with no changes." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
+        },
+      },
+      images = {
+        {
+          file = "news\\s027c3ce05c-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s0bc03be46e",
+      time = 1796144358,
+      category = "News",
+      headline = "Weekly 100-gold quest repeats Titan Relics for a second week",
+      dek = "The max-level gold weekly again sends you to Sunken Temple, Blackmaw Hold and Shaper's Terrace, which few groups are running.",
+      body = { "The weekly reset is in, and the max-level gold quest worth up to 100 gold is the same as last week: In Demand - Titan Relics. You'll need to clear Sunken Temple, Blackmaw Hold and Shaper's Terrace to finish it.", "That's a bit of a detour right now. Most level 60s are farming pre-raid gear ahead of next week's raids, and none of these three dungeons are part of the dungeon set questline, so groups may be scarce.", "If you weren't planning to run them, Wowhead suggests it may not be worth the trip. But if you're chasing the bonus Legacy Point for completing every higher-level dungeon, this is a handy week to knock them out." },
+      bullets = { "Quest: In Demand - Titan Relics, worth up to 100 gold.", "Requires Sunken Temple, Blackmaw Hold and Shaper's Terrace.", "Other known versions cover Blackrock, Dire Maul, and Stratholme plus Scholomance." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
+        },
+      },
+      images = {},
+    },
+    {
+      id = "s13fe322396",
+      time = 1796142819,
+      category = "Guides",
+      headline = "Felstriker: the rare UBRS dagger that turns every hit into a crit",
+      dek = "Rogues and Fury Warriors farming Rend Blackhand are after a 1.89% drop with a burst proc worth the grind.",
+      body = { "The Felstriker is the dagger every Rogue in Forever wants. It's an item level 63 epic one-hander for level 58 and up, with 54 to 101 damage at 1.70 speed.", "The stats are fine, but the real prize is its chance on hit effect: for 3 seconds, all your attacks are guaranteed to land and crit. That's a reliable burst window, which is why Fury Warriors chase it too.", "The catch is luck. Icy Veins puts the drop chance at 1.89% from Warchief Rend Blackhand in Upper Blackrock Spire, so pack some patience for those runs." },
+      bullets = { "Drops from Warchief Rend Blackhand in Upper Blackrock Spire.", "Drop chance listed at 1.89%.", "Proc: all attacks hit and crit for 3 seconds." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-get-their-hands-on-a-hidden-epic-dagger-with-guaranteed-critical-hits/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s13fe322396-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sbb549146f9",
+      time = 1796141814,
+      category = "Guides",
+      headline = "Savory Whimsyfin Delight turns you into an Orc for a full hour",
+      dek = "A Redridge cooking recipe gives you an Orc pirate or ninja look that lasts through combat, for some cheap late-night fun.",
+      body = { "Here's a silly one for the cooks. Savory Whimsyfin Delight transforms you into either an Orc pirate or an Orc ninja. In the beta it made you an Ogre or a Murloc, but that changed on October 1.", "The recipe is a rare random drop in Redridge Mountains and isn't bind on pickup, so you can also find it on the Auction House. You need 85 Cooking, plus one Whimsyfin from Redridge fishing pools and one Mild Spices from a vendor.", "The disguise lasts 60 minutes and survives combat. It only drops if you die, shapeshift or change forms. Eating a raw Whimsyfin instead works like a Deviate Fish, with a random buff or debuff." },
+      bullets = { "Recipe: rare drop in Redridge Mountains, tradeable.", "Needs 85 Cooking, 1 Whimsyfin and 1 Mild Spices.", "Lasts 60 minutes and persists through combat." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/savory-whimsyfin-delight-turns-you-into-an-orc-in-wow-forever-even-in-combat/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sbb549146f9-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sbb549146f9-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s4c0781a7b2",
+      time = 1796137200,
+      category = "Guides",
+      headline = "All known Forever biomes and the gear that gets stronger in them",
+      dek = "Biome-boosted trinkets are expected to matter in raids, so it's worth knowing which zones count as what.",
+      body = { "In WoW: Forever, some items, trinkets especially, get stronger depending on which biome you're standing in. Many players wrote it off as a leveling gimmick, but the official Forever podcast said biomes should be relevant in raids too.", "Wowhead has documented nine of the ten known biome types: Forest and Grassland, Marsh and Swamp, Wasteland, Desert, Snowy, Mountainous, Haunted, Underground, and Stronghold or City. The tenth, Volcanic, has too little data so far.", "Most biomes have two or three items tied to them, while Forest and Grassland already has more than 20. Biome details for the upcoming raids aren't known yet, and the guide will be updated as players discover more." },
+      bullets = { "10 biome types known; Volcanic still has little data.", "Examples: Tanaris is Desert, Duskwood is Haunted, Molten Core is Underground.", "Forest and Grassland has 20+ linked items; most others have 2 or 3." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
+        },
+      },
+      images = {
+        {
+          file = "news\\s4c0781a7b2-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s4c0781a7b2-2",
+          credit = "Wowhead",
+          caption = "Forest and Grassland Biome in WoW: Forever",
+        },
+        {
+          file = "news\\s4c0781a7b2-3",
+          credit = "Wowhead",
+          caption = "Marsh and Swamp Biome in WoW: Forever",
+        },
+      },
+    },
+    {
+      id = "sc601242289",
+      time = 1796133421,
+      category = "Guides",
+      headline = "Raids open December 9: a pre-raid checklist for Forever",
+      dek = "With a week to go, here's what to sort out now so you aren't the one holding up the raid on opening night.",
+      body = { "Forever's first raids, Onyxia's Lair, Hyjal Summit and Barrow Deeps, open on December 9. All three are for level 60 characters, so that's step one.", "Beyond that, Icy Veins suggests finishing your pre-raid gear, enchanting it, rereading recent class changes, saving gold for repairs and respecs, and clearing out bag space. Onyxia also needs an attunement: every raider must carry the Drakefire Amulet.", "For consumables, stock potions, flasks and elixirs, which now stack in Forever. Flasks persist through death but elixirs don't. Bring food, bandages, class reagents and fire resistance for Onyxia. Engineers can also make Repair Bots from a Deadmines blueprint dropped by Sneed." },
+      bullets = { "Reach level 60, finish pre-raid gear and enchant it.", "Onyxia: Drakefire Amulet must be in your bags to enter.", "Flasks and elixirs stack; only flasks persist through death.", "Bring fire resistance for Onyxia's Lair." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/gear-gold-and-consumables-your-ultimate-wow-forever-pre-raid-checklist/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sc601242289-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "sfd4ad8c98a",
       time = 1796079111,
@@ -232,201 +405,6 @@ AzerothAfterDarkNews = {
       images = {
         {
           file = "news\\sbb46915839-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s880a67fc92",
-      time = 1795789800,
-      category = "Guides",
-      headline = "Onyxia needs attunement: start the Drakefire Amulet before December 9",
-      dek = "Raids open December 9, and Onyxia's Lair is locked behind a long attunement chain, so starting tonight is the safe call.",
-      body = { "Forever's first raids open on December 9. Barrow Deeps and Hyjal Summit need no attunement, but Onyxia's Lair does: every player who wants in must earn the Drakefire Amulet first.", "Horde players can start at level 55 in the Badlands with the quest Blood and Thunder. Alliance players can start earlier, at level 48, by picking up Dragonkin Menace in the Burning Steppes.", "Both chains send you through several high-level dungeons and tough elite group quests, and both end at General Drakkisath in Upper Blackrock Spire, where you need the Blood of the Black Dragon Champion. It is not a one-evening job, so get moving now and don't be the one left outside the lair on raid night." },
-      bullets = { "Horde: start at level 55 in the Badlands with Blood and Thunder.", "Alliance: start at level 48 in the Burning Steppes with Dragonkin Menace.", "Both chains finish at General Drakkisath in Upper Blackrock Spire.", "Barrow Deeps and Hyjal Summit have no attunement." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/how-to-unlock-onyxias-lair-in-wow-forever-ready-for-december-9/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s880a67fc92-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s0ef96f7d11",
-      time = 1795749476,
-      category = "Guides",
-      headline = "Three rare Riverglades pets for Hunters: Ombassa, Trapclaw, Ghostmaw",
-      dek = "Three of Forever's most wanted Hunter pets live in Riverglades, and two of them are also quest kills, so expect company.",
-      body = { "Hunters, pack your Taming Rod energy for Riverglades. Icy Veins rounds up three rare pets there that players are chasing: Ombassa the cat, Trapclaw the crab and Ghostmaw the crocolisk. Ombassa and Ghostmaw are level 41-42 elites, while Trapclaw is a regular level 42 mob.", "Ombassa only shows up when you use the Tallstrider Call during the King of the Wild Plains quest, open to both factions, near 59.6, 53.6. Tame it before you turn the quest in. Kill it on the first summon and you lose solo access to it. Once tamed, it knows Dash Rank 2 and Faster Attack II.", "Trapclaw patrols underwater around 82.4, 53.5 with a reportedly long respawn, and the WANTED: Trapclaw quest sends other players after it too. Ghostmaw roams the middle river from Wheeler's Grange up to Rog'Mar, is also a WANTED target, and comes with Dismember Rank 3 and Bite Rank 6." },
-      bullets = { "Ombassa: level 41 elite cat, summoned via Tallstrider Call, 1.6-second attack speed.", "Trapclaw: level 42 crab, underwater at 82.4, 53.5, 2-second attack speed.", "Ghostmaw: level 42 elite crocolisk, patrols the middle river, 2-second attack speed.", "Trapclaw and Ghostmaw are both WANTED quest kills, so competition can be heavy." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-hunters-have-new-rare-pets-to-track-down-in-riverglades/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s0ef96f7d11-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s3fa82dfda4",
-      time = 1795746748,
-      category = "Guides",
-      headline = "Ironforge Greathammer and Axe of Orgrimmar: two early faction weapons",
-      dek = "Both factions can grab a strong early two-hander from a short quest chain that ends in a starter-zone dungeon.",
-      body = { "Looking for a big early weapon upgrade? Icy Veins points to two faction rewards in Forever: the Ironforge Greathammer for the Alliance and the Axe of Orgrimmar for the Horde. Both come from quest chains that are fairly easy to finish.", "Alliance players farm Dark Iron Dwarves and Spies at Ironband's Compound in Dun Morogh until the Dark Iron Map drops. That starts Underground Map, leading to Earthseer Farsen in Gol'Bolar Quarry and then Old Ironforge Incursion. Beat Durgen Dirgehammer in the Hall of Thanes and take his head to King Magni for the hammer.", "Horde players start Hidden Enemies with Thrall, farm Burning Blade cultists at Skull Rock in Durotar for the Lieutenant's Insignia, show it to Neeru Fireblade in the Cleft of Shadow, then report back. The final step sends you into Ragefire Chasm to defeat Bazzalan and Jergosh the Invoker before Thrall hands over the axe." },
-      bullets = { "Ironforge Greathammer: two-handed mace, 39-60 damage, chance on hit to deal 42 Fire damage.", "Axe of Orgrimmar: two-handed axe, 42-64 damage, +6 Stamina and +6 Spirit.", "Alliance chain ends in the Hall of Thanes dungeon beneath Old Ironforge.", "Horde chain ends in Ragefire Chasm." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/these-two-faction-based-weapons-are-worth-hunting-down-in-wow-forever/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s3fa82dfda4-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s3fa82dfda4-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s3fa82dfda4-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sdecbc5018c",
-      time = 1795649311,
-      category = "Hotfixes",
-      headline = "Hotfixes: class mount riding fixed, Legacy credit and Exorcism crits",
-      dek = "Paladins and Warlocks get their epic mount riding skill, Legacy achievements count again, and Rogue poisons go bind-on-pickup for now.",
-      body = { "Blizzard pushed a big hotfix batch for WoW: Forever on November 25. Alongside the Balance Druid rework and the Alterac Valley shake-up, it touches almost every class, a pair of dungeons, a stack of items and the Legacy system.", "The headline fix for many: the Paladin and Warlock class mount quests now grant riding skill properly. Legacy fans also get relief, with PvP achievements crediting past Exalted and Lord Valthalak Laid to Rest finally counting.", "One heads-up for Rogues: all poisons and Blinding Powder are bind-on-pickup for the moment while Blizzard chases a bug, so you cannot trade or sell them tonight. And the Night Watchman's Torch works on your mount again." },
-      bullets = { "Paladin and Warlock: class mount quests now correctly grant riding skill.", "Paladin: Exorcism can critically strike again; Judgements now refresh properly below 20 seconds.", "Paladin, Holy: Oath of Light now lasts 60 minutes.", "Hunter and Warlock: pets no longer have 0% crit chance on basic melee attacks.", "Hunter, Beast Mastery: Summoned Hawks obey dismiss, attack while pet is Passive, and get their missing crit.", "Rogue: poisons and Blinding Powder are temporarily bind-on-pickup while a bug is fixed.", "Shaman: Chain Lightning now consumes Clearcasting alongside 5 stacks of Maelstrom Weapon.", "Warrior, Arms: Weaponmaster reapplies after dying in Battlegrounds.", "Legacy: PvP achievements credit past Exalted; Reinforce and The Quick and the Dead now work as intended.", "Dungeons: Avatar of Hakkar spawns reliably in Sunken Temple; BFD's Altar of the Deeps grants its blessing again.", "Items: Night Watchman's Torch usable while mounted again; Libram of Law now affects Judgement of Command.", "World: Magram Village centaurs respawn faster; Duskwood's Lost Knight no longer spawns inside a tree." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/class-tuning-legacy-improvements-class-mount-fixes-wow-forever-hotfixes-november-25th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384000/fixes-for-legacy-points-classes-and-quests-wow-forever-hotfixes-for-november",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383988/players-can-once-again-use-night-watchmans-torch-while-mounted-in-wow-forever",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/balance-druid-rework-class-fixes-profession-tweaks-wow-forever-weekly-hotfix-summary-november-23-30/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sdecbc5018c-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sdecbc5018c-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sdecbc5018c-3",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sea29087986",
-      time = 1795648267,
-      category = "Hotfixes",
-      headline = "Alterac Valley zerg is over: Generals buffed, objectives pay more rep",
-      dek = "Rushing the General now runs into a stacked buff, so towers, graveyards and mines are where your AV reputation comes from tonight.",
-      body = { "Blizzard says too many Alterac Valley matches ended without anyone touching an objective, so the General rush has been deliberately broken. Generals and Warmasters or Marshals now start the match with four stacks of a buff, and each objective your side takes strips one away.", "Everything inside the battleground also hits harder and has more health, and Warmasters and Marshals now leash to their rooms and pull from farther away. Wowhead notes the buff makes walking in early a likely wipe.", "To balance it out, reputation from killing the General was cut sharply while towers, graveyards, mines, Lieutenants and enemy NPCs pay more. A later hotfix shortened the long match bonus threshold to 20 minutes, down from 60, so holding points at the end really counts." },
-      bullets = { "Generals and Warmasters start with 4 stacks of a buff for 20 minutes; each objective taken removes one.", "General kills give far less reputation and Honor; objectives give more.", "Long match bonus reputation now kicks in at 20 minutes instead of 60.", "Unlooted Storm Crystals and other AV quest items are no longer mailed to you." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/harder-mobs-more-focus-on-objectives-alterac-valley-tuning-november-25th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383997/alterac-valley-zerg-strat-nerfed-in-wow-forever",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383999/alterac-valley-reputation-increased-again-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\sea29087986-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sea29087986-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sea29087986-3",
-          credit = "Kesslive",
-        },
-      },
-    },
-    {
-      id = "s024b3e944b",
-      time = 1795645629,
-      category = "Guides",
-      headline = "Alchemy, Tailoring and Leatherworking cooldowns are easy gold",
-      dek = "Three professions have multi-day crafts that turn cheap materials into pricey goods; one button every few days adds up.",
-      body = { "If you have Alchemy, Tailoring or Leatherworking, you may be leaving gold on the table. Each has a crafting cooldown of 2 to 4 days that turns common materials into something much more valuable.", "Alchemists at 275 skill can transmute Arcanite or the new Legionite every 47 hours, but the two share a cooldown. Leatherworkers at 250 can use a Salt Shaker every 71 hours, and Tailors at 230 can make Mooncloth from 2 Felcloth every 95 hours.", "Prices vary by server and faction, so check your Auction House before you craft." },
-      bullets = { "Alchemy: Transmute Arcanite or Legionite, shared 47-hour cooldown.", "Leatherworking: Salt Shaker refines Deeprock Salt every 71 hours.", "Tailoring: Mooncloth from 2 Felcloth every 95 hours; pattern from Qia in Everlook." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383979/take-advantage-of-profession-cooldowns-for-goldmaking-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s024b3e944b-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s05e4df4655",
-      time = 1795644731,
-      category = "Guides",
-      headline = "Level 1 Malignant Root ring has big stats, but Horde can't turn it in",
-      dek = "Alliance twinks and levelers can grab a no-level-requirement ring from a Wetlands elite, while Horde has no friendly NPC for it yet.",
-      body = { "The Malignant Root is a ring with no level requirement that carries 7 Stamina, 8 Attack Power and up to 4 spell damage and healing. The catch is that the NPC who hands it out is hostile to the Horde.", "Hunt down the Nightveiled Rotheap, a level 30 to 32 elite that roams the Wetlands. A target macro helps you spot it. It can be slowed and kited, but Icy Veins advises against soloing it unless you are well above level 25 to 30. Its Rotheap Innards drop for everyone in the group.", "Take the Innards to Rethiel the Greenwarden at 56.3, 40.5 and pick the extra dialogue option to get the ring. You can also buy the Innards on the Auction House, and Horde players can sell them there." },
-      bullets = { "Drop: Rotheap Innards from the Nightveiled Rotheap in the Wetlands.", "Turn in to Rethiel the Greenwarden at 56.3, 40.5 (Alliance only for now)." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/this-level-1-ring-has-level-25-stats-in-wow-forever-but-only-alliance-can-get-it/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s05e4df4655-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s05e4df4655-2",
           credit = "Icy Veins",
         },
       },
