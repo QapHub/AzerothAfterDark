@@ -1,9 +1,72 @@
--- Azeroth After Dark news edition 2026-12-02. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-03. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1796216540,
-  edition = "2026-12-02",
+  generated = 1796302859,
+  edition = "2026-12-03",
   stories = {
+    {
+      id = "s61fd363ae4",
+      time = 1796242454,
+      category = "Guides",
+      headline = "Profession cooldowns: easy gold from Mooncloth, Arcanite and salt",
+      dek = "A few clicks every couple of days can bankroll your level 40 and 60 mounts, if your professions are high enough.",
+      body = { "Looking for steady gold without a long farm? Icy Veins points to the profession cooldowns many Forever players skip. Alchemy, Tailoring and Leatherworking each have crafts you can make every few days, and some players report 25 to 50 gold profit from a single one.", "The prices they quoted come from the Alliance side of a Normal PvE realm, so check your own Auction House before you commit. Every realm and faction will be different.", "The catch is the skill level. These crafts sit in the 225 to 275 range, and training up to Artisan has its own gates. Leatherworking, for example, needs character level 35 and 200 skill before you can move on. Level your professions early and the cooldowns start paying for your mounts." },
+      bullets = { "Leatherworking (250): Refined Deeprock Salt, 71-hour cooldown, about 37 gold on the AH they checked.", "Leatherworking (225): Cured Rugged Hide, no cooldown but needs the salt, about 20 gold.", "Tailoring (230): Mooncloth, 4-day cooldown, about 54 gold.", "Alchemy (275): Arcanite Bar and Legionite Bar, 2-day cooldowns, about 33 to 34 gold each." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-make-easy-gold-with-these-overlooked-profession-cooldowns/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s61fd363ae4-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "saa9b3819c7",
+      time = 1796227200,
+      category = "Guides",
+      headline = "Forged Delivery Receipts speed up Commerce and Supply reputation",
+      dek = "Once you hit Friendly, Waylaid Crates can earn reputation too, so you can skip the long Craftsman's Writ trips around Azeroth.",
+      body = { "Blizzard noted on the WoW: Forever Podcast that players have mixed up the two rewards from the Azeroth Commerce Authority and Durotar Supply and Logistics. Craftsman's Writs give reputation, while Waylaid Crates give Merchant's Favor.", "There is a shortcut, Wowhead reports. After you reach Friendly with your faction's group, attach a Forged Delivery Receipt to a completed Waylaid Crate and the turn-in earns reputation as well. That means you can do it all at the camp instead of travelling to Writ NPCs all over the world.", "The receipts are sold by Uncertified Scribes at both camps. Alliance players want Dianne Softstep in Redridge Mountains, and Horde players want Kurvelk Shadowhoof in The Barrens." },
+      bullets = { "Craftsman's Writs earn reputation, Waylaid Crates earn Merchant's Favor.", "At Friendly, a Forged Delivery Receipt lets a Waylaid Crate earn reputation.", "Alliance: Dianne Softstep, Redridge Mountains, /way 9.2 76.4.", "Horde: Kurvelk Shadowhoof, The Barrens, /way 49.8 30.0." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\saa9b3819c7-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s55eb9ccb07",
+      time = 1796220000,
+      category = "Community",
+      headline = "Self-found and solo: Bonniesdad clears Forever dungeons at boss level",
+      dek = "While most of you gear up for raids, one Night Elf Hunter is soloing every dungeon with no trades, mail or Auction House.",
+      body = { "Not everyone is racing to 60 for raid night. Bonniesdad is playing Forever self-found, with no Auction House, trades or mail, no grouping, and a rule that every dungeon is cleared solo while at the level of its final boss. He is documenting the run as a YouTube series.", "He told Wowhead he picked Hunter because the pet works like an extra party member and ranged attacks allow kiting, and Night Elf for Shadowmeld as an escape and a way to shed aggro. He says he has never been past level 33 before and just loves very hard games.", "Prep for a single dungeon can take up to 30 hours of gathering scrolls, buff food and the like. He rates his excitement for Forever Hardcore at 1001 out of 1000, and plans to try it there too. Next up for him and his pet Rupert: Wailing Caverns." },
+      bullets = { "Rules: self-found, no grouping, every dungeon solo at the final boss's level.", "Night Elf Hunter, chosen for the pet, kiting and Shadowmeld.", "Up to 30 hours of prep per dungeon." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384018/forever-alone-self-found-and-under-leveled-in-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s55eb9ccb07-1",
+          credit = "Wowhead",
+        },
+      },
+    },
     {
       id = "s378696d71a",
       time = 1796164088,
@@ -332,79 +395,6 @@ AzerothAfterDarkNews = {
       images = {
         {
           file = "news\\s08a8e60fed-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s2eb96f3505",
-      time = 1796045968,
-      category = "Community",
-      headline = "A fan built Sodapoppin a nine-Warlock summoning network",
-      dek = "While Blizzard keeps Summoning Stones off the table, one streamer gets free summons across both continents from a devoted fan.",
-      body = { "Blizzard has repeatedly said it is wary of anything that makes Forever's world feel smaller, which keeps the Summoning Stone debate alive. One fan found a workaround for a single lucky player.", "Streamer Sodapoppin has nine Warlocks parked across Kalimdor and the Eastern Kingdoms, all set up by one enthusiastic fan to summon him wherever he needs to go. Nothing stops players from offering summons, but most of us are still stuck with flight paths and Hearthstone cooldowns." },
-      bullets = {},
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/who-needs-summoning-stones-wow-forever-streamer-has-a-warlock-army/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s2eb96f3505-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s2eb96f3505-2",
-          credit = "Icy Veins",
-          caption = "Source: X",
-        },
-      },
-    },
-    {
-      id = "s120aa01eef",
-      time = 1795880634,
-      category = "News",
-      headline = "Dire Maul Tribute chest now loses loot when you reset bosses",
-      dek = "Running DMT tonight? Resetting a guard or leaving the Captain at his post can cost you a blue item from the chest.",
-      body = { "The Dire Maul Tribute run works a little differently in Forever. Wowhead's testing suggests the Gordok Tribute chest now starts with three blue items and loses one for each penalty during the run, never dropping below one. Blizzard hasn't confirmed any of this, so treat it as early data from player testing.", "The suspected penalties: resetting any guard, Captain Kromcrush or King Gordok, and finishing without talking to the Captain to send him off his post. That means the old trick of having someone pull the Captain, die and let him reset now likely costs you loot.", "For a full chest, get past Kromcrush with a Gordok Ogre Suit, an invisibility potion or a stealth potion. There's also a handy wrinkle: the Captain turns friendly once the King dies, and dismissing him then, before the chest spawns, still counted as a full run in testing. Whether that stays is anyone's guess." },
-      bullets = { "Chest starts at three blue items, minus one per penalty, with a floor of one.", "Penalty: resetting a guard, Captain Kromcrush or King Gordok.", "Penalty: never talking to the Captain to remove him from his post.", "Trapping Guard Slip'kik had no effect on loot in testing." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s120aa01eef-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s120aa01eef-2",
-          credit = "Wowhead",
-          caption = "Captain After King",
-        },
-      },
-    },
-    {
-      id = "sbb46915839",
-      time = 1795795082,
-      category = "Community",
-      headline = "Summoners Union addon flags groups that kick Warlocks after a summon",
-      dek = "Warlocks tired of summon-and-kick groups can now track offenders, get warnings, and auto-decline their invites.",
-      body = { "Warlocks of Forever, your labor movement has arrived. A new addon called The Summoners Union, made by OrganicCarrots, keeps an eye on your Ritual of Summoning casts and lets you flag group leaders who boot you shortly after you bring everyone in.", "Those reports are shared with everyone else running the addon. When a flagged player joins your group or sends you an invite, you get a heads-up first, and you can even switch on automatic declines for repeat offenders.", "So if your plan tonight is to invite a lock, grab a quick summon and kick them, the whole union may already know your name. The addon is available on CurseForge." },
-      bullets = { "Tracks your Ritual of Summoning casts and flags leaders who kick soon after a summon.", "Reports are shared between addon users.", "Warns you when a flagged player joins your group or invites you.", "Optional automatic invite declines for repeat offenders." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-warlocks-are-fighting-back-against-players-who-exploit-them/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sbb46915839-1",
           credit = "Icy Veins",
         },
       },
