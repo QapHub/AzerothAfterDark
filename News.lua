@@ -1,9 +1,343 @@
--- Azeroth After Dark news edition 2026-12-03. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-04. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1796302859,
-  edition = "2026-12-03",
+  generated = 1796394056,
+  edition = "2026-12-04",
   stories = {
+    {
+      id = "sdef78bdfe4",
+      time = 1796347047,
+      category = "Hotfixes",
+      headline = "Tier set bonuses rewritten for Forever's first raid tier",
+      dek = "Placeholder set bonuses for Druids, Hunters, Mages, Shamans and Warriors changed on live servers, so recheck your gear plans.",
+      body = { "Blizzard had told Wowhead that the first tier set bonuses were placeholders, and now a hotfix has swapped several of them on live servers. More changes may still come before raids open.", "Most of the new bonuses trim long cooldowns, especially tank emergency buttons like Challenging Roar, Challenging Shout and Last Stand. Only the changed bonuses are listed below; Paladin, Priest, Rogue and Warlock sets were not on the changed list." },
+      bullets = { "Druid Guardian: 3-set now cuts Challenging Roar cooldown by 300 sec; the bear-form Rebirth bonus is gone.", "Druid Guardian: 5-set now cuts Barkskin cooldown by 20 sec instead of Berserk by 15 sec.", "Druid Restoration: 3-set adds 15 yards to Rebirth range and halves its Mana cost.", "Hunter: 3-set reduces Trap cooldowns by 3 sec.", "Mage: 5-set cuts Arcane Power by 60 sec, Combustion lasts for 4 crits, Fingers of Frost chance up 5%.", "Shaman Elemental: 5-set cuts Lightning Mastery cooldown by 30 sec, replacing the Lava Burst bonus.", "Warrior DPS: 5-set now cuts Bloodrage cooldown by 30 sec instead of Recklessness.", "Warrior Protection: 3-set cuts Challenging Shout cooldown by 300 sec, replacing the Intervene bonus.", "Warrior Protection: 5-set cuts Last Stand cooldown by 60 sec instead of Shield Wall by 30 sec." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier",
+        },
+      },
+      images = {
+        {
+          file = "news\\sdef78bdfe4-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "sbad474382f",
+      time = 1796343075,
+      category = "Hotfixes",
+      headline = "Hotfixes: Tribute buffs now drop on death, Eye for an Eye fixed",
+      dek = "Dying in Dire Maul now costs you your Tribute buffs, and Ret Paladins, Rogues and Demo Warlocks get bug fixes tonight.",
+      body = { "Blizzard pushed another round of Forever hotfixes on December 3. The one gold farmers will feel: the Dire Maul Tribute buffs you earn by sparing guards now vanish when you die. They still last two hours, so stay alive to keep them.", "Retribution Paladins get Eye for an Eye pointed back at whoever actually hit them, and a few Rogue and Warlock bugs are cleaned up. Stratholme runners will be glad to hear the Baron's gate now behaves, and Stormwind has a crier talking about Rend." },
+      bullets = { "Dire Maul: Tribute buffs from spared guards now fall off when you die.", "Paladin Retribution: Eye for an Eye now hits the attacker, not your current target.", "Paladin Retribution: Eye for an Eye no longer triggers when a heal-over-time crits on you.", "Paladin Retribution: Sanctified Judgements no longer returns extra Mana with Benediction.", "Rogue Assassination: Relentless Strikes no longer acts as if it is always at 5/5.", "Rogue Subtlety: Preparation now properly resets Shank cooldowns.", "Warlock Demonology: Demonic Aegis no longer strips Demon Skin and Demon Armor at instance portals.", "Stratholme: Baron Rivendare opens the outer portcullis when he dies or resets.", "Stormwind: a town crier now announces the death of Rend Blackhand.", "Items: the Discombobulator Ray dismounts targets again.", "Stranglethorn Fishing Extravaganza: Tastyfish schools keep spawning after winners are declared.", "Quests: A Crumpled-Up Note no longer drops for Horde players in Blackrock Depths." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/class-fixes-dm-tribute-buff-change-wow-forever-hotfixes-december-3rd/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384088/dire-maul-tribute-buffs-no-longer-persist-through-death",
+        },
+      },
+      images = {
+        {
+          file = "news\\sbad474382f-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sbad474382f-2",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sbad474382f-3",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s91390ba7a2",
+      time = 1796330839,
+      category = "News",
+      headline = "Onyxia is not a 1:1 copy after all, and you will want all 40",
+      dek = "Blizzard says Onyxia was tuned up for Forever with cleaned-up mechanics, so do not count on an old-school short-man clear.",
+      body = { "Remember the raid video promising Onyxia as you remember her? On this week's Forever podcast, Senior Game Designer Rowan Ryder walked that back a bit. The fight is close to the original, but she has been tuned up for Forever and some mechanics, Deep Breath among them, have been cleaned up.", "Jay Hartman added that early on you really should bring a full 40. As raiders gear up, smaller groups may manage it, but week one is not the time to experiment." },
+      bullets = { "Onyxia has been tuned up for Forever players.", "Deep Breath and some other mechanics were cleaned up.", "Plan on a full 40-player raid at launch." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast",
+        },
+      },
+      images = {
+        {
+          file = "news\\s91390ba7a2-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s499ab637eb",
+      time = 1796329169,
+      category = "Guides",
+      headline = "Hidden Blackrock Depths ledge hides a secret toy quest",
+      dek = "A tricky jump near the Ring of Law reaches the Rugged Traveler, who hands out a sign-leaving toy and a shirt.",
+      body = { "Players found a hidden quest in Blackrock Depths. The Rugged Traveler stands on a ledge below the bridge east of the Ring of Law, the one running north from the Shrine of Thaurissan side toward the Domicile. His quest, Ever After, opens at level 48.", "Reaching him takes careful jumping along a narrow platform by the wall. He despawns about five minutes after your group first enters, so move fast or reset. Finish before touching the ledge door: it sends you to Lord Incendius with no way back." },
+      bullets = { "Rewards: Traveler's Symbols toy, Student Fodder and Premo's Poise-Demanding Uniform.", "The toy leaves a sign with preset messages, visible to others for an hour.", "Toy cooldown is 30 minutes." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/players-found-a-hidden-blackrock-depths-quest-that-rewards-a-secret-toy-in-wow-forever/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s499ab637eb-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s499ab637eb-2",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s499ab637eb-3",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s6ce652bd50",
+      time = 1796328392,
+      category = "News",
+      headline = "Raid lockouts are weekly: here are the reset times for every region",
+      dek = "Barrow Deeps, Hyjal Summit and Onyxia all share one weekly reset, so plan your raid nights around your region's day.",
+      body = { "Blizzard has posted its official raid overview, and the big confirmation is weekly lockouts. All three raids in a region reset together, once a week, so you get one shot per lockout at each instance.", "Blizzard's own post puts the global unlock on December 9 at 3:00 pm PST for level 60 characters. Some fan sites printed a later hour, so go by the official announcement and keep an eye on the launcher.", "Quick sizes: Barrow Deeps is a 10-player raid with eight bosses and entrances from Mount Hyjal, Winterspring and Blackmaw Hold. Hyjal Summit takes 20 players through 13 bosses with branching paths. Onyxia's Lair in Dustwallow Marsh wants 40, fire resistance, and a Drakefire Amulet in every bag." },
+      bullets = { "NA and LatAm: raids reset Tuesdays at 7:00 am PST.", "Europe: raids reset Wednesdays at 5:00 am CET.", "Korea: Thursdays at 8:00 am KST. Taiwan: Thursdays at 7:00 am CST.", "Onyxia: the Drakefire Amulet only has to be in your inventory, not equipped." },
+      sources = {
+        {
+          name = "Blizzard",
+          url = "https://worldofwarcraft.blizzard.com/en-us/news/24320506",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-raid-release-and-reset-times-onyxia-attunement-other-details/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
+        },
+      },
+      images = {
+        {
+          file = "news\\s6ce652bd50-1",
+          credit = "Blizzard",
+        },
+        {
+          file = "news\\s6ce652bd50-2",
+          credit = "Blizzard",
+        },
+        {
+          file = "news\\s6ce652bd50-3",
+          credit = "Blizzard",
+        },
+      },
+    },
+    {
+      id = "sfe097e3d99",
+      time = 1796326216,
+      category = "News",
+      headline = "Taldramir, Forever's first legendary, is a healer staff",
+      dek = "Healers, this one is yours, but Blizzard says forging it will take the whole guild and few players will carry one.",
+      body = { "Blizzard revealed Taldramir, the Whispering Wood, about a month ago without saying who it was for. On this week's podcast the team settled it: it is a healer legendary.", "The developers want it to feel truly legendary, which means a big investment from the whole raid or guild, not just the healer who ends up holding it. They also said plainly they do not want everyone running around with one." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
+        },
+      },
+      images = {
+        {
+          file = "news\\sfe097e3d99-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s95d57f63ea",
+      time = 1796325306,
+      category = "Guides",
+      headline = "Every Tier 3 campfire feature and which boss drops it",
+      dek = "Tier 3 campfire blueprints drop from endgame dungeon bosses and can be bought on the Auction House, unlocking crafting stations and buffs.",
+      body = { "Tier 3 campfire features unlock at 300 profession skill, and the Expert Campfire Kit needs 220. Each comes from a blueprint dropped by an endgame dungeon or stronghold boss, and since they are not bind on pickup you can also buy them on the Auction House.", "Each blueprint is used up when placed, and all of them share a one-hour placement cooldown. They add crafting stations, buffs and profession utility to your fire." },
+      bullets = { "Blacksmithing Master Forge: Golem Lord Argelmach, Blackrock Depths.", "Tailoring Loom: Baroness Anastari, Stratholme.", "Alchemy Laboratory: Ras Frostwhisper, Scholomance.", "Fishing Hut: Jammal'an the Prophet, Temple of Atal'Hakkar." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/every-tier-3-campfire-feature-in-wow-forever-and-what-it-does/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s95d57f63ea-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s187e26f16a",
+      time = 1796324141,
+      category = "News",
+      headline = "A pirate-themed 10-player raid is teased for Forever",
+      dek = "Beyond next week's raids, Blizzard showed a glimpse of a future 10-player pirate raid at the end of the latest podcast.",
+      body = { "The latest Forever podcast closed with a trailer teasing a new 10-player raid with a pirate theme. No release window was given.", "Screenshots from the footage suggest bosses that may include an Ogre and a Dwarf pirate captain. Grab your eyepatch and wait for more." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
+        },
+      },
+      images = {
+        {
+          file = "news\\s187e26f16a-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s187e26f16a-2",
+          credit = "Wowhead",
+          caption = "Azshara Crater",
+        },
+        {
+          file = "news\\s187e26f16a-3",
+          credit = "Wowhead",
+          caption = "Horde starting area",
+        },
+      },
+    },
+    {
+      id = "s3d84b3279a",
+      time = 1796322795,
+      category = "Guides",
+      headline = "Swamp of Sorrows bug hunt earns the Weevil K. Neevil pet",
+      dek = "A cheap cross-continent bug hunt from Amaryllis Webb earns a unique companion pet for either faction.",
+      body = { "Amaryllis Webb in the Swamp of Sorrows, near 25.1, 54.1, offers My Little Friends from level 25, though level 35 is safer for the zones involved. Buy her Entomology Starter Kit, at most 50 silver, and open it for a net and field guide.", "Then catch an Arbor Tarantula in Northern Stranglethorn near 44, 20, a Hay Weevil in Arathi Highlands, and a Flesh Picker in Desolace near 51, 58. Turn them in for your new pet." },
+      bullets = { "Quest giver: Amaryllis Webb, Swamp of Sorrows, around 25.1, 54.1.", "Hay Weevil spots: Arathi Highlands around 31, 28 or 54, 38 or 61, 56.", "Open to both factions." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/get-a-unique-new-companion-pet-with-this-easy-wow-forever-quest/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s3d84b3279a-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s3d84b3279a-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s666146f051",
+      time = 1796320951,
+      category = "News",
+      headline = "Barrow Deeps' last three bosses sit behind a reputation door",
+      dek = "Expect only five Barrow Deeps bosses in week one; the final wing needs a reputation-crafted key that likely takes over a week.",
+      body = { "The sealed door at the back of Barrow Deeps is real, and it will stay shut for a while. Lead Encounter Designer Michael Nuthals said on the podcast he expects it to take players more than a week to earn the reputation needed to craft the key.", "That means five of the eight bosses at launch. Blizzard calls the design experimental, and Rowan Ryder hinted that players can influence how fast the door opens rather than waiting on a fixed calendar unlock." },
+      bullets = { "Five of eight Barrow Deeps bosses should be open in week one.", "The key to the final wing is crafted with reputation.", "Blizzard hints there are ways to speed up the reputation." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
+        },
+      },
+      images = {
+        {
+          file = "news\\s666146f051-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s666146f051-2",
+          credit = "Wowhead",
+          caption = "Barrow Deeps",
+        },
+      },
+    },
+    {
+      id = "sb24517de05",
+      time = 1796318580,
+      category = "Community",
+      headline = "Forever Podcast episode 9 is out: get ready for raiding",
+      dek = "The raid designers talk difficulty, playtesting and the legendary in this week's episode, worth a listen before December 9.",
+      body = { "Episode 9 of the official WoW: Forever podcast is live. Host Countdown To Classic and guest Joardee sit down with Michael Nuthals, Jay Hartman and Rowan Ryder for a ready check on the first raids.", "Topics include raid difficulty, playtesting, inspiration and the first legendary. Several of tonight's other briefs, from Onyxia's tuning to the Barrow Deeps door, come straight from this episode." },
+      bullets = {},
+      sources = {
+        {
+          name = "Blizzard",
+          url = "https://worldofwarcraft.blizzard.com/en-us/news/24317684",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
+        },
+      },
+      images = {
+        {
+          file = "news\\sb24517de05-1",
+          credit = "Blizzard",
+        },
+        {
+          file = "news\\sb24517de05-2",
+          credit = "Blizzard",
+          caption = "Watch the WoW: Forever Podcast – Get Ready for Raiding",
+        },
+        {
+          file = "news\\sb24517de05-3",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s47edfd1145",
+      time = 1796310000,
+      category = "Guides",
+      headline = "Alcaz Prison: a new 48-53 dungeon in Dustwallow Marsh",
+      dek = "A short five-boss dungeon with big quest XP and a leather DPS set, plus a warning: do not kill The Questioner too early.",
+      body = { "Alcaz Prison is a new dungeon for levels 48 to 53, tucked into Dustwallow Marsh. It plays a lot like the Stockades: short, packed with trash, and dangerous when pulls get big. The story picks up The Missing Diplomat and what became of the King of Stormwind.", "Each faction has four quests worth over 14,000 experience apiece. Alliance starts with Master Mathias Shaw in Stormwind's Old Town, Horde with Eitrigg in Orgrimmar. Leave The Questioner alive until you have grabbed The Man in the Iron Chains." },
+      bullets = { "Five bosses, ending with a two-phase fight heavy on fire damage.", "Overseer Wrex calls in every living prisoner when pulled.", "Drops include a leather DPS gear set.", "The Man in the Iron Chains only appears if The Questioner is still alive." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s47edfd1145-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s47edfd1145-2",
+          credit = "Wowhead",
+          caption = "Alcaz Prison Quest WoW Forever",
+        },
+        {
+          file = "news\\s47edfd1145-3",
+          credit = "Wowhead",
+          caption = "Alcaz Prison Trash WoW Forever",
+        },
+      },
+    },
     {
       id = "s61fd363ae4",
       time = 1796242454,
@@ -102,300 +436,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\s378696d71a-3",
           credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s027c3ce05c",
-      time = 1796149252,
-      category = "News",
-      headline = "Raid teaser: Barrow Deeps has 8 bosses, Onyxia returns unchanged",
-      dek = "Blizzard's raid video lays out Forever's first three raids, including a reputation gate on the last part of Barrow Deeps.",
-      body = { "Blizzard has released a video previewing the first raids coming to WoW: Forever. The headliner is Barrow Deeps, a brand-new 10-player raid with eight bosses set in a prison.", "A huge locked door near the entrance leads to the final section, and it stays shut until you've beaten the first five bosses. Each boss drops a Fragment used to build the Broach of the Wardens, but you can only forge it once you have enough reputation with The Watchers, so some bosses may end up rep-locked.", "Alongside it, Hyjal Summit arrives as a new 20-player raid, and Onyxia's Lair returns as a 40-player raid. Blizzard's line is that Onyxia comes back just as players remember her, so no surprise changes there." },
-      bullets = { "Barrow Deeps: new 10-player raid with 8 bosses.", "Final section opens after the first 5 bosses; the Broach of the Wardens needs Watchers reputation.", "Hyjal Summit: new 20-player raid.", "Onyxia's Lair: returning 40-player raid with no changes." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
-        },
-      },
-      images = {
-        {
-          file = "news\\s027c3ce05c-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s0bc03be46e",
-      time = 1796144358,
-      category = "News",
-      headline = "Weekly 100-gold quest repeats Titan Relics for a second week",
-      dek = "The max-level gold weekly again sends you to Sunken Temple, Blackmaw Hold and Shaper's Terrace, which few groups are running.",
-      body = { "The weekly reset is in, and the max-level gold quest worth up to 100 gold is the same as last week: In Demand - Titan Relics. You'll need to clear Sunken Temple, Blackmaw Hold and Shaper's Terrace to finish it.", "That's a bit of a detour right now. Most level 60s are farming pre-raid gear ahead of next week's raids, and none of these three dungeons are part of the dungeon set questline, so groups may be scarce.", "If you weren't planning to run them, Wowhead suggests it may not be worth the trip. But if you're chasing the bonus Legacy Point for completing every higher-level dungeon, this is a handy week to knock them out." },
-      bullets = { "Quest: In Demand - Titan Relics, worth up to 100 gold.", "Requires Sunken Temple, Blackmaw Hold and Shaper's Terrace.", "Other known versions cover Blackrock, Dire Maul, and Stratholme plus Scholomance." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
-        },
-      },
-      images = {},
-    },
-    {
-      id = "s13fe322396",
-      time = 1796142819,
-      category = "Guides",
-      headline = "Felstriker: the rare UBRS dagger that turns every hit into a crit",
-      dek = "Rogues and Fury Warriors farming Rend Blackhand are after a 1.89% drop with a burst proc worth the grind.",
-      body = { "The Felstriker is the dagger every Rogue in Forever wants. It's an item level 63 epic one-hander for level 58 and up, with 54 to 101 damage at 1.70 speed.", "The stats are fine, but the real prize is its chance on hit effect: for 3 seconds, all your attacks are guaranteed to land and crit. That's a reliable burst window, which is why Fury Warriors chase it too.", "The catch is luck. Icy Veins puts the drop chance at 1.89% from Warchief Rend Blackhand in Upper Blackrock Spire, so pack some patience for those runs." },
-      bullets = { "Drops from Warchief Rend Blackhand in Upper Blackrock Spire.", "Drop chance listed at 1.89%.", "Proc: all attacks hit and crit for 3 seconds." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-get-their-hands-on-a-hidden-epic-dagger-with-guaranteed-critical-hits/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s13fe322396-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sbb549146f9",
-      time = 1796141814,
-      category = "Guides",
-      headline = "Savory Whimsyfin Delight turns you into an Orc for a full hour",
-      dek = "A Redridge cooking recipe gives you an Orc pirate or ninja look that lasts through combat, for some cheap late-night fun.",
-      body = { "Here's a silly one for the cooks. Savory Whimsyfin Delight transforms you into either an Orc pirate or an Orc ninja. In the beta it made you an Ogre or a Murloc, but that changed on October 1.", "The recipe is a rare random drop in Redridge Mountains and isn't bind on pickup, so you can also find it on the Auction House. You need 85 Cooking, plus one Whimsyfin from Redridge fishing pools and one Mild Spices from a vendor.", "The disguise lasts 60 minutes and survives combat. It only drops if you die, shapeshift or change forms. Eating a raw Whimsyfin instead works like a Deviate Fish, with a random buff or debuff." },
-      bullets = { "Recipe: rare drop in Redridge Mountains, tradeable.", "Needs 85 Cooking, 1 Whimsyfin and 1 Mild Spices.", "Lasts 60 minutes and persists through combat." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/savory-whimsyfin-delight-turns-you-into-an-orc-in-wow-forever-even-in-combat/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sbb549146f9-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sbb549146f9-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s4c0781a7b2",
-      time = 1796137200,
-      category = "Guides",
-      headline = "All known Forever biomes and the gear that gets stronger in them",
-      dek = "Biome-boosted trinkets are expected to matter in raids, so it's worth knowing which zones count as what.",
-      body = { "In WoW: Forever, some items, trinkets especially, get stronger depending on which biome you're standing in. Many players wrote it off as a leveling gimmick, but the official Forever podcast said biomes should be relevant in raids too.", "Wowhead has documented nine of the ten known biome types: Forest and Grassland, Marsh and Swamp, Wasteland, Desert, Snowy, Mountainous, Haunted, Underground, and Stronghold or City. The tenth, Volcanic, has too little data so far.", "Most biomes have two or three items tied to them, while Forest and Grassland already has more than 20. Biome details for the upcoming raids aren't known yet, and the guide will be updated as players discover more." },
-      bullets = { "10 biome types known; Volcanic still has little data.", "Examples: Tanaris is Desert, Duskwood is Haunted, Molten Core is Underground.", "Forest and Grassland has 20+ linked items; most others have 2 or 3." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
-        },
-      },
-      images = {
-        {
-          file = "news\\s4c0781a7b2-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s4c0781a7b2-2",
-          credit = "Wowhead",
-          caption = "Forest and Grassland Biome in WoW: Forever",
-        },
-        {
-          file = "news\\s4c0781a7b2-3",
-          credit = "Wowhead",
-          caption = "Marsh and Swamp Biome in WoW: Forever",
-        },
-      },
-    },
-    {
-      id = "sc601242289",
-      time = 1796133421,
-      category = "Guides",
-      headline = "Raids open December 9: a pre-raid checklist for Forever",
-      dek = "With a week to go, here's what to sort out now so you aren't the one holding up the raid on opening night.",
-      body = { "Forever's first raids, Onyxia's Lair, Hyjal Summit and Barrow Deeps, open on December 9. All three are for level 60 characters, so that's step one.", "Beyond that, Icy Veins suggests finishing your pre-raid gear, enchanting it, rereading recent class changes, saving gold for repairs and respecs, and clearing out bag space. Onyxia also needs an attunement: every raider must carry the Drakefire Amulet.", "For consumables, stock potions, flasks and elixirs, which now stack in Forever. Flasks persist through death but elixirs don't. Bring food, bandages, class reagents and fire resistance for Onyxia. Engineers can also make Repair Bots from a Deadmines blueprint dropped by Sneed." },
-      bullets = { "Reach level 60, finish pre-raid gear and enchant it.", "Onyxia: Drakefire Amulet must be in your bags to enter.", "Flasks and elixirs stack; only flasks persist through death.", "Bring fire resistance for Onyxia's Lair." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/gear-gold-and-consumables-your-ultimate-wow-forever-pre-raid-checklist/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sc601242289-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sfd4ad8c98a",
-      time = 1796079111,
-      category = "Community",
-      headline = "Forever is up for the Players' Voice award at The Game Awards",
-      dek = "Round 1 fan voting closes December 1 at 6:00 PM GMT, so tonight is your last chance to push Forever into the top 10.",
-      body = { "WoW: Forever missed out on a Best Ongoing Game nomination, which annoyed plenty of players given its huge launch. But it did land a spot in the Players' Voice Award, the one category decided entirely by fan votes.", "Voting runs in three rounds. Round 1 trims 30 contenders down to 10, and it ends December 1 at 6:00 PM GMT. The field is stacked, with names like Grand Theft Auto VI, Modern Warfare 4, Fortnite and Arc Raiders in the mix." },
-      bullets = { "Category: Players' Voice Award, decided by fan votes.", "Round 1 cuts 30 games to 10 and ends December 1, 6:00 PM GMT.", "Forever was not nominated for Best Ongoing Game." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards",
-        },
-      },
-      images = {
-        {
-          file = "news\\sfd4ad8c98a-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sfd4ad8c98a-2",
-          credit = "Wowhead",
-          caption = "Best Ongoing Game Nominees",
-        },
-        {
-          file = "news\\sfd4ad8c98a-3",
-          credit = "Wowhead",
-          caption = "Players' Voice Award",
-        },
-      },
-    },
-    {
-      id = "scf27f11da0",
-      time = 1796069272,
-      category = "News",
-      headline = "Reagent Economy Legacy talent switches off when you die",
-      dek = "If your Rebirth or raid buffs suddenly want reagents after a death, log out and back in to get Reagent Economy working again.",
-      body = { "Reagent Economy is one of the most popular Legacy talents, letting you skip reagents for things like Mage portals, Gift of the Wild and Rebirth. It sits in the Resourcefulness tree behind 10 points, including 2 in The Quick and the Dead.", "The catch: it is still bugged and stops working after you die. Wowhead showed a Druid unable to cast Rebirth after a death in Burning Steppes. Logging out and back in turns it back on, which is a pain after every raid wipe until Blizzard fixes it." },
-      bullets = { "Bug: Reagent Economy deactivates on death.", "Workaround: log out and log back in.", "Raiders may need to relog after wipes to rebuff without reagents." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384014/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\scf27f11da0-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\scf27f11da0-2",
-          credit = "Wowhead",
-          caption = "Reagent Economy Bugged",
-        },
-      },
-    },
-    {
-      id = "sdfaf4b380f",
-      time = 1796067054,
-      category = "Guides",
-      headline = "Three easy gold farms for Forever characters under level 30",
-      dek = "Spiders, gnolls and condors in Hillsbrad, Wetlands and Redridge can fund your leveling without gear or a level 60.",
-      body = { "Short on coin while leveling? Icy Veins picked three low-level farms. Forest Moss Creepers in Hillsbrad Foothills (level 20-21) drop spider meat, legs, silk and Spider Palps that vendor for over 3 silver.", "Mosshide Gnolls near Thelgen Rock in the Wetlands are a steady source of Wool Cloth. Dire Condors in Redridge drop Tough Condor Meat that sells well, though quest traffic means competition. Check Auction House prices before you settle in." },
-      bullets = { "Hillsbrad: Forest Moss Creepers around 53.6, 66.4 for spider mats.", "Wetlands: Mosshide Gnolls near Thelgen Rock (57.5, 73.5) for Wool Cloth.", "Redridge: Dire Condors around 41.5, 34.5 for Tough Condor Meat." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/broke-before-level-30-try-these-easy-gold-farms-in-wow-forever/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sdfaf4b380f-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sdfaf4b380f-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sdfaf4b380f-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s9ba50e6249",
-      time = 1796064575,
-      category = "Guides",
-      headline = "Winterspring Runecloth farm: Anguished Highborne at Lake Kel'Theril",
-      dek = "Level 55 or so? These ghosts near Everlook drop steady Runecloth and the only Icy Chill enchant formula in Forever.",
-      body = { "Anguished Highborne at Lake Kel'Theril in Winterspring, around 50.3, 42.7, are a strong Runecloth source. They are level 55-56 and share respawns with nearby Suffering Highborne, so kill both on a loop to keep mobs up.", "They are also the only Forever mobs that drop Formula: Enchant Weapon - Icy Chill, at a low rate. If the lake is crowded, the Winterfall furbolgs east of Everlook drop Runecloth too, plus Winterfall Firewater for the Auction House." },
-      bullets = { "Runecloth drops in stacks of 1-2 from the Highborne.", "Icy Chill formula drop rate is about 2.2 percent.", "Backup spot: Winterfall Village east of Everlook." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/this-runecloth-farm-can-make-you-easy-gold-in-wow-forever/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s9ba50e6249-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s45a0bd5525",
-      time = 1796062730,
-      category = "News",
-      headline = "WoW: Forever PTR appears in the Battle.net launcher",
-      dek = "The Forever Beta entry is gone and a PTR option has replaced it, a sign the next content update could be testable soon.",
-      body = { "The Battle.net launcher now lists a WoW: Forever PTR in place of the old Forever Beta. The PTR servers themselves have not been updated yet, so there is nothing new to play on just yet.", "The new raids arrive December 9, and Blizzard's roadmap points to updates every four months, with the next release planned for Spring 2027. Per the MrGM interview, the PTR is meant mainly for stability, raids likely won't be tested there, and some questlines may stay hidden." },
-      bullets = { "Forever Beta removed from the launcher, Forever PTR added.", "PTR servers have not been updated yet.", "Raids likely won't be tested on the PTR." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384019/wow-forever-ptr-added-to-battle-net-launcher",
-        },
-      },
-      images = {
-        {
-          file = "news\\s45a0bd5525-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s45a0bd5525-2",
-          credit = "Wowhead",
-          caption = "WoW Forever Roadmap",
-        },
-        {
-          file = "news\\s45a0bd5525-3",
-          credit = "Wowhead",
-          caption = "Forever PTR",
-        },
-      },
-    },
-    {
-      id = "s08a8e60fed",
-      time = 1796048188,
-      category = "Guides",
-      headline = "Bartering Legacy talent cuts vendor and Black Market prices 10%",
-      dek = "Planning a big purchase? One Professions-tree Legacy talent quietly takes 10 percent off, even at the Black Market Auction House.",
-      body = { "Bartering, in the Legacy System's Professions tree, lowers the gold cost of vendor purchases by 10 percent. A Reddit player found it also applies on the Black Market Auction House.", "It is easy to skip when you are pouring Legacy Points into leveling perks, but if you have points to spare and big spending ahead, it can pay for itself." },
-      bullets = { "Bartering: 10 percent off vendor purchases.", "The discount also works at the Black Market Auction House.", "Found in the account-wide Legacy System's Professions tree." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/stop-wasting-gold-this-wow-forever-talent-discounts-all-vendors-and-bmah-by-10/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s08a8e60fed-1",
-          credit = "Icy Veins",
         },
       },
     },
