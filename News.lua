@@ -1,9 +1,189 @@
--- Azeroth After Dark news edition 2026-12-04. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-05. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1796394056,
-  edition = "2026-12-04",
+  generated = 1796475725,
+  edition = "2026-12-05",
   stories = {
+    {
+      id = "s853f65ae96",
+      time = 1796437103,
+      category = "Hotfixes",
+      headline = "Hotfixes: Hunter nerfs go live, Volley gets a 30-second cooldown",
+      dek = "Hunters will hit noticeably softer tonight, and Blackmaw Hold's last shaman boss can no longer strip your buffs.",
+      body = { "The December 4 hotfixes are in, and Hunters are the headline. Players first spotted the changes on live servers before any notes went up, with Volley suddenly sporting a cooldown. Blizzard has since confirmed the full list, saying it wants to lower damage across all Hunter specs, which also trims their burst in PvP.", "Hunters are the only class whose tuning landed today. The rest of the pre-raid class pass is due on Monday, December 7. Blizzard also notes the Strider Kick tooltip will be corrected in a later hotfix.", "Outside the class changes, Elder Bloodmane in Blackmaw Hold got a small nerf, and an escort in The Great Masquerade got sturdier against crowd control. If you are a Hunter, it is worth rechecking your rotation and pet before your next dungeon run." },
+      bullets = { "Hunter: Arcane Shot damage cut by roughly 30% on all ranks.", "Hunter: Hunter's Mark max rank now gives 90 Ranged Attack Power (was 143); lower ranks cut in proportion.", "Hunter: Trueshot Aura max rank now gives 90 Ranged Attack Power (was 100); lower ranks cut in proportion.", "Hunter: Lone Wolf damage bonus without a pet lowered to 15% (was 20%).", "Hunter: Volley now has a 30 second cooldown.", "Hunter: Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot.", "Hunter: Summon Hawk damage down about 25%, undoing an accidental pet damage boost from an earlier fix.", "Blackmaw Hold: Elder Bloodmane's Purge no longer removes player buffs.", "Quests: Reginald Windsor is now immune to Sap and similar effects during The Great Masquerade." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/hunter-nerfs-dungeon-and-quest-changes-wow-forever-hotfixes-december-4th/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384099/hunter-nerfed-in-wow-forever-hotfixes",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/hunters-just-got-silently-nerfed-in-wow-forever-and-its-more-than-just-volley/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s853f65ae96-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s853f65ae96-2",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s853f65ae96-3",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s7dd5e819a5",
+      time = 1796436471,
+      category = "News",
+      headline = "Game time purchase delays are fixed, Blizzard says",
+      dek = "If your game time took ages to show up after buying, Blizzard says purchases are going through normally again.",
+      body = { "Some players ran into a frustrating snag on December 4: after buying game time for WoW: Forever, there was a very long wait before it actually landed on their account.", "Blizzard says the problem has been resolved and that players are no longer seeing the delays, and it apologized for the trouble. If your purchase still has not appeared, a fresh login is a sensible first step before contacting support." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue",
+        },
+      },
+      images = {
+        {
+          file = "news\\s7dd5e819a5-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s4336455326",
+      time = 1796422864,
+      category = "Community",
+      headline = "Level 42, not 30, is the real halfway point to 60 by /played",
+      dek = "If you are in your early 40s with raids opening December 9, about half your leveling time is still ahead of you.",
+      body = { "Icy Veins tracked players from launch on November 4 through December 2, and the numbers are humbling. The median player hit 60 after 187 hours of /played, a little under 8 days, and reached it about three weeks after first logging in. The fastest run took 109 hours.", "The early levels fly by: levels 1 to 19 took around 17 hours combined. Your 50s are the real wall, eating roughly 30% of the total time. By raw XP the midpoint is level 48, but because higher-level content pays more XP per hour, the halfway mark by time lands at 42.", "That lines up with an old Classic rule of thumb. So if you are pushing to be ready for Barrow Deeps, Hyjal Summit or Onyxia on December 9, pace yourself: the slowest stretch is still to come." },
+      bullets = { "Median time to 60: 187 hours of /played; half of players took 163 to 216 hours.", "The quickest 10% reached 60 in about 13 days.", "Levels 50 to 60 hold about 43.5% of the XP needed for max level." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/level-30-in-wow-forever-youre-not-even-a-quarter-of-the-way-to-60/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s4336455326-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s0cf07a93fa",
+      time = 1796416415,
+      category = "Patch Notes",
+      headline = "Pre-raid class tuning: Rogues and Shamans buffed, tank threat reworked",
+      dek = "Six classes change today and Monday, December 7, so your raid spot and spec choice may look different by raid night.",
+      body = { "Blizzard has laid out a big class tuning pass ahead of Forever's first raids. With more players reaching 60, the team says its data and player feedback agree on which classes are the biggest outliers, and it wants to pull the strongest and weakest closer together.", "The changes roll out to all regions in two waves, one today and one on Monday, December 7, and Blizzard will confirm each in its hotfix posts. Rogues get the most love with buffs across every spec, Shamans get only buffs, and Shadow Priests gain damage. Hunters take the nerfs already live today.", "Tanks should pay attention: Druid threat multipliers come down while their defenses go up, and Paladins trade some damage for much more threat and survivability. Note that an early version of the post listed the Rupture buff twice; the second one was meant for Garrote. Blizzard expects more tuning as players gear up." },
+      bullets = { "Rogue: Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Garrote and Rupture +18%.", "Rogue, Assassination: Mutilate now 100% weapon damage (was 90%) and +50% vs Poisoned targets (was 20%).", "Rogue, Combat: Aggression now boosts Eviscerate and Sinister Strike by 10/20/30% (was 5/10/15%).", "Rogue, Subtlety: Hemorrhage now 145% weapon damage, 210% with a dagger; Rupture and Garrote bonus now 40%.", "Rogue, Subtlety: Boot Knife cuts your next finisher's cost by 10 Energy; Death Mark stored damage cap +50%.", "Druid: Natural Reaction Dodge up to 2/4/6/8/10%, Thick Hide armor up, Lacerate weapon damage per stack 20%.", "Druid: Threat multipliers lowered on Maul, Lacerate and Primal Bite.", "Paladin: Righteous Fury threat bonus raised to 80% (was 33%); Improved Righteous Fury now 4/8/12% less damage.", "Paladin: Seal of Fury, Judgement of Fury and Holy Shield damage down about 18%; Seal of Fury absorb now 100%.", "Paladin, Holy: Holy Shock base healing +20%; Oath of Light benefits up about 50%.", "Priest, Shadow: Shadow Weaving now 3% per stack (was 2%); Improved Mind Flay now 18/25% per tick (was 10/20%).", "Shaman: Call of Thunder halves Bolt and Chain Lightning cost; Lightning Mastery 2 min; Maelstrom Weapon adds hit." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/big-pre-raid-class-tuning-pass-in-wow-forever-december-4th-and-7th/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384100/rogues-buffs-and-tank-threat-changes-upcoming-class-tuning-before-wow-forever",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/rogues-just-got-a-huge-buff-across-all-specs-in-wow-forever/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s0cf07a93fa-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s0cf07a93fa-2",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s0cf07a93fa-3",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sba0312a7d4",
+      time = 1796409642,
+      category = "Community",
+      headline = "Players push back on the Stamina hotfix, citing pets and healers",
+      dek = "The health buff helps some players more than others, and pet classes, healers and low levels say they are paying for it.",
+      body = { "The December 1 hotfix that made each point of Stamina above 20 worth more health, and boosted food, bandages and potions by 25%, is getting mixed reviews. Plenty of players like the consumable buff, but some PvP players call the change a rushed fix.", "Pet classes say their companions were left out. Warlock demons and Hunter pets kept their old health while mobs hit 20% harder, and Mend Pet and Health Funnel were not buffed. Healers note their spells did not scale either, so tanks take more damage with the same healing, and passive regeneration stayed flat.", "Low-level characters and spell power specs see little benefit, while Warriors and Druid tanks come out ahead. No follow-up fix has been announced yet." },
+      bullets = { "Pets kept their old health pools while mobs now deal 20% more damage.", "Healing spells, Mend Pet, Health Funnel and passive regen were not increased.", "The bonus only applies above 20 Stamina, so characters under level 30 gain little." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-raise-concerns-about-recent-stamina-changes/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sba0312a7d4-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sba0312a7d4-2",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sba0312a7d4-3",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s369e8cb690",
+      time = 1796396400,
+      category = "Guides",
+      headline = "Blackmaw Hold guide: Azshara's 55-60 dungeon with 7 bosses",
+      dek = "A big new dungeon with pre-raid gear and XP-rich quests, but bring Timbermaw rep to unlock all of them.",
+      body = { "Blackmaw Hold is a level 55 to 60 dungeon in Azshara, and it is a big one, with several wings and paths. Expect seven bosses plus four possible rare spawns, and pre-raid best-in-slot gear inside. One warning: the run back from the spirit healer is long.", "There are seven quests per faction, two faction-specific and five neutral ones from Timbermaw Hold. Some are gated behind Timbermaw reputation, so grind a little first if you want the full set. Quest rewards include several rings, among them the Ouroboros Ring.", "Most bosses are fair. Bonesnout stays immune until four Legashi Ritualists die, Unbound Spirit has you help destroy Profane Totems, and Clawbert gets eaten by the Blackmaw Behemoth, which then takes his powers. The finale, Varrox Bleakhoof, hits hard with shadow damage. Watch for Blackmaw Champions and their AoE fear in the trash." },
+      bullets = { "Location: Azshara, for levels 55 to 60.", "Seven bosses and four potential rare spawns.", "Several quests reward 12,000 or more experience each.", "Two quests require Timbermaw Hold reputation." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384056/burrow-into-blackmaw-hold-new-dungeon-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s369e8cb690-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s369e8cb690-2",
+          credit = "Wowhead",
+          caption = "Blackmaw Hold Quest WoW Forever",
+        },
+        {
+          file = "news\\s369e8cb690-3",
+          credit = "Wowhead",
+          caption = "Blackmaw Hold Trash WoW Forever",
+        },
+      },
+    },
     {
       id = "sdef78bdfe4",
       time = 1796347047,
@@ -162,6 +342,10 @@ AzerothAfterDarkNews = {
           name = "Wowhead",
           url = "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
         },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/the-first-legendary-weapon-is-coming-to-wow-forever-and-its-a-healing-staff/",
+        },
       },
       images = {
         {
@@ -270,172 +454,6 @@ AzerothAfterDarkNews = {
           file = "news\\s666146f051-2",
           credit = "Wowhead",
           caption = "Barrow Deeps",
-        },
-      },
-    },
-    {
-      id = "sb24517de05",
-      time = 1796318580,
-      category = "Community",
-      headline = "Forever Podcast episode 9 is out: get ready for raiding",
-      dek = "The raid designers talk difficulty, playtesting and the legendary in this week's episode, worth a listen before December 9.",
-      body = { "Episode 9 of the official WoW: Forever podcast is live. Host Countdown To Classic and guest Joardee sit down with Michael Nuthals, Jay Hartman and Rowan Ryder for a ready check on the first raids.", "Topics include raid difficulty, playtesting, inspiration and the first legendary. Several of tonight's other briefs, from Onyxia's tuning to the Barrow Deeps door, come straight from this episode." },
-      bullets = {},
-      sources = {
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24317684",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
-        },
-      },
-      images = {
-        {
-          file = "news\\sb24517de05-1",
-          credit = "Blizzard",
-        },
-        {
-          file = "news\\sb24517de05-2",
-          credit = "Blizzard",
-          caption = "Watch the WoW: Forever Podcast – Get Ready for Raiding",
-        },
-        {
-          file = "news\\sb24517de05-3",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s47edfd1145",
-      time = 1796310000,
-      category = "Guides",
-      headline = "Alcaz Prison: a new 48-53 dungeon in Dustwallow Marsh",
-      dek = "A short five-boss dungeon with big quest XP and a leather DPS set, plus a warning: do not kill The Questioner too early.",
-      body = { "Alcaz Prison is a new dungeon for levels 48 to 53, tucked into Dustwallow Marsh. It plays a lot like the Stockades: short, packed with trash, and dangerous when pulls get big. The story picks up The Missing Diplomat and what became of the King of Stormwind.", "Each faction has four quests worth over 14,000 experience apiece. Alliance starts with Master Mathias Shaw in Stormwind's Old Town, Horde with Eitrigg in Orgrimmar. Leave The Questioner alive until you have grabbed The Man in the Iron Chains." },
-      bullets = { "Five bosses, ending with a two-phase fight heavy on fire damage.", "Overseer Wrex calls in every living prisoner when pulled.", "Drops include a leather DPS gear set.", "The Man in the Iron Chains only appears if The Questioner is still alive." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s47edfd1145-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s47edfd1145-2",
-          credit = "Wowhead",
-          caption = "Alcaz Prison Quest WoW Forever",
-        },
-        {
-          file = "news\\s47edfd1145-3",
-          credit = "Wowhead",
-          caption = "Alcaz Prison Trash WoW Forever",
-        },
-      },
-    },
-    {
-      id = "s61fd363ae4",
-      time = 1796242454,
-      category = "Guides",
-      headline = "Profession cooldowns: easy gold from Mooncloth, Arcanite and salt",
-      dek = "A few clicks every couple of days can bankroll your level 40 and 60 mounts, if your professions are high enough.",
-      body = { "Looking for steady gold without a long farm? Icy Veins points to the profession cooldowns many Forever players skip. Alchemy, Tailoring and Leatherworking each have crafts you can make every few days, and some players report 25 to 50 gold profit from a single one.", "The prices they quoted come from the Alliance side of a Normal PvE realm, so check your own Auction House before you commit. Every realm and faction will be different.", "The catch is the skill level. These crafts sit in the 225 to 275 range, and training up to Artisan has its own gates. Leatherworking, for example, needs character level 35 and 200 skill before you can move on. Level your professions early and the cooldowns start paying for your mounts." },
-      bullets = { "Leatherworking (250): Refined Deeprock Salt, 71-hour cooldown, about 37 gold on the AH they checked.", "Leatherworking (225): Cured Rugged Hide, no cooldown but needs the salt, about 20 gold.", "Tailoring (230): Mooncloth, 4-day cooldown, about 54 gold.", "Alchemy (275): Arcanite Bar and Legionite Bar, 2-day cooldowns, about 33 to 34 gold each." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-make-easy-gold-with-these-overlooked-profession-cooldowns/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s61fd363ae4-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "saa9b3819c7",
-      time = 1796227200,
-      category = "Guides",
-      headline = "Forged Delivery Receipts speed up Commerce and Supply reputation",
-      dek = "Once you hit Friendly, Waylaid Crates can earn reputation too, so you can skip the long Craftsman's Writ trips around Azeroth.",
-      body = { "Blizzard noted on the WoW: Forever Podcast that players have mixed up the two rewards from the Azeroth Commerce Authority and Durotar Supply and Logistics. Craftsman's Writs give reputation, while Waylaid Crates give Merchant's Favor.", "There is a shortcut, Wowhead reports. After you reach Friendly with your faction's group, attach a Forged Delivery Receipt to a completed Waylaid Crate and the turn-in earns reputation as well. That means you can do it all at the camp instead of travelling to Writ NPCs all over the world.", "The receipts are sold by Uncertified Scribes at both camps. Alliance players want Dianne Softstep in Redridge Mountains, and Horde players want Kurvelk Shadowhoof in The Barrens." },
-      bullets = { "Craftsman's Writs earn reputation, Waylaid Crates earn Merchant's Favor.", "At Friendly, a Forged Delivery Receipt lets a Waylaid Crate earn reputation.", "Alliance: Dianne Softstep, Redridge Mountains, /way 9.2 76.4.", "Horde: Kurvelk Shadowhoof, The Barrens, /way 49.8 30.0." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=383976/earn-azeroth-commerce-durotar-supply-reputation-faster-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\saa9b3819c7-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s55eb9ccb07",
-      time = 1796220000,
-      category = "Community",
-      headline = "Self-found and solo: Bonniesdad clears Forever dungeons at boss level",
-      dek = "While most of you gear up for raids, one Night Elf Hunter is soloing every dungeon with no trades, mail or Auction House.",
-      body = { "Not everyone is racing to 60 for raid night. Bonniesdad is playing Forever self-found, with no Auction House, trades or mail, no grouping, and a rule that every dungeon is cleared solo while at the level of its final boss. He is documenting the run as a YouTube series.", "He told Wowhead he picked Hunter because the pet works like an extra party member and ranged attacks allow kiting, and Night Elf for Shadowmeld as an escape and a way to shed aggro. He says he has never been past level 33 before and just loves very hard games.", "Prep for a single dungeon can take up to 30 hours of gathering scrolls, buff food and the like. He rates his excitement for Forever Hardcore at 1001 out of 1000, and plans to try it there too. Next up for him and his pet Rupert: Wailing Caverns." },
-      bullets = { "Rules: self-found, no grouping, every dungeon solo at the final boss's level.", "Night Elf Hunter, chosen for the pet, kiting and Shadowmeld.", "Up to 30 hours of prep per dungeon." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384018/forever-alone-self-found-and-under-leveled-in-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s55eb9ccb07-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s378696d71a",
-      time = 1796164088,
-      category = "Hotfixes",
-      headline = "Hotfixes: Stamina worth 15 health, but mobs now hit 20% harder",
-      dek = "You're about 25% beefier tonight, but outdoor mobs and 50+ dungeons hit harder too, so rethink those big pulls.",
-      body = { "Blizzard's December 1 hotfixes shake up the basic math of Forever. Every point of Stamina above 20 now grants 15 health instead of 10, and bandages, food and healing potions all heal 25% more. Drinks restore 25% more mana as well.", "Blizzard says a typical leveling character gains about 25% health, and a level 60 in dungeon or Honor gear should see roughly 35%. The other side of the coin: outdoor enemies now deal 20% more damage, and enemies in level 50+ dungeons deal 10% more. Lower-level dungeons were left alone.", "The health change is also aimed at PvP, where burst damage was ending fights too quickly, and Blizzard says more PvP tuning is likely. On top of that comes a long list of class fixes, several rare bosses that now respawn properly after resets, and a handful of item, profession and quest repairs." },
-      bullets = { "Stamina: each point above 20 now gives 15 health, up from 10.", "Consumables: bandages, food and healing potions heal 25% more; drinks restore 25% more mana.", "World: all outdoor enemies deal 20% more damage.", "Dungeons: enemies in level 50+ dungeons deal 10% more damage; lower-level dungeons unchanged.", "Mage: Fingers of Frost now rolls once per Blizzard wave instead of once per target hit.", "Mage: Arcane Frostfire Bolt no longer gets double the benefit from Arcane Blast stacks.", "Mage: Frigid Power is now a Magic effect and can be dispelled.", "Shaman: Windfury Totem now properly grants its attack power bonus.", "Rogue: Sap no longer has a chance to raise your weapon skill.", "Dungeons: Immol'thar, Tsu'zee, Rattlegore, Timmy the Cruel and Ramstein now respawn after resets.", "Items: Don Rodrigo's Band is no longer class restricted, but can't be worn alongside Don Julio's Band.", "Undead: Touch of the Grave no longer triggers on targets in breakable crowd control or roots." },
-      sources = {
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/big-hp-buffs-for-everyone-enemy-damage-increased-class-fixes-wow-forever-hotfixes-december-1st/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s378696d71a-1",
-          credit = "Blizzard",
-        },
-        {
-          file = "news\\s378696d71a-2",
-          credit = "Blizzard",
-          caption = "WoW: Forever Hotfixes - December 1, 2026",
-        },
-        {
-          file = "news\\s378696d71a-3",
-          credit = "Wowhead",
         },
       },
     },
