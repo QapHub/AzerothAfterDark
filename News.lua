@@ -1,9 +1,40 @@
--- Azeroth After Dark news edition 2026-12-05. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-06. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1796475725,
-  edition = "2026-12-05",
+  generated = 1796562046,
+  edition = "2026-12-06",
   stories = {
+    {
+      id = "sd4cba183c6",
+      time = 1796490000,
+      category = "News",
+      headline = "Shapers' Terrace: a 10-boss Titan dungeon in Un'Goro for 57-60",
+      dek = "A new endgame dungeon with pre-raid quality gear and a branching layout, just in time to gear up before raids open.",
+      body = { "There's a new stop on the road to 60. The Shapers' Terrace is a level 57-60 dungeon tucked into Un'Goro Crater, a Titan facility that the crater's dinosaurs and other wildlife have taken over. It's on the large side and non-linear, so your group can pick different paths through it.", "Ten bosses wait inside. Four of them only show up if you bring 15 Power Crystals of one color from Un'Goro: blue for Snowtalon, red for Cinder, yellow for Bolt and green for Vitrix. The final boss, Nanaya, charges herself from the four crystals and picks up new abilities depending on which ones she uses.", "Each faction gets three quests worth more than 15,000 experience combined. Alliance players start at Curator Thorius in Ironforge's Hall of Explorers, while Horde quests come from Mulgore's Skywatcher Plateau and the Undercity Apothecarium. Rewards include plate legs, mail shoulders and a polearm, and Wowhead says the loot inside reaches pre-raid best-in-slot level.", "A word for tanks: the trash is packed tight and hits hard. Tyrannosaurs and the Devilsaur can cast Terrifying Roar, a five-second area fear, so pull carefully and don't grab too much at once." },
+      bullets = { "Where: Un'Goro Crater, levels 57-60, 10 bosses with a non-linear layout.", "Crystal bosses: Snowtalon, Cinder, Bolt and Vitrix each need 15 Power Crystals of one color.", "Quest rewards: Expeditionary Legplates, Crystalline Pauldrons and Beastslayer's Trident, among others.", "Watch out for Terrifying Roar, a five-second area fear on the big dinosaurs." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\sd4cba183c6-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sd4cba183c6-2",
+          credit = "Wowhead",
+          caption = "Blackmaw Hold Quest WoW Forever",
+        },
+        {
+          file = "news\\sd4cba183c6-3",
+          credit = "Wowhead",
+          caption = "The Shapers' Terrace Trash WoW Forever",
+        },
+      },
+    },
     {
       id = "s853f65ae96",
       time = 1796437103,
@@ -428,32 +459,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\s3d84b3279a-2",
           credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s666146f051",
-      time = 1796320951,
-      category = "News",
-      headline = "Barrow Deeps' last three bosses sit behind a reputation door",
-      dek = "Expect only five Barrow Deeps bosses in week one; the final wing needs a reputation-crafted key that likely takes over a week.",
-      body = { "The sealed door at the back of Barrow Deeps is real, and it will stay shut for a while. Lead Encounter Designer Michael Nuthals said on the podcast he expects it to take players more than a week to earn the reputation needed to craft the key.", "That means five of the eight bosses at launch. Blizzard calls the design experimental, and Rowan Ryder hinted that players can influence how fast the door opens rather than waiting on a fixed calendar unlock." },
-      bullets = { "Five of eight Barrow Deeps bosses should be open in week one.", "The key to the final wing is crafted with reputation.", "Blizzard hints there are ways to speed up the reputation." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
-        },
-      },
-      images = {
-        {
-          file = "news\\s666146f051-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s666146f051-2",
-          credit = "Wowhead",
-          caption = "Barrow Deeps",
         },
       },
     },
