@@ -1,9 +1,30 @@
--- Azeroth After Dark news edition 2026-12-06. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-07. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1796562046,
-  edition = "2026-12-06",
+  generated = 1796648440,
+  edition = "2026-12-07",
   stories = {
+    {
+      id = "s4efe14fda7",
+      time = 1796602016,
+      category = "News",
+      headline = "Bug lets players learn removed talents like Improved Serpent Sting",
+      dek = "It is clearly a bug, and using it right before raids open December 9 could invite action from Blizzard. Best to leave it alone.",
+      body = { "YouTuber Dave on Dev has found a bug in WoW: Forever. Some old talents that were taken out of the visible talent trees are still in the game files, and with a macro they can be picked, learned and actually do something.", "His example is Improved Serpent Sting, the original 5-point Classic talent. Once he had spent enough points to pass the talent gate, a macro let him learn all five ranks. The Serpent Sting tooltip changed and his pool of free talent points went down, so the talent was really applied. He also points to a second version of Lightning Reflexes that can be turned on the same way.", "Wowhead's advice is simple: don't do it. This is an obvious bug, and with the Global Raid Release coming on December 9, Blizzard is very likely to act against anyone caught using hidden talents. Keep your build to what the tree shows you." },
+      bullets = { "Removed talents are still in the game files and can be learned with a macro.", "Example: all 5 ranks of Improved Serpent Sting, which changes the Serpent Sting tooltip.", "A second version of Lightning Reflexes can also be activated.", "Using it risks action from Blizzard ahead of the December 9 raid release." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on",
+        },
+      },
+      images = {
+        {
+          file = "news\\s4efe14fda7-1",
+          credit = "Wowhead",
+        },
+      },
+    },
     {
       id = "sd4cba183c6",
       time = 1796490000,
@@ -434,31 +455,6 @@ AzerothAfterDarkNews = {
           file = "news\\s187e26f16a-3",
           credit = "Wowhead",
           caption = "Horde starting area",
-        },
-      },
-    },
-    {
-      id = "s3d84b3279a",
-      time = 1796322795,
-      category = "Guides",
-      headline = "Swamp of Sorrows bug hunt earns the Weevil K. Neevil pet",
-      dek = "A cheap cross-continent bug hunt from Amaryllis Webb earns a unique companion pet for either faction.",
-      body = { "Amaryllis Webb in the Swamp of Sorrows, near 25.1, 54.1, offers My Little Friends from level 25, though level 35 is safer for the zones involved. Buy her Entomology Starter Kit, at most 50 silver, and open it for a net and field guide.", "Then catch an Arbor Tarantula in Northern Stranglethorn near 44, 20, a Hay Weevil in Arathi Highlands, and a Flesh Picker in Desolace near 51, 58. Turn them in for your new pet." },
-      bullets = { "Quest giver: Amaryllis Webb, Swamp of Sorrows, around 25.1, 54.1.", "Hay Weevil spots: Arathi Highlands around 31, 28 or 54, 38 or 61, 56.", "Open to both factions." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/get-a-unique-new-companion-pet-with-this-easy-wow-forever-quest/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s3d84b3279a-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s3d84b3279a-2",
-          credit = "Icy Veins",
         },
       },
     },
