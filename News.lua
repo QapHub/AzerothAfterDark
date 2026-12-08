@@ -1,9 +1,138 @@
--- Azeroth After Dark news edition 2026-12-07. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-08. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1796648440,
-  edition = "2026-12-07",
+  generated = 1796735025,
+  edition = "2026-12-08",
   stories = {
+    {
+      id = "se27923cb7e",
+      time = 1796717418,
+      category = "News",
+      headline = "New short story stars Wild King Blackthorne of the Hyjal raid",
+      dek = "A first look at the man who is likely waiting at the end of Forever's Hyjal raid, and what he wants.",
+      body = { "Blizzard has released a new WoW: Forever short story, The Road to Eternity, starring the Wild King Blackthorne. He is a boss in the upcoming Hyjal raid, and Icy Veins reckons he is likely the final one.", "On Mount Hyjal, Blackthorne wins over followers with promises of destiny, freedom and eternal life. He is chasing true immortality again and holds little love for Malfurion, pointing to the night elves losing their immortality as his justification.", "It is a shorter tale this time, presented as a special reading. Grab a snack between pulls and give it a watch." },
+      bullets = { "Written by Jonathan Maberry, illustrated by Surfside 3D.", "Narrated by Robbie Daymond as Blackthorne.", "Available on the World of Warcraft news site." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/new-hyjal-raid-short-story-the-road-to-eternity/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft",
+        },
+        {
+          name = "Blizzard",
+          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315648",
+        },
+      },
+      images = {
+        {
+          file = "news\\se27923cb7e-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\se27923cb7e-2",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\se27923cb7e-3",
+          credit = "Blizzard",
+        },
+      },
+    },
+    {
+      id = "sc3253e3f50",
+      time = 1796693101,
+      category = "Hotfixes",
+      headline = "Hotfixes: class tuning goes live, boss BoP loot limited to the kill",
+      dek = "Rogues, Druids, Paladins, Priests and Shamans all play differently tonight, and late joiners can no longer grab boss BoP loot.",
+      body = { "The rest of the class tuning pass is now live in WoW: Forever. Hunters got their nerfs before the weekend, and the December 7 hotfixes bring the remaining changes for Druids, Paladins, Priests, Shamans and, most of all, Rogues. Blizzard says the goal is to pull under- and over-performing classes closer together now that plenty of players have reached 60.", "The same batch also closes the bug that let players pick up early-development Priest and Hunter talents. Those talents are gone and any points spent on them have been refunded, so check your talent tree before you head out.", "One rule change worth knowing before a dungeon run: Bind-on-Pickup rewards from a boss now only go to players who were there when it died, and that includes the Tribute chest at the end of Dire Maul. Blizzard also says more tuning will come as players gear up, and it will announce those changes ahead of time." },
+      bullets = { "Priest and Hunter: early-development talents removed, and points spent on them refunded.", "Rogue: Eviscerate up 11%, Deadly Poison up 35%, Instant Poison up 20%, Garrote and Rupture up 18%.", "Rogue, Assassination: Mutilate now 100% weapon damage and deals 50% more to Poisoned targets (was 20%).", "Rogue, Subtlety: Hemorrhage now 145% weapon damage (210% with a dagger) and boosts Rupture and Garrote 40%.", "Druid: Lacerate weapon damage per stack doubled to 20%; Natural Reaction and Thick Hide buffed.", "Druid: threat multipliers lowered on Maul, Lacerate and Primal Bite.", "Paladin: Righteous Fury threat bonus raised to 80%; Seal of Fury, Judgement of Fury and Holy Shield damage cut ~18%.", "Paladin, Holy: Holy Shock base healing up 20%, and Oath of Light benefits up about 50%.", "Priest, Shadow: Shadow Weaving now 3% per stack; Improved Mind Flay ramps 18/25% per tick (was 10/20%).", "Shaman, Elemental: Call of Thunder halves Lightning Bolt and Chain Lightning cost; Lightning Mastery now 2 min.", "Dungeons: boss BoP loot only goes to players present for the kill, Dire Maul Tribute chest included.", "Quests: more buzzards for Badlands Reagent Run; Black Dragonflight Molt now drops for the whole party." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/class-tuning-bop-items-in-dungeons-wow-forever-hotfixes-december-7th/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
+        },
+      },
+      images = {
+        {
+          file = "news\\sc3253e3f50-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sc3253e3f50-2",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "secb5e15a61",
+      time = 1796683973,
+      category = "Hotfixes",
+      headline = "Hotfix cuts vendor price of six endgame dungeon mats by 80%",
+      dek = "If you were farming Golem Hearts or Undeath Engines to sell to a vendor, that gold just shrank a lot.",
+      body = { "A recent hotfix has taken a big bite out of vendor prices on the six new crafting materials that drop in WoW: Forever's endgame dungeons. Each one now sells to a vendor for 80% less than before.", "The same round of hotfixes also made the valuables inside the Undermine Satchel, the reward from the weekly quest, Bind on Pickup. You can still vendor them yourself, but you can no longer trade them. Wowhead notes the Golden Statue from that bag is listed but has not been spotted in-game yet." },
+      bullets = { "Affected mats: Golem Heart, Maker's Spark, Essence of Anarchy, Undeath Engine, Bottled Screams, Lich's Index Finger.", "They drop in Blackrock Depths, Shaper's Terrace, Stratholme and Scholomance.", "Undermine Satchel: Gold Nugget, Huge Quartz Gem, Silver Necklace, Gold Ring and Golden Statue are now BoP." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384132/vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\secb5e15a61-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s7533693927",
+      time = 1796659200,
+      category = "Guides",
+      headline = "Raid prep: what stacks and what doesn't with Forever consumables",
+      dek = "Before you spend gold on raid buffs, know which ones overwrite each other so nothing goes to waste.",
+      body = { "Consumables in WoW: Forever are a bit trickier than grabbing a flask and a stack of potions, so Wowhead has put together a cheat sheet on what stacks with what.", "The headline rules: you can run a flask and elixirs together, elixirs are not split into Battle and Guardian, and potions sit on a shared cooldown. Elixirs and Juju allow one per stat, and if two give the same stat, only the stronger one counts.", "You do not need every category filled. The point is to pick what helps you and skip anything that would just overlap." },
+      bullets = { "Flask: one at a time, stacks with every other category.", "Well Fed food: one at a time, but Dragonbreath Chili stacks on top of it.", "Weapon imbue and oil or stone: one of each per weapon, and they stack with each other.", "Potions share a 2-minute cooldown; runes, Healthstones and Mana Gems share another." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s7533693927-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s1b15eb1f5f",
+      time = 1796648738,
+      category = "Events",
+      headline = "Darkmoon Faire sets up in Mulgore outside Thunder Bluff",
+      dek = "Free 2-hour buffs from Sayge and ticket prizes are a short flight away for the Horde this week.",
+      body = { "The Darkmoon Faire is back, and this month it is the Horde's turn. The carnival has set up in Mulgore, on the lower rise near Thunder Bluff's elevators.", "Horde players can fly straight to Thunder Bluff. Brave Alliance visitors can take the boat from Booty Bay to Ratchet and make the run from there.", "Talk to Sayge for a free 2-hour fortune buff, and turn in Darkmoon Prize Tickets from repeatable quests to Gelvas Grimegate for prizes. Get there before the Faire packs up and moves on." },
+      bullets = { "Sayge's buffs include +10% Damage (1+1), +10% Stamina (3+1) and +10% Agility (3+3).", "Other Sayge picks give +25 All Resistances, or +10% Armor, Spirit, Intellect or Strength.", "Prizes range from a 5-ticket Darkmoon Flower to the 1200-ticket Amulet and Orb of the Darkmoon.", "A Darkmoon Storage Box costs 50 tickets." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/darkmoon-faire-returns-today-free-buffs-and-rewards-await-in-thunder-bluff/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s1b15eb1f5f-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "s4efe14fda7",
       time = 1796602016,
@@ -312,149 +441,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\s91390ba7a2-1",
           credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s499ab637eb",
-      time = 1796329169,
-      category = "Guides",
-      headline = "Hidden Blackrock Depths ledge hides a secret toy quest",
-      dek = "A tricky jump near the Ring of Law reaches the Rugged Traveler, who hands out a sign-leaving toy and a shirt.",
-      body = { "Players found a hidden quest in Blackrock Depths. The Rugged Traveler stands on a ledge below the bridge east of the Ring of Law, the one running north from the Shrine of Thaurissan side toward the Domicile. His quest, Ever After, opens at level 48.", "Reaching him takes careful jumping along a narrow platform by the wall. He despawns about five minutes after your group first enters, so move fast or reset. Finish before touching the ledge door: it sends you to Lord Incendius with no way back." },
-      bullets = { "Rewards: Traveler's Symbols toy, Student Fodder and Premo's Poise-Demanding Uniform.", "The toy leaves a sign with preset messages, visible to others for an hour.", "Toy cooldown is 30 minutes." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/players-found-a-hidden-blackrock-depths-quest-that-rewards-a-secret-toy-in-wow-forever/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s499ab637eb-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s499ab637eb-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s499ab637eb-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s6ce652bd50",
-      time = 1796328392,
-      category = "News",
-      headline = "Raid lockouts are weekly: here are the reset times for every region",
-      dek = "Barrow Deeps, Hyjal Summit and Onyxia all share one weekly reset, so plan your raid nights around your region's day.",
-      body = { "Blizzard has posted its official raid overview, and the big confirmation is weekly lockouts. All three raids in a region reset together, once a week, so you get one shot per lockout at each instance.", "Blizzard's own post puts the global unlock on December 9 at 3:00 pm PST for level 60 characters. Some fan sites printed a later hour, so go by the official announcement and keep an eye on the launcher.", "Quick sizes: Barrow Deeps is a 10-player raid with eight bosses and entrances from Mount Hyjal, Winterspring and Blackmaw Hold. Hyjal Summit takes 20 players through 13 bosses with branching paths. Onyxia's Lair in Dustwallow Marsh wants 40, fire resistance, and a Drakefire Amulet in every bag." },
-      bullets = { "NA and LatAm: raids reset Tuesdays at 7:00 am PST.", "Europe: raids reset Wednesdays at 5:00 am CET.", "Korea: Thursdays at 8:00 am KST. Taiwan: Thursdays at 7:00 am CST.", "Onyxia: the Drakefire Amulet only has to be in your inventory, not equipped." },
-      sources = {
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24320506",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-raid-release-and-reset-times-onyxia-attunement-other-details/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
-        },
-      },
-      images = {
-        {
-          file = "news\\s6ce652bd50-1",
-          credit = "Blizzard",
-        },
-        {
-          file = "news\\s6ce652bd50-2",
-          credit = "Blizzard",
-        },
-        {
-          file = "news\\s6ce652bd50-3",
-          credit = "Blizzard",
-        },
-      },
-    },
-    {
-      id = "sfe097e3d99",
-      time = 1796326216,
-      category = "News",
-      headline = "Taldramir, Forever's first legendary, is a healer staff",
-      dek = "Healers, this one is yours, but Blizzard says forging it will take the whole guild and few players will carry one.",
-      body = { "Blizzard revealed Taldramir, the Whispering Wood, about a month ago without saying who it was for. On this week's podcast the team settled it: it is a healer legendary.", "The developers want it to feel truly legendary, which means a big investment from the whole raid or guild, not just the healer who ends up holding it. They also said plainly they do not want everyone running around with one." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/the-first-legendary-weapon-is-coming-to-wow-forever-and-its-a-healing-staff/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sfe097e3d99-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s95d57f63ea",
-      time = 1796325306,
-      category = "Guides",
-      headline = "Every Tier 3 campfire feature and which boss drops it",
-      dek = "Tier 3 campfire blueprints drop from endgame dungeon bosses and can be bought on the Auction House, unlocking crafting stations and buffs.",
-      body = { "Tier 3 campfire features unlock at 300 profession skill, and the Expert Campfire Kit needs 220. Each comes from a blueprint dropped by an endgame dungeon or stronghold boss, and since they are not bind on pickup you can also buy them on the Auction House.", "Each blueprint is used up when placed, and all of them share a one-hour placement cooldown. They add crafting stations, buffs and profession utility to your fire." },
-      bullets = { "Blacksmithing Master Forge: Golem Lord Argelmach, Blackrock Depths.", "Tailoring Loom: Baroness Anastari, Stratholme.", "Alchemy Laboratory: Ras Frostwhisper, Scholomance.", "Fishing Hut: Jammal'an the Prophet, Temple of Atal'Hakkar." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/every-tier-3-campfire-feature-in-wow-forever-and-what-it-does/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s95d57f63ea-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s187e26f16a",
-      time = 1796324141,
-      category = "News",
-      headline = "A pirate-themed 10-player raid is teased for Forever",
-      dek = "Beyond next week's raids, Blizzard showed a glimpse of a future 10-player pirate raid at the end of the latest podcast.",
-      body = { "The latest Forever podcast closed with a trailer teasing a new 10-player raid with a pirate theme. No release window was given.", "Screenshots from the footage suggest bosses that may include an Ogre and a Dwarf pirate captain. Grab your eyepatch and wait for more." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
-        },
-      },
-      images = {
-        {
-          file = "news\\s187e26f16a-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s187e26f16a-2",
-          credit = "Wowhead",
-          caption = "Azshara Crater",
-        },
-        {
-          file = "news\\s187e26f16a-3",
-          credit = "Wowhead",
-          caption = "Horde starting area",
         },
       },
     },
