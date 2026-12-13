@@ -1,9 +1,42 @@
--- Azeroth After Dark news edition 2026-12-12. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-13. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797119117,
-  edition = "2026-12-12",
+  generated = 1797166862,
+  edition = "2026-12-13",
   stories = {
+    {
+      id = "sa06fd24500",
+      time = 1797120784,
+      category = "Community",
+      headline = "Dawn Waker secret solved: 40-player fight yields Eluvi'tor sword",
+      dek = "The hidden questline ends in a raid-sized dragon fight, a main-hand sword and a wisp pet, and some think there's more to come.",
+      body = { "It took nearly a month, but players have reached the end of the Dawn Waker, the secret questline with no quest giver. It starts with the Ancient Heirloom ring from the Coming of Age quest on Zephras Isle and the Night Watchman's Torch from Duskwood, then sends you hunting for a hidden Ancient Hilt in the Ruins of Ban'aethal.", "From there the trail winds through Ashenvale, Feralas, Azshara, Winterspring, Mount Hyjal and Dire Maul. Alliance players get a hidden Darkshore step: farm 20 Mathystral Amulet Fragments from the Stormscale naga at the Ruins of Mathystra, combine them, and use the amulet at an underwater Fathom Stone to summon Baron Marinous. Horde players take on Baron Aquanis in Blackfathom Deeps instead.", "The finale is a 40-player fight against Altairus back on Zephras Isle. Set the bound Ancient Hilt in front of him, let his fire breath hit it, and have two players channel Eluvi'ana and Quel'Serrar onto it. The prize is Eluvi'tor, a main-hand sword, plus the Shen'dorei Wisp pet.", "Not everyone is convinced the story is over. Some players suspect it is leading toward a legendary down the line, but Blizzard hasn't said a word yet." },
+      bullets = { "Start: Ancient Heirloom ring from the Coming of Age quest on Zephras Isle.", "Darkshore: 20 Mathystral Amulet Fragments summon Baron Marinous; Onu's turn-in also offers low-level rewards.", "Eluvi'tor on-use: +25 Spirit and full Health regen in combat for 20 sec, 3 min cooldown.", "Bonus: the Shen'dorei Wisp pet for finishing the whole chain." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forevers-biggest-secret-has-finally-been-solved-revealing-a-40-player-encounter/",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-discover-hidden-darkshore-boss-summoned-with-20-naga-fragments/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sa06fd24500-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sa06fd24500-2",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sa06fd24500-3",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "s61d3873d1f",
       time = 1797055357,
@@ -53,6 +86,10 @@ AzerothAfterDarkNews = {
         {
           name = "Wowhead",
           url = "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
+        },
+        {
+          name = "Blizzard",
+          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
         },
       },
       images = {
@@ -249,6 +286,27 @@ AzerothAfterDarkNews = {
         {
           file = "news\\se0e2253b23-2",
           credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sd5f1e92c99",
+      time = 1796939008,
+      category = "News",
+      headline = "300-plus new items found in Forever's first raids, some with odd tricks",
+      dek = "Gear that reacts to the time of day, full bags or swimming is dropping now, so check your loot before you vendor it.",
+      body = { "Guilds piling into the first Forever raid tier turned up more than 300 new items in a single day, according to Wowhead, and plenty of them come with unusual effects.", "Some pieces, like the Nightsaber Leggings and Dawnbloom Bracers, get stronger at certain times of day, and one item changes its effect with the time of year. Plate wearers can find the Warplate of Burden, which grants bonus strength when your bags are completely full, and the Stillwater Striders are made for swimming.", "Other drops add or shed threat, lower your chance to be hit by certain crowd control, help you dodge knockbacks or cleanse poisons. And then there's Key to the Kingdom, a key-shaped staff with an effect of the same name. Nobody knows yet what it opens." },
+      bullets = { "Time-of-day gear: Nightsaber Leggings, Moonwoven Leggings, Dawnbloom Bracers, Bulwark of Lost Seasons.", "Warplate of Burden: bonus strength for plate wearers when bags are full.", "Threat gear: Starlight Throwing Knives, Robe of Veiled Stars, Moonmist Mask.", "Mystery: the Key to the Kingdom staff and its effect of the same name." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
+        },
+      },
+      images = {
+        {
+          file = "news\\sd5f1e92c99-1",
+          credit = "Wowhead",
         },
       },
     },
