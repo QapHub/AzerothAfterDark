@@ -1,8 +1,8 @@
--- Azeroth After Dark news edition 2026-12-13. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-14. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797166862,
-  edition = "2026-12-13",
+  generated = 1797253234,
+  edition = "2026-12-14",
   stories = {
     {
       id = "sa06fd24500",
@@ -302,6 +302,10 @@ AzerothAfterDarkNews = {
           name = "Wowhead",
           url = "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
         },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/from-healing-at-night-to-skinning-humanoids-wow-loot-is-getting-weird/",
+        },
       },
       images = {
         {
@@ -436,27 +440,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\s1b15eb1f5f-1",
           credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s4efe14fda7",
-      time = 1796602016,
-      category = "News",
-      headline = "Bug lets players learn removed talents like Improved Serpent Sting",
-      dek = "It is clearly a bug, and using it right before raids open December 9 could invite action from Blizzard. Best to leave it alone.",
-      body = { "YouTuber Dave on Dev has found a bug in WoW: Forever. Some old talents that were taken out of the visible talent trees are still in the game files, and with a macro they can be picked, learned and actually do something.", "His example is Improved Serpent Sting, the original 5-point Classic talent. Once he had spent enough points to pass the talent gate, a macro let him learn all five ranks. The Serpent Sting tooltip changed and his pool of free talent points went down, so the talent was really applied. He also points to a second version of Lightning Reflexes that can be turned on the same way.", "Wowhead's advice is simple: don't do it. This is an obvious bug, and with the Global Raid Release coming on December 9, Blizzard is very likely to act against anyone caught using hidden talents. Keep your build to what the tree shows you." },
-      bullets = { "Removed talents are still in the game files and can be learned with a macro.", "Example: all 5 ranks of Improved Serpent Sting, which changes the Serpent Sting tooltip.", "A second version of Lightning Reflexes can also be activated.", "Using it risks action from Blizzard ahead of the December 9 raid release." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on",
-        },
-      },
-      images = {
-        {
-          file = "news\\s4efe14fda7-1",
-          credit = "Wowhead",
         },
       },
     },
