@@ -1,9 +1,168 @@
--- Azeroth After Dark news edition 2026-12-14. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-15. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797253234,
-  edition = "2026-12-14",
+  generated = 1797339738,
+  edition = "2026-12-15",
   stories = {
+    {
+      id = "s284d69a8ba",
+      time = 1797305683,
+      category = "News",
+      headline = "PvP gear buffs coming: epic armor to ilvl 68, chests and legs to 70",
+      dek = "Grinding honor? Your epic PvP set and Rank 14 weapons are about to get stronger, likely confirmed in the next hotfix update.",
+      body = { "Raid loot isn't the only thing getting a lift. Blizzard says it has been working on PvP item updates, and the epic PvP gear is moving up in item level.", "The work should wrap up soon, probably within a day by Blizzard's estimate, and the changes will be confirmed in the next round of hotfix notes. Until then, treat the numbers as the plan rather than live." },
+      bullets = { "Epic PvP armor moving to item level 68.", "Epic PvP chests and legs moving to item level 70.", "Rank 14 High Warlord and Grand Marshal weapons moving to item level 68.", "Rank 14 weapon stats shifting toward Stamina." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/pvp-gear-adjustments-coming-as-well-here-are-the-details/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s284d69a8ba-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s284d69a8ba-2",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s22f5f234f6",
+      time = 1797297428,
+      category = "Hotfixes",
+      headline = "December 14 hotfixes: raid loot buffs live, Winter's Chill reworked",
+      dek = "Your raid drops just got better, Frost Mages apply Winter's Chill differently, and Hyjal's Underdusk Frenzies hit far softer.",
+      body = { "The promised raid loot buffs are now live. Most gear from Barrow Deeps, Hyjal Summit and Onyxia's Lair got a modest upgrade, and Wowhead counts over 350 items touched. Many weapons went from item level 65 to 70, and plenty of armor from 65 to 68, often with stats reshuffled toward hit, crit or spell power.", "Blizzard says it was careful here, citing its long-term promise to keep player power growth in check while still rewarding the effort it takes to get a raid together.", "Mages should note the Winter's Chill change: the proc chance now scales with how long your Frostbolt cast is compared to the maximum rank's cast, so lower ranks no longer race to five stacks faster or slower than max rank." },
+      bullets = { "Mage: Winter's Chill chance from Frostbolt now scales with Frostbolt cast time versus the max-rank cast time.", "Mage: A 1-second Frostbolt with Improved Frostbolt has a 40% chance to apply Winter's Chill.", "Items: Most raid gear from Barrow Deeps, Hyjal Summit and Onyxia's Lair modestly improved.", "Items: Many raid weapons raised from item level 65 to 70, much armor from 65 to 68.", "Barrow Deeps: Fixed spells failing while Power Overwhelming and Clearcasting were both active.", "Hyjal Summit: Underdusk Frenzies' melee power significantly reduced.", "Spells: Power Overwhelming can no longer be taken outside raid instances.", "Mount Hyjal: More guards posted at the Summit of Eternity flight point to cut down on brawling.", "NPCs: Miranda Breechlock no longer gives Horde players garbled dialog on replacement commissions.", "Quests: Katrana Prestor and Bolvar stay available longer for The True Masters during The Great Masquerade." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/winters-chill-proc-changes-raid-loot-buffs-and-more-wow-forever-hotfixes-december-14th/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384230/patch-wow-forever-hotfixes-december-14-2026",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384226/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s22f5f234f6-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s22f5f234f6-2",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s22f5f234f6-3",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s48a4f32638",
+      time = 1797293672,
+      category = "Guides",
+      headline = "Onyxia's Rallying Cry buff is stronger in Forever and great for leveling",
+      dek = "Hang around a capital and you can catch a two-hour buff with crit, attack power and spell power for dungeons and questing.",
+      body = { "Now that Onyxia is down, players are turning in her head, and every turn-in gives everyone in any capital city Rallying Cry of the Dragonslayer for two hours. In Forever it is beefier than the Classic version.", "With the megaservers, you shouldn't wait long for someone to pop it, especially at night. It doesn't work inside raid instances, but it does in dungeons and the open world, which makes it a huge boost for leveling characters." },
+      bullets = { "10% critical strike chance.", "140 attack power and 80 spell power.", "Lasts 2 hours; works in dungeons and the open world, not in raids." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384221/rallying-cry-of-the-dragonslayer-world-buff-is-fantastic-for-leveling-in-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s48a4f32638-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s48a4f32638-2",
+          credit = "Wowhead",
+          caption = "Rallying Cry",
+        },
+      },
+    },
+    {
+      id = "se35caeb06d",
+      time = 1797283973,
+      category = "Community",
+      headline = "First legendary staff drop: Nythus gives up Twisted Bough on EU",
+      dek = "The Taldramir quest chain has begun, but the epic version is so close in stats that the grind may not pay off for everyone.",
+      body = { "The first Twisted Bough of the World Tree, the epic step toward the legendary Taldramir, the Whispering Wood, has dropped from Nythus the Dreambound in Hyjal Summit. A player from the guild Nihilum on an EU Normal realm picked it up and has started the quest chain.", "Don't expect a finished legendary soon. The farm looks heavy enough that it may stretch into the next raid tier, and Blizzard has said the staff is meant to be a whole-raid effort.", "Stat-wise, the legendary only adds a couple of Intellect and a bit of healing over the epic, so its wisp proc has to carry it. A materials list is circulating on Reddit, but it is unverified." },
+      bullets = { "Drops from Nythus the Dreambound in Hyjal Summit.", "Legendary adds +2 Intellect and +7 Healing over the epic.", "Community is split on whether the proc makes the grind worth it." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forevers-first-legendary-staff-just-dropped-but-the-epic-is-nearly-identical/",
+        },
+      },
+      images = {
+        {
+          file = "news\\se35caeb06d-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sfd32cd9cae",
+      time = 1797277867,
+      category = "Guides",
+      headline = "Raid loot mostly mapped, but four Barrow Deeps bosses stay locked",
+      dek = "Check which bosses drop your upgrades before raid night; the last Barrow Deeps wing needs Honored with The Watchers.",
+      body = { "Forever's three Tier 1 raids have been open a few days and most of their loot is now known. Five Barrow Deeps bosses are reachable: Chillhowl, Elder Tangleclaw, Well of Sorrow, Khalith the Dreadspinner and Amethrax.", "The final four, Del'lynar Songwood, Ravus and Darlissa, Sonya Darkhallow and Umbrinoth, sit behind a gate opened by the Brooch of the Wardens, which needs at least Honored with The Watchers, so they are out of reach this week.", "All thirteen Hyjal Summit bosses are open, though kills on the later ones are scarce and some loot is still unknown. Onyxia returns as Forever's first 40-player raid with tougher mechanics and upgraded loot." },
+      bullets = { "Barrow Deeps: five bosses open now, four locked behind the Brooch of the Wardens gate.", "The gate needs at least Honored with The Watchers.", "Hyjal Summit: all 13 bosses available, some late-boss loot still undiscovered." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/check-which-wow-forever-bosses-drop-your-upgrades-before-raid-night/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sfd32cd9cae-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sfc04c5e082",
+      time = 1797275526,
+      category = "Maintenance",
+      headline = "Login problem after patch 1.60.1.71427 has been fixed",
+      dek = "If the new patch locked you out of the servers earlier, you should be able to log in again now.",
+      body = { "Shortly after build 1.60.1.71427 went out to live servers, players who downloaded it found they could not log in. Those already in game were advised to stay put and not log out.", "The issue is now marked as fixed. If you still can't get in, make sure your client has finished updating and try again." },
+      bullets = { "Affected build: 1.60.1.71427.", "Only players who had downloaded the patch were locked out.", "Status: fixed." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update",
+        },
+      },
+      images = {
+        {
+          file = "news\\sfc04c5e082-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sfc04c5e082-2",
+          credit = "Wowhead",
+        },
+      },
+    },
     {
       id = "sa06fd24500",
       time = 1797120784,
@@ -311,135 +470,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\sd5f1e92c99-1",
           credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "se27923cb7e",
-      time = 1796717418,
-      category = "News",
-      headline = "New short story stars Wild King Blackthorne of the Hyjal raid",
-      dek = "A first look at the man who is likely waiting at the end of Forever's Hyjal raid, and what he wants.",
-      body = { "Blizzard has released a new WoW: Forever short story, The Road to Eternity, starring the Wild King Blackthorne. He is a boss in the upcoming Hyjal raid, and Icy Veins reckons he is likely the final one.", "On Mount Hyjal, Blackthorne wins over followers with promises of destiny, freedom and eternal life. He is chasing true immortality again and holds little love for Malfurion, pointing to the night elves losing their immortality as his justification.", "It is a shorter tale this time, presented as a special reading. Grab a snack between pulls and give it a watch." },
-      bullets = { "Written by Jonathan Maberry, illustrated by Surfside 3D.", "Narrated by Robbie Daymond as Blackthorne.", "Available on the World of Warcraft news site." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/new-hyjal-raid-short-story-the-road-to-eternity/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft",
-        },
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315648",
-        },
-      },
-      images = {
-        {
-          file = "news\\se27923cb7e-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\se27923cb7e-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\se27923cb7e-3",
-          credit = "Blizzard",
-        },
-      },
-    },
-    {
-      id = "sc3253e3f50",
-      time = 1796693101,
-      category = "Hotfixes",
-      headline = "Hotfixes: class tuning goes live, boss BoP loot limited to the kill",
-      dek = "Rogues, Druids, Paladins, Priests and Shamans all play differently tonight, and late joiners can no longer grab boss BoP loot.",
-      body = { "The rest of the class tuning pass is now live in WoW: Forever. Hunters got their nerfs before the weekend, and the December 7 hotfixes bring the remaining changes for Druids, Paladins, Priests, Shamans and, most of all, Rogues. Blizzard says the goal is to pull under- and over-performing classes closer together now that plenty of players have reached 60.", "The same batch also closes the bug that let players pick up early-development Priest and Hunter talents. Those talents are gone and any points spent on them have been refunded, so check your talent tree before you head out.", "One rule change worth knowing before a dungeon run: Bind-on-Pickup rewards from a boss now only go to players who were there when it died, and that includes the Tribute chest at the end of Dire Maul. Blizzard also says more tuning will come as players gear up, and it will announce those changes ahead of time." },
-      bullets = { "Priest and Hunter: early-development talents removed, and points spent on them refunded.", "Rogue: Eviscerate up 11%, Deadly Poison up 35%, Instant Poison up 20%, Garrote and Rupture up 18%.", "Rogue, Assassination: Mutilate now 100% weapon damage and deals 50% more to Poisoned targets (was 20%).", "Rogue, Subtlety: Hemorrhage now 145% weapon damage (210% with a dagger) and boosts Rupture and Garrote 40%.", "Druid: Lacerate weapon damage per stack doubled to 20%; Natural Reaction and Thick Hide buffed.", "Druid: threat multipliers lowered on Maul, Lacerate and Primal Bite.", "Paladin: Righteous Fury threat bonus raised to 80%; Seal of Fury, Judgement of Fury and Holy Shield damage cut ~18%.", "Paladin, Holy: Holy Shock base healing up 20%, and Oath of Light benefits up about 50%.", "Priest, Shadow: Shadow Weaving now 3% per stack; Improved Mind Flay ramps 18/25% per tick (was 10/20%).", "Shaman, Elemental: Call of Thunder halves Lightning Bolt and Chain Lightning cost; Lightning Mastery now 2 min.", "Dungeons: boss BoP loot only goes to players present for the kill, Dire Maul Tribute chest included.", "Quests: more buzzards for Badlands Reagent Run; Black Dragonflight Molt now drops for the whole party." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/class-tuning-bop-items-in-dungeons-wow-forever-hotfixes-december-7th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
-        },
-      },
-      images = {
-        {
-          file = "news\\sc3253e3f50-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sc3253e3f50-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "secb5e15a61",
-      time = 1796683973,
-      category = "Hotfixes",
-      headline = "Hotfix cuts vendor price of six endgame dungeon mats by 80%",
-      dek = "If you were farming Golem Hearts or Undeath Engines to sell to a vendor, that gold just shrank a lot.",
-      body = { "A recent hotfix has taken a big bite out of vendor prices on the six new crafting materials that drop in WoW: Forever's endgame dungeons. Each one now sells to a vendor for 80% less than before.", "The same round of hotfixes also made the valuables inside the Undermine Satchel, the reward from the weekly quest, Bind on Pickup. You can still vendor them yourself, but you can no longer trade them. Wowhead notes the Golden Statue from that bag is listed but has not been spotted in-game yet." },
-      bullets = { "Affected mats: Golem Heart, Maker's Spark, Essence of Anarchy, Undeath Engine, Bottled Screams, Lich's Index Finger.", "They drop in Blackrock Depths, Shaper's Terrace, Stratholme and Scholomance.", "Undermine Satchel: Gold Nugget, Huge Quartz Gem, Silver Necklace, Gold Ring and Golden Statue are now BoP." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384132/vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\secb5e15a61-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s7533693927",
-      time = 1796659200,
-      category = "Guides",
-      headline = "Raid prep: what stacks and what doesn't with Forever consumables",
-      dek = "Before you spend gold on raid buffs, know which ones overwrite each other so nothing goes to waste.",
-      body = { "Consumables in WoW: Forever are a bit trickier than grabbing a flask and a stack of potions, so Wowhead has put together a cheat sheet on what stacks with what.", "The headline rules: you can run a flask and elixirs together, elixirs are not split into Battle and Guardian, and potions sit on a shared cooldown. Elixirs and Juju allow one per stat, and if two give the same stat, only the stronger one counts.", "You do not need every category filled. The point is to pick what helps you and skip anything that would just overlap." },
-      bullets = { "Flask: one at a time, stacks with every other category.", "Well Fed food: one at a time, but Dragonbreath Chili stacks on top of it.", "Weapon imbue and oil or stone: one of each per weapon, and they stack with each other.", "Potions share a 2-minute cooldown; runes, Healthstones and Mana Gems share another." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s7533693927-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s1b15eb1f5f",
-      time = 1796648738,
-      category = "Events",
-      headline = "Darkmoon Faire sets up in Mulgore outside Thunder Bluff",
-      dek = "Free 2-hour buffs from Sayge and ticket prizes are a short flight away for the Horde this week.",
-      body = { "The Darkmoon Faire is back, and this month it is the Horde's turn. The carnival has set up in Mulgore, on the lower rise near Thunder Bluff's elevators.", "Horde players can fly straight to Thunder Bluff. Brave Alliance visitors can take the boat from Booty Bay to Ratchet and make the run from there.", "Talk to Sayge for a free 2-hour fortune buff, and turn in Darkmoon Prize Tickets from repeatable quests to Gelvas Grimegate for prizes. Get there before the Faire packs up and moves on." },
-      bullets = { "Sayge's buffs include +10% Damage (1+1), +10% Stamina (3+1) and +10% Agility (3+3).", "Other Sayge picks give +25 All Resistances, or +10% Armor, Spirit, Intellect or Strength.", "Prizes range from a 5-ticket Darkmoon Flower to the 1200-ticket Amulet and Orb of the Darkmoon.", "A Darkmoon Storage Box costs 50 tickets." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/darkmoon-faire-returns-today-free-buffs-and-rewards-await-in-thunder-bluff/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s1b15eb1f5f-1",
-          credit = "Icy Veins",
         },
       },
     },
