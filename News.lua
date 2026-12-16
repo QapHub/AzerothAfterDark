@@ -1,9 +1,273 @@
--- Azeroth After Dark news edition 2026-12-15. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-16. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797339738,
-  edition = "2026-12-15",
+  generated = 1797426282,
+  edition = "2026-12-16",
   stories = {
+    {
+      id = "s3d8a82a9b2",
+      time = 1797388632,
+      category = "News",
+      headline = "Blizzard admits raids missed the mark, bigger nerfs start Dec 16",
+      dek = "Almost every boss in Hyjal Summit and Barrow Deeps loses health and damage, so your consumable bill should finally shrink.",
+      body = { "The WoW: Forever team says Hyjal Summit and Barrow Deeps launched harder and pricier on consumables than they intended. Last week's hotfixes helped, but their data shows groups still can't progress steadily without burning through flasks and potions.", "Starting December 16, nearly every encounter in both raids gets what the developers call impactful cuts to health and damage. The aim is to land closer to what players expect from an opening raid tier. The one exception is the hidden boss Umbrinoth, who stays untouched as an optional challenge.", "Blizzard is also weighing targeted changes to how easy consumables and materials are to get, and plans to talk more about raid tuning and consumes on the WoW: Forever Podcast in January. If you are mid-progression tonight, an easier week may be just around the corner." },
+      bullets = { "Raids: health and damage cuts to almost every boss in Hyjal Summit and Barrow Deeps, starting December 16.", "Umbrinoth, the hidden Barrow Deeps boss, is not being changed.", "Consumable and material availability changes are under discussion, with nothing to share yet.", "More detail promised on the WoW: Forever Podcast in January." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/is-blizzard-going-too-far-more-wow-forever-raid-nerfs-coming/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
+        },
+      },
+      images = {
+        {
+          file = "news\\s3d8a82a9b2-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s3d8a82a9b2-2",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s7c2baec126",
+      time = 1797385832,
+      category = "Hotfixes",
+      headline = "Over 250 items buffed: PvP sets, tier gear and Barrow Deeps rings",
+      dek = "If you already own PvP pieces, tier helms or robes, or a Warden's Signet, your gear just got a free upgrade.",
+      body = { "A fresh round of hotfixes raised the item level and stats on more than 250 items. The list covers the PvE tier pieces, the Premier PvP set pieces for every class, and the reputation rings from Barrow Deeps.", "Most pieces get a small bump to each stat along with the higher item level, plus extra armor. Nothing to do on your end: check your bags and your character sheet, since the upgrades apply to gear you already have." },
+      bullets = { "Tier gear: Manaflare, Demonheart and Conviction robes raised from item level 65 to 72.", "Tier gear: class helms such as Helm of Glory and Justice Crown raised from item level 68 to 70.", "Barrow Deeps: all four Warden's Signet reputation rings raised from item level 65 to 70.", "PvP: Premier set chests and legs raised from item level 65 to 70.", "PvP: other Premier set pieces like helms, bracers, belts, gloves and boots raised from 65 to 68.", "Stats: most buffed items gain about one point per stat and a little more armor." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384255/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow",
+        },
+      },
+      images = {
+        {
+          file = "news\\s7c2baec126-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "sf62089881a",
+      time = 1797379158,
+      category = "News",
+      headline = "Forever PTR opens with SD models for Skyborne and their Druid forms",
+      dek = "A first look at the Skyborne in standard definition, including bear, cat, moonkin and travel forms, plus new Shaman totems.",
+      body = { "The WoW: Forever PTR is now available, and dataminers have already turned up the SD models for the Skyborne.", "Along with the base Skyborne models, the PTR files include new Skyborne Druid forms for Bear, Cat, Moonkin and Travel Form, as well as new Shaman totems. Worth a peek if you are planning a Skyborne alt." },
+      bullets = { "PTR: the WoW: Forever test realm is now available.", "Skyborne: SD character models found in the game files.", "Druid: new Skyborne Bear, Cat, Moonkin and Travel forms datamined.", "Shaman: new totem models datamined." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
+        },
+      },
+      images = {
+        {
+          file = "news\\sf62089881a-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sf62089881a-2",
+          credit = "Wowhead",
+          caption = "Skyborne SD",
+        },
+        {
+          file = "news\\sf62089881a-3",
+          credit = "Wowhead",
+          caption = "Skyborne SD",
+        },
+      },
+    },
+    {
+      id = "saa8050e788",
+      time = 1797371656,
+      category = "Hotfixes",
+      headline = "December 15 hotfixes: raid trash 15% weaker, healer buffs now live",
+      dek = "Raid trash and several bosses hit softer, and Holy Paladins, Priests, Shamans and Warriors get their promised buffs.",
+      body = { "The weekly reset brought another batch of hotfixes. The healer and Warrior PvP changes previewed on December 11 are now in, giving Paladins, Priests and Shamans a lot more healing and mana efficiency, and Arms and Fury Warriors more punch.", "Both new raids got softer too. Every non-boss enemy in Barrow Deeps and Hyjal Summit has 15% less health, and a long list of boss abilities hit less hard, aimed at easing the heavy healing demands that had healers chugging mana potions.", "A few housekeeping fixes round it out. Several set bonuses that never turned on now work, and if you already finished The Wild King Must Die without a reward, visit Rix Xizzix, the Lost and Found vendor in Booty Bay." },
+      bullets = { "Paladin: Holy Shock base healing doubled, and Oath of Light no longer costs mana.", "Paladin: Illumination refunds 70% of base mana cost (was 50%); Light's Vigil costs 20% less mana.", "Priest: Soul Warding cuts Power Word: Shield mana cost by 60% (was 15%); Penance base healing doubled.", "Priest: Power Infusion now always also affects the Priest and now boosts Power Word: Shield.", "Shaman: Riptide cooldown down to 8 sec (was 12), ticks on cast, and gives a bigger Chain Heal bonus.", "Shaman: Mana Tide Totem grants 25% more mana; Tidal Focus mana savings doubled.", "Warrior: Arms Mortal Strike now deals 150% weapon damage; Spearing Strike now generates 15 Rage.", "Warrior: Protection Iron Will is now a 3-point talent for 5/10/15% shorter Fear and Stun effects.", "Raids: all non-boss enemies in Barrow Deeps and Hyjal Summit have 15% less health.", "Barrow Deeps: Chillhowl, Khalith, Elder Tangleclaw and Well of Sorrow abilities deal 9 to 15% less damage.", "Hyjal Summit: Bandalar Thorns Aura down 15%, Mycosis down 33%, Wild Spirits have 25% less health.", "Items: Rock Sentinel Slicer, Matron's Call and Spirit of Eskhandar 4-piece bonuses now activate." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/raid-nerfs-class-tuning-wow-forever-hotfixes-december-15th/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384248/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\saa8050e788-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\saa8050e788-2",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\saa8050e788-3",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s3ec5146f82",
+      time = 1797367701,
+      category = "News",
+      headline = "Secret ninth boss Umbrinoth found hiding in Barrow Deeps",
+      dek = "Barrow Deeps has one more fight after Sonya Darkhollow, and Blizzard says it will not be nerfed.",
+      body = { "The Barrow Deeps achievement lists eight bosses, but there is a ninth. According to R37r0, resurrecting Sonya Darkhollow after you beat her unlocks the raid's true final boss, Umbrinoth.", "It is a long, demon-flavored fight with marks, Rain of Chaos and a Nether Tear that spawns imps, infernals and an enraged felguard. Ice Bear, first to go 8 of 8, had him down to 23% when he enraged in one logged pull.", "Warcraft Logs has already added Umbrinoth to its rankings. Blizzard has also said he will be left out of the upcoming raid nerfs, since he is meant to be an optional challenge." },
+      bullets = { "Unlock: resurrect Sonya Darkhollow after defeating her to summon Umbrinoth.", "Abilities include Infernal Slash, Mark of Chaos, Mark of Doom, Rain of Chaos and Nether Tear.", "Umbrinoth is excluded from the coming raid nerfs." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384247/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s3ec5146f82-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s3ec5146f82-2",
+          credit = "Wowhead",
+          caption = "Umbranoth",
+        },
+      },
+    },
+    {
+      id = "s3f56a5b91f",
+      time = 1797367300,
+      category = "Guides",
+      headline = "How to open the locked doors to the last Barrow Deeps bosses",
+      dek = "One raider needs the Brooch of the Wardens, and the Watchers reputation behind it takes at least two weeks from scratch.",
+      body = { "The final bosses of Barrow Deeps sit behind locked doors, and only one player in your group needs the key: the Brooch of the Wardens. Start by collecting the corrupted shards that drop from the earlier bosses and combining them into a Corrupted Gemstone.", "Turning that in starts Secret of the Barrow Deeps, which asks for two Arcanite Bars, a Greater Eternal Essence and an Intricate Filigree. The Filigree is sold by Nelanna Keeneye once you reach Honored with The Watchers.", "The smart route is to farm raid trash until Friendly before you kill any bosses, since trash reputation stops there. Boss kills and owl statuettes then carry you well into Honored." },
+      bullets = { "Shards: Chillhowl, Dreadspinner, Tangleclaw and Amethrax shards combine into a Corrupted Gemstone.", "Quest: Secret of the Barrow Deeps needs 2 Arcanite Bar, 1 Greater Eternal Essence and 1 Intricate Filigree.", "Reputation: trash works up to Friendly, each boss gives 750, an Unsullied Owl Statuette gives 1,500.", "Filigree: buy it from Nelanna Keeneye at Honored with The Watchers." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384168/how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosses",
+        },
+      },
+      images = {
+        {
+          file = "news\\s3f56a5b91f-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s3f56a5b91f-2",
+          credit = "Wowhead",
+          caption = "Barrow Deeps Door",
+        },
+      },
+    },
+    {
+      id = "s8a67935379",
+      time = 1797360675,
+      category = "Community",
+      headline = "Ice Bear claims World First 22 of 22 raid tier clear in Forever",
+      dek = "The first guild to beat every boss in Onyxia, Hyjal Summit and Barrow Deeps did it hours after the NA reset.",
+      body = { "Congratulations to Ice Bear. About two and a half hours after the NA weekly reset, Warcraft Logs showed them clearing Barrow Deeps for a world first. With Hyjal Summit and Onyxia already down, that makes them the first guild to finish the whole first raid tier, 22 bosses in all.", "The last three Barrow Deeps bosses were reputation-locked last week, and the reset finally let enough rep land to open the door. No kill video yet, but more should show up as other guilds catch up." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384244/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s8a67935379-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s83150ffaad",
+      time = 1797357595,
+      category = "News",
+      headline = "Final Barrow Deeps bosses drop a trinket that makes you backpedal fast",
+      dek = "The newly opened end bosses bring fresh loot, including a fun escape trinket and a new idol for cat Druids.",
+      body = { "With the doors to the last Barrow Deeps bosses now open, new loot is turning up. Each boss in the 10-player raid drops just one item, so the full list will take a while to fill in.", "The standout is a trinket with 1.5% attack and casting speed whose use effect triples your backpedal speed for 12 seconds, nearly epic mount pace, on a 5 minute cooldown. Feral Druids also get a new cat DPS idol, Idol of Primal Attraction." },
+      bullets = { "Trinket: 200% faster backpedaling for 12 seconds, usable every 5 minutes.", "Druid: new Feral cat idol, Idol of Primal Attraction.", "Weapons spotted so far: Riftbite, Edge of Obsession and Parallax.", "Jewelry spotted so far: The Uncertain Circle, Locket of Forbidden Love and Paradox Band." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384242/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final",
+        },
+      },
+      images = {
+        {
+          file = "news\\s83150ffaad-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s3d9f7b776d",
+      time = 1797355511,
+      category = "Community",
+      headline = "Rogues rule the first week of raid DPS charts in Forever",
+      dek = "Rogue specs top the damage rankings in Hyjal and Barrow Deeps, while Affliction is the most played spec everywhere.",
+      body = { "Icy Veins took a first look at Warcraft Logs for all three Forever raids, and Rogues are having a great week. Subtlety leads top-end DPS in Hyjal Summit, and Rogues hold most of the top spots in Barrow Deeps too.", "Onyxia is the odd one out, where Balance Druids take first place among top players. On popularity, Affliction is the most logged spec in all three raids, while Demonology, Destruction and Arms bring up the rear every time." },
+      bullets = { "Hyjal Summit: over 600K logs, with Subtlety Rogue leading top-percentile DPS.", "Barrow Deeps: about 380K logs, with Rogues filling most of the top DPS spots.", "Onyxia: 239K logs, with Balance Druid on top at the 95th percentile.", "Least played everywhere: Demonology, Destruction and Arms." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/rogues-dominating-most-popular-and-top-dps-specs-for-the-first-week-of-wow-forever-raids/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s3d9f7b776d-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s3d9f7b776d-2",
+          credit = "Icy Veins",
+          caption = "Spec Population",
+        },
+        {
+          file = "news\\s3d9f7b776d-3",
+          credit = "Icy Veins",
+          caption = "95th percentile data by Warcraft Logs",
+        },
+      },
+    },
+    {
+      id = "sa17a63c32d",
+      time = 1797351319,
+      category = "News",
+      headline = "Weekly gold quest returns to Blackmaw Hold, Sunken Temple, Shaper's",
+      dek = "A little extra gold for raid consumables, if you are willing to run some of the least visited dungeons this week.",
+      body = { "After a week in Blackrock Spire, the weekly gold quest is back in Blackmaw Hold, Sunken Temple and Shaper's Terrace. These dungeons do not drop Tier 0 pieces, so they see less traffic, but the payout helps with pricey raid consumables.", "Temper expectations: Wowhead's looter data shows roughly a 50% chance of 10 gold from the Undermine Satchel reward. A weekly quest for Stratholme and Scholomance has also been datamined, though it has not shown up yet." },
+      bullets = { "Dungeons this week: Blackmaw Hold, Sunken Temple and Shaper's Terrace.", "Reward: Undermine Satchel, with about a 50% chance of 10 gold.", "Datamined: a future weekly for Stratholme and Scholomance." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in",
+        },
+      },
+      images = {
+        {
+          file = "news\\sa17a63c32d-1",
+          credit = "Wowhead",
+        },
+      },
+    },
     {
       id = "s284d69a8ba",
       time = 1797305683,
@@ -159,316 +423,6 @@ AzerothAfterDarkNews = {
         },
         {
           file = "news\\sfc04c5e082-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sa06fd24500",
-      time = 1797120784,
-      category = "Community",
-      headline = "Dawn Waker secret solved: 40-player fight yields Eluvi'tor sword",
-      dek = "The hidden questline ends in a raid-sized dragon fight, a main-hand sword and a wisp pet, and some think there's more to come.",
-      body = { "It took nearly a month, but players have reached the end of the Dawn Waker, the secret questline with no quest giver. It starts with the Ancient Heirloom ring from the Coming of Age quest on Zephras Isle and the Night Watchman's Torch from Duskwood, then sends you hunting for a hidden Ancient Hilt in the Ruins of Ban'aethal.", "From there the trail winds through Ashenvale, Feralas, Azshara, Winterspring, Mount Hyjal and Dire Maul. Alliance players get a hidden Darkshore step: farm 20 Mathystral Amulet Fragments from the Stormscale naga at the Ruins of Mathystra, combine them, and use the amulet at an underwater Fathom Stone to summon Baron Marinous. Horde players take on Baron Aquanis in Blackfathom Deeps instead.", "The finale is a 40-player fight against Altairus back on Zephras Isle. Set the bound Ancient Hilt in front of him, let his fire breath hit it, and have two players channel Eluvi'ana and Quel'Serrar onto it. The prize is Eluvi'tor, a main-hand sword, plus the Shen'dorei Wisp pet.", "Not everyone is convinced the story is over. Some players suspect it is leading toward a legendary down the line, but Blizzard hasn't said a word yet." },
-      bullets = { "Start: Ancient Heirloom ring from the Coming of Age quest on Zephras Isle.", "Darkshore: 20 Mathystral Amulet Fragments summon Baron Marinous; Onu's turn-in also offers low-level rewards.", "Eluvi'tor on-use: +25 Spirit and full Health regen in combat for 20 sec, 3 min cooldown.", "Bonus: the Shen'dorei Wisp pet for finishing the whole chain." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forevers-biggest-secret-has-finally-been-solved-revealing-a-40-player-encounter/",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-discover-hidden-darkshore-boss-summoned-with-20-naga-fragments/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sa06fd24500-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sa06fd24500-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sa06fd24500-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s61d3873d1f",
-      time = 1797055357,
-      category = "Patch Notes",
-      headline = "Healer and Warrior buffs land with next week's reset",
-      dek = "Paladin, Priest and Shaman healers get big buffs with next week's reset, and Arms and Fury Warriors get upgrades too.",
-      body = { "Healers who have been running dry in max-level groups, help is on the way. Blizzard says next week's scheduled maintenance brings a tuning pass for Paladins, Priests and Shamans, three healing classes it feels have fallen behind in group content.", "The headline changes: Holy Shock and Penance both have their base healing doubled, and Riptide comes back faster with a bigger Chain Heal bonus. Mana costs come down across the board too.", "Warriors were a late addition to the post, aimed mostly at PvP spots where their spells underperform. Arms gets a harder-hitting Mortal Strike, Fury's Enrage is reworked, and Protection's Iron Will is trimmed to three points. Blizzard will confirm in the hotfix notes once it is all live." },
-      bullets = { "Paladin: Holy Shock base healing doubled; Oath of Light bonuses raised and it no longer costs mana.", "Paladin: Infusion of Light loses charges and cuts Holy Light cast time by 1 sec for its full 15 sec.", "Paladin: Illumination refunds 70% of base mana cost (was 50%); Light's Vigil mana cost down 20%.", "Priest: Penance base healing doubled; Soul Warding discount to Power Word: Shield now 60% (was 15%).", "Priest: Power Infusion now also buffs the Priest, and Power Word: Shield benefits from it.", "Shaman: Riptide cooldown 8 sec (was 12), gains an initial tick and twice the spell power per tick.", "Shaman: Riptide bonus to Chain Heal now 50% (was 25%); Mana Tide Totem grants 25% more mana.", "Shaman: Purification now trims Healing Wave and Chain Heal cast times; Tidal Focus savings doubled.", "Warrior, Arms: Spearing Strike now generates 15 Rage instead of costing it.", "Warrior, Arms: Mortal Strike now deals 150% weapon damage (was 100%).", "Warrior, Fury: Enrage reworked to boost Physical damage after being hit or crit, lasting 12 sec.", "Warrior, Protection: Iron Will becomes a 3-point talent with up to 15% Fear and Stun reduction." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-class-tuning-incoming-next-reset/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s61d3873d1f-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s61d3873d1f-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s535b0b1e96",
-      time = 1797042240,
-      category = "Hotfixes",
-      headline = "Hotfixes: Anara Chillwind nerfed again, low-rank shields buffed",
-      dek = "Hyjal's Anara Chillwind hits softer, and leveling shields and Drain Life got stronger while max ranks stay untouched.",
-      body = { "Another round of hotfixes went live on December 11, and Anara Chillwind in Hyjal Summit takes the biggest hit. Singularity, Starfall and Lunar Venting all deal 35% less damage, and the first two can now be resisted. Lunar Mark hits one fewer target on a longer cooldown.", "Levelers get a boost too: lower ranks of Mage shields, Power Word: Shield and Drain Life are stronger to match current health pools. The max-rank versions stay exactly where they were, so power at level 60 is unchanged.", "The same batch made raid consumables cheaper and longer lasting and improved Undermine Supply Crates; see our separate story for those. And the two mobs waiting outside the Barrow Deeps portal in Winterspring are gone." },
-      bullets = { "Anara Chillwind: Singularity and Starfall damage down 35%, and both can now be resisted.", "Anara Chillwind: Lunar Venting damage down 35%; Starfall's first cast comes 2 sec later.", "Anara Chillwind: Lunar Mark hits 5 targets (was 6), deals 4% less damage, 7 sec longer cooldown.", "Anara Chillwind: Lunar Fire cooldown is 2 sec shorter.", "Mage: low ranks of Ice Barrier, Mana Shield, Fire Ward and Frost Ward absorb more. Max ranks unchanged.", "Priest: Power Word: Shield ranks 1 to 9 absorb 7% to 30% more. Rank 10 unchanged.", "Warlock: Drain Life ranks 1 to 5 drain 9% to 20% more. Rank 6 unchanged.", "World: two enemies outside the Barrow Deeps portal in Winterspring removed.", "Enchanting: disenchanting crafted raid items no longer gives Malleable Essence of Nature." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/consumable-adjustments-riad-boss-tuning-absorb-and-drain-buffs-wow-forever-hotfixes-december-11th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
-        },
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
-        },
-      },
-      images = {
-        {
-          file = "news\\s535b0b1e96-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s535b0b1e96-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sc11e047424",
-      time = 1797040319,
-      category = "News",
-      headline = "Hang on to raid drops: loot buffs planned for December 14",
-      dek = "Most raid drops get better on Monday, so that so-so piece you were about to vendor might become an upgrade.",
-      body = { "Blizzard heard the grumbling about raid loot. A lot of drops simply were not exciting for players who had done serious pre-raid gearing, so the team is reworking a majority of raid items, with the hotfix expected on Monday, December 14.", "Bosses in the first half of each raid get items with better usefulness and utility, while bosses in the back half also get modest item level bumps. Blizzard showed examples from Ancient of Decay, Vaelorian and Sylvestris Dusksong in Hyjal Summit.", "Blizzard stresses it is still keeping a lid on power creep in Forever. The practical advice for tonight: do not vendor or disenchant those raid drops yet, as they may look a lot better next week." },
-      bullets = { "Expected Monday, December 14, via hotfix.", "Early bosses: better stats and utility on drops.", "Later bosses: modest item level increases as well.", "Keep raid drops in your bags until the update lands." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/raid-gear-buffs-coming-soon-to-wow-forever/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
-        },
-      },
-      images = {
-        {
-          file = "news\\sc11e047424-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sc11e047424-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sce6c12a0b2",
-      time = 1797032188,
-      category = "Hotfixes",
-      headline = "Flasks and elixirs get cheaper, and many elixirs now last an hour",
-      dek = "Herb costs on big raid consumables are down and Undermine crates pay out far better, easing the bill for raid night.",
-      body = { "Raid night just got easier on the wallet. After players flagged soaring consumable costs, developer Josh Greenfield said on X that relief was coming, and the December 11 hotfixes delivered: lower herb counts on many potions, elixirs and flasks, plus longer elixir durations.", "Every stat elixir that lasted 30 minutes now lasts a full hour, and the Firewaters go from 20 to 30 minutes. The four big flasks now need 20 of their main herb instead of 30. Several recipes also swap Imbued Vials for Crystal Vials.", "Damaged Undermine Supply Crates, bought with Tarnished Undermine Reals, now give bigger yields weighted toward raid herbs and can hold Dark Rune and Death Lotus. Greenfield also suggested learning fights on lighter consumables and saving the full spread for kill attempts." },
-      bullets = { "Alchemy: 30-minute stat elixirs now last 1 hour; Winterfall and Distilled Firewater last 30 min (was 20).", "Alchemy: Flask of the Titans needs 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10).", "Alchemy: Flasks of Distilled Wisdom and Supreme Power need 20 Dreamfoil (was 30).", "Alchemy: Flask of Chromatic Resistance needs 20 Icecap (was 30) and 6 Mountain Silversage (was 10).", "Alchemy: Major Mana Potion needs 2 Dreamfoil (was 3) and 1 Icecap (was 2).", "Alchemy: Greater Arcane Elixir and Elixir of the Whale each need 2 Dreamfoil (was 3).", "Alchemy: Elixir of the Phalanx needs 2 Sungrass (was 4); Mighty Rage Potion 2 Gromsblood (was 3).", "Alchemy: Elixirs of Sages and the Owl need 3 Dreamfoil (was 4) and a Crystal Vial, not an Imbued Vial.", "Undermine Supply Crate: much bigger yields, better rare odds, and now Dark Rune and Death Lotus.", "Undermine Supply Crate: no longer drops Raw Winter Squid, Stonescale Eel, Devilsaur Leather or Huge Emerald." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384200/adjustments-to-wow-forever-consumables-now-live-duration-increases-and",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384201/undermine-supply-crates-now-drop-more-valuable-rewards",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/consumable-economy-changing-in-future-forever-hotfix/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in",
-        },
-      },
-      images = {
-        {
-          file = "news\\sce6c12a0b2-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sce6c12a0b2-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sce6c12a0b2-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s4e6326f41f",
-      time = 1797002878,
-      category = "Guides",
-      headline = "Every Forever raid boss has a rare item level 75 chase drop",
-      dek = "Each Tier 1 boss has one rarer, stronger drop, so it helps to know which boss holds the piece you are after.",
-      body = { "Icy Veins has rounded up the chase items in Forever's first raids. Tier 1 bosses usually drop item level 65 gear, but every boss in Barrow Deeps, Hyjal Summit and Onyxia's Lair also carries one rarer item at item level 75.", "Early data puts the drop rate around 3% per boss, though the site calls that far from settled. The last four Barrow Deeps bosses are still unknown, since they sit behind a gate opened by the Brooch of the Wardens, which cannot be obtained this week.", "Standouts include Thaloruun, Crown of the Wild King, a strength and agility leather helm, Convergence Plate from Anara Chillwind, and the Black Court Bindings from Onyxia herself." },
-      bullets = { "Chase items are item level 75; regular Tier 1 drops are item level 65.", "Early estimate: about a 3% drop chance per boss.", "All Hyjal Summit and Onyxia's Lair chase items are known.", "Last four Barrow Deeps bosses are gated behind the Brooch of the Wardens." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/these-rare-wow-forever-raid-drops-are-a-step-above-normal-boss-loot/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s4e6326f41f-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s52a9f2c728",
-      time = 1796997600,
-      category = "News",
-      headline = "Blizzard teases a new level 60 outdoor zone with elite areas",
-      dek = "A max-level open-world zone is coming in the same patch as the Druid and Shaman changes, a home for players who love exploring.",
-      body = { "On the WoW: Forever podcast, Kris Zierhut revealed a brand-new outdoor zone built for level 60 characters. Unlike Silithus, Mount Hyjal or the Eastern Plaguelands, which carry players from 57 to 60, this one is meant purely for max level.", "It will have elite areas and is pitched in the spirit of Blade's Edge Mountains and the grounds outside Black Temple from The Burning Crusade. The goal is to give open-world fans something to do at 60 that is not a dungeon or raid. It arrives in the same patch as the Druid and Shaman changes." },
-      bullets = { "Level 60 only, with elite areas.", "Ships in the same patch as the Druid and Shaman changes.", "Inspired by Blade's Edge Mountains and the outside of Black Temple." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch",
-        },
-      },
-      images = {
-        {
-          file = "news\\s52a9f2c728-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sb98564b38c",
-      time = 1796955611,
-      category = "Hotfixes",
-      headline = "Raid nerfs live: 25% less melee damage in Barrow Deeps and Hyjal",
-      dek = "Early and mid raid bosses lost health and damage after a rough launch night, so your raid's next attempt should go smoother.",
-      body = { "After Josh Greenfield admitted the new raids were a bit harder than the team expected on launch night, Blizzard pushed a big tuning pass on December 10. Every enemy in Barrow Deeps and Hyjal Summit now deals 25% less melee damage.", "The focus is on early and mid-tier bosses, which Blizzard said had too much health and asked too much of healers. Many lost 10 to 20% of their health, so fights should be shorter and easier on mana. The final bosses are meant to stay aspirational.", "Known issue: the Hyjal quest The Wild King Must Die currently gives no rewards. Blizzard plans a fix next week and will grant rewards later to anyone who finishes it before then. Hunters also got trap fixes, and Warsong Gulch flag caps now pay 180 honor." },
-      bullets = { "Barrow Deeps and Hyjal Summit: all enemy melee damage reduced 25%.", "Barrow Deeps: Chillhowl, Elder Tangleclaw and Well of Sorrow health cut 20%; Khalith 10%.", "Hyjal Summit: Bandalar, Ancient of Decay and Anara Chillwind health cut 20%.", "Hyjal Summit: Anara's Starfall now shows where it will land and lands 0.5 sec later.", "Hyjal Summit: Snow Giant Frost Nova damage halved; Frostbolt Volley hits 10 targets, less often.", "Hyjal Summit: fixed the Wild King sometimes not casting Dreamfall or Convoke the Spirits.", "Hunter: Explosive Trap now hits consistently, triggers Entrapment, and works from several Hunters at once.", "Hunter: Frost Trap can now be present on a target from multiple Hunters at once.", "Blackrock Spire: Chromatic Elite Guards now respawn with General Drakkisath.", "Blackrock Spire: Rend Blackhand, Pyroguard Emberseer and Lord Valthalak are now Elite.", "Warsong Gulch: flag capture honor raised to 180 (was 80).", "Items: Draconic Infused Emblem is now correctly unique-equipped." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/raid-tuning-hunter-fixes-wow-forever-hotfixes-december-10th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/big-nerfs-wow-forever-raid-tuning-pass-december-10th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-launch-raids-a-bit-harder-than-expected-changes-coming/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sb98564b38c-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sb98564b38c-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sb98564b38c-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "se0e2253b23",
-      time = 1796941794,
-      category = "News",
-      headline = "Hyjal legendary staff Taldramir revealed, and healers will want it",
-      dek = "The Hyjal Summit healer legendary now shows up in game, so expect healers to start lining up on guild loot lists.",
-      body = { "Taldramir, the Whispering Wood, the legendary staff tied to Hyjal Summit, is now visible on live servers after a recent hotfix, and players have been linking it in general chat. Wowhead suggests someone may have picked up the item or quest that kicks off its questline.", "Datamined stats show a staff loaded with intellect and close to 200 healing power. Its proc can attach a healing Wisp to your heal target, and if that player drops below 20% health, the Wisp instantly heals them for the rest of its duration.", "The full questline is still being worked out. If you are not first in line for it, Icy Veins notes the world drop Glowing Brightwood Staff remains a decent healing alternative." },
-      bullets = { "Intellect-heavy staff with close to 200 healing power.", "Proc: heals can spawn a Wisp heal over time on the target.", "The Wisp heals instantly for its remaining duration if the target falls below 20% health." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/your-guilds-healers-are-going-to-want-wow-forevers-legendary-staff/",
-        },
-      },
-      images = {
-        {
-          file = "news\\se0e2253b23-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\se0e2253b23-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sd5f1e92c99",
-      time = 1796939008,
-      category = "News",
-      headline = "300-plus new items found in Forever's first raids, some with odd tricks",
-      dek = "Gear that reacts to the time of day, full bags or swimming is dropping now, so check your loot before you vendor it.",
-      body = { "Guilds piling into the first Forever raid tier turned up more than 300 new items in a single day, according to Wowhead, and plenty of them come with unusual effects.", "Some pieces, like the Nightsaber Leggings and Dawnbloom Bracers, get stronger at certain times of day, and one item changes its effect with the time of year. Plate wearers can find the Warplate of Burden, which grants bonus strength when your bags are completely full, and the Stillwater Striders are made for swimming.", "Other drops add or shed threat, lower your chance to be hit by certain crowd control, help you dodge knockbacks or cleanse poisons. And then there's Key to the Kingdom, a key-shaped staff with an effect of the same name. Nobody knows yet what it opens." },
-      bullets = { "Time-of-day gear: Nightsaber Leggings, Moonwoven Leggings, Dawnbloom Bracers, Bulwark of Lost Seasons.", "Warplate of Burden: bonus strength for plate wearers when bags are full.", "Threat gear: Starlight Throwing Knives, Robe of Veiled Stars, Moonmist Mask.", "Mystery: the Key to the Kingdom staff and its effect of the same name." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/from-healing-at-night-to-skinning-humanoids-wow-loot-is-getting-weird/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sd5f1e92c99-1",
           credit = "Wowhead",
         },
       },
