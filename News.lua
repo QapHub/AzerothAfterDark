@@ -1,9 +1,226 @@
--- Azeroth After Dark news edition 2026-12-16. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-17. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797426282,
-  edition = "2026-12-16",
+  generated = 1797512552,
+  edition = "2026-12-17",
   stories = {
+    {
+      id = "se1a43c3980",
+      time = 1797492049,
+      category = "Hotfixes",
+      headline = "Nythus Brambles now hit 35% harder, Wild King lost 40% not 60%",
+      dek = "Two Hyjal nerfs did not land as written, and one makes Nythus's Crushing Brambles more deadly. Bring a health potion.",
+      body = { "Not every Hyjal Summit nerf went in the way the notes said. On Nythus the Dreambound, Crushing Brambles was supposed to deal 10 percent less damage. Instead, Wowhead's log comparison shows it now hits about 35 percent harder, ticking for around 1,624 Nature damage instead of roughly 1,203.", "That damage cannot be resisted, and a DPS player with 5,000 to 6,000 health can now die a tick sooner. Have a health potion ready if you get rooted, and have everyone swap to the Brambles fast. They and the boss both have less health now, so it costs you little.", "The Wild King's health was listed as cut by 60 percent, but logs show about 40 percent, down from roughly 3.98 million to 2.39 million. He is still a much easier fight than last week, with big cuts to his melee, Dreamfall and Dire Laceration." },
+      bullets = { "Nythus: Crushing Brambles damage went up about 35% instead of the planned 10% cut.", "Nythus: Crushing Brambles can no longer be stunned and have 30% less health.", "The Wild King: health reduced about 40%, not the 60% the notes listed.", "The Wild King: Dreamfall damage down 60%, melee damage down 30%." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
+        },
+      },
+      images = {
+        {
+          file = "news\\se1a43c3980-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s415c6edd9e",
+      time = 1797473066,
+      category = "News",
+      headline = "Raid still shows locked? It's only a Group Finder display bug",
+      dek = "If the Group Finder says last week's raid is still locked, walk in anyway. Blizzard says the lockout really did reset.",
+      body = { "Some players logged in after reset to find the Group Finder still showing lockouts for raids they cleared last week. Blizzard has looked into it and says the problem is only in the interface.", "For every player they checked, the raids had in fact reset. You should be able to zone in and find a fresh instance, so don't cancel the raid night over a stale lock icon." },
+      bullets = { "Bug: Group Finder shows old raid lockouts from last week.", "Blizzard says the raids did reset and can be entered normally." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/weekly-raid-lockout-not-resetting-for-some-players-is-a-visual-bug/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384272/blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-ui-showing",
+        },
+      },
+      images = {
+        {
+          file = "news\\s415c6edd9e-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s415c6edd9e-2",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s4ea0e558c0",
+      time = 1797472360,
+      category = "Hotfixes",
+      headline = "December 16 hotfixes: 22 raid bosses nerfed across both raids",
+      dek = "Barrow Deeps and Hyjal Summit both got a lot easier, from the trash packs to the final bosses, so tonight's raid should go smoother.",
+      body = { "Blizzard said the raids missed the mark, and the December 16 hotfixes are the follow-through. Twenty-two bosses across The Barrow Deeps and Hyjal Summit took nerfs to health, melee, ability damage, recast timers and target counts, with some abilities cut by as much as 60 percent.", "Trash got the same treatment: every non-boss enemy in both raids lost 15 percent health and 10 percent melee damage. Barrow Deeps Crystal Revenants are now immune to crowd control, and Hungering Felhounds can no longer be subjugated or feared, so plan your pulls with that in mind.", "Outside the raids, Fury Warriors get a fix for their Enrage talent, which was not giving the right damage boost after being crit. If your guild bounced off a boss last week, tonight is a good night to go back." },
+      bullets = { "Barrow Deeps and Hyjal Summit: all trash health down 15% and melee damage down 10%.", "Barrow Deeps: Crystal Revenants now immune to crowd control; Hungering Felhounds can't be subjugated or feared.", "Barrow Deeps, Ravus and Darlissa: both bosses lose 40% health and 40% melee damage.", "Barrow Deeps, Amethrax: health and melee damage down 20%, Jagged Wounds now lasts 15 seconds (was 20).", "Barrow Deeps, Well of Sorrow: enrage timer extended by 60 seconds.", "Barrow Deeps, Sonya Darkhallow: health down 20%, Deepening Shadows damage halved.", "Barrow Deeps, Del'lynar Songwood: health down 20%, Runic Tempest and Arcane Orb damage down 33%.", "Hyjal Summit, Time-Lost Battalion: Vaelorian, Basaltus and Astraea each lose 40% health; Boulder Toss down 60%.", "Hyjal Summit, Kathris: health down 20%, Tortured Mind now hits 5 targets (was 7).", "Hyjal Summit, Elder Minderel: health down 20%, stuck encounter creatures now teleport back to players.", "Hyjal Summit, Council of Thorns: boss health down 15%, Treant health down 50%.", "Warrior: Fury Enrage talent now grants the correct damage bonus after being critically hit." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/massive-raid-nerfs-wow-forever-hotfixes-december-16th/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384273/wild-king-nerfed-by-60-health-absolutely-massive-nerfs-to-barrow-deeps-and-hyjal",
+        },
+      },
+      images = {
+        {
+          file = "news\\s4ea0e558c0-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s4ea0e558c0-2",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "sfeaaa40837",
+      time = 1797456535,
+      category = "News",
+      headline = "Hardcore ruleset opens for testing on the Forever 1.60.2 PTR",
+      dek = "You can try permadeath early on the PTR now, though Blizzard warns it may go offline at any moment.",
+      body = { "Blizzard has switched on the Hardcore ruleset on the WoW: Forever PTR for patch 1.60.2, its first round of public testing ahead of the February 4 launch.", "It's an early build, and the PTR could be pulled offline without warning. If you hit a bug, use the in-game issue reporter: hover over the NPC, creature, item or spell and press F6 to fill in the report." },
+      bullets = { "Hardcore ruleset is live on the 1.60.2 PTR for early testing.", "Report bugs by hovering the problem and pressing F6." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/hardcore-ruleset-is-up-for-testing-on-the-wow-forever-1-60-2-ptr/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sfeaaa40837-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sfeaaa40837-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s4e9aaa63af",
+      time = 1797451890,
+      category = "Community",
+      headline = "NetEase asks Chinese Forever players what would make them quit",
+      dek = "A survey for CN players lists ten possible deal-breakers, and Blizzard is already working on the top three.",
+      body = { "NetEase, which runs Blizzard's games in China, sent Forever players a survey about the current raids. It asks whether people are still raiding, what's holding them back, and what they thought of the December 11 to 15 hotfixes.", "It ends by asking players to name the problem that would make them leave if nothing gets better in 30 days. Options include raid costs, weak loot, raids that are too hard, GDKP and ninja-looting, and an auction house run by a few rich players.", "The first three are already on Blizzard's list. They admitted the raids missed the mark, and more nerfs are going in." },
+      bullets = { "Survey went to Chinese Forever players through NetEase.", "Players pick their deal-breaker from ten options if nothing improves in 30 days." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/chinese-wow-forever-players-are-being-asked-what-would-make-them-quit/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s4e9aaa63af-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sd6c3a961ac",
+      time = 1797450535,
+      category = "News",
+      headline = "Wild King quest now rewards a 22-slot bag, the biggest yet",
+      dek = "Beat Hyjal's final boss and you can walk away with the Big Bauble Bag, two slots bigger than the Bottomless Bag.",
+      body = { "A recent hotfix added the Big Bauble Bag, a 22-slot bag and the largest in WoW: Forever so far. The old record holder was the 20-slot Bottomless Bag.", "You get it from the quest The Wild King Must Die, which means beating Hyjal Summit's 13th and final boss. Already did the quest before the hotfix? Your bag is waiting at the Lost and Found vendor in Booty Bay." },
+      bullets = { "Big Bauble Bag: 22 slots, from the quest The Wild King Must Die.", "Finished the quest earlier? Pick it up from the Lost and Found vendor in Booty Bay." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384267/new-22-slot-bag-available-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\sd6c3a961ac-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s23e3e72783",
+      time = 1797444726,
+      category = "News",
+      headline = "Hardcore ruleset launches February 4: one life, no second chances",
+      dek = "Forever's permadeath ruleset has a date and a full rulebook, from opt-in PvP to duels to the death.",
+      body = { "Mark the calendar: the Hardcore ruleset for WoW: Forever goes live worldwide on February 4 at 3:00 pm PST, which is 23:00 GMT. Die there and you stay dead. No corpse runs, no Soulstones, no Reincarnation.", "A fallen character lingers as a ghost so you can say goodbye or hand off the guild. You can also move it to another ruleset through the included Hardcore Character Transfer, where it can resurrect, but it can never come back to Hardcore.", "Blizzard is reshaping a lot to keep things fair. PvP is opt-in with the /pvp command, battlegrounds are off, monsters leash when kited out of their area, and dungeons below level 60 carry a lockout of at least 24 hours. Paladins can't hearth while bubbled.", "For the brave, there's the Duel to the Death, started with /makgora, where the loser's death is permanent. Winners collect a String of Ears buff for bragging rights. Griefing, like kiting elites onto other players, can get an account permanently closed." },
+      bullets = { "Launch: February 4, 3:00 pm PST (23:00 GMT), all regions.", "Dead characters can transfer to other rulesets and resurrect, but never return to Hardcore.", "PvP needs /pvp to flag; battlegrounds and Battlemasters are disabled.", "Dungeons have a 24-hour minimum lockout under level 60; level 60s can't run low dungeons with lowbies." },
+      sources = {
+        {
+          name = "Blizzard",
+          url = "https://worldofwarcraft.blizzard.com/en-us/news/24319210",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384264/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/titles-legacy-rules-dungeon-lockouts-and-grouping-official-hardcore-ruleset-preview/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s23e3e72783-1",
+          credit = "Blizzard",
+        },
+        {
+          file = "news\\s23e3e72783-2",
+          credit = "Blizzard",
+          caption = "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
+        },
+        {
+          file = "news\\s23e3e72783-3",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s48e3990e92",
+      time = 1797438957,
+      category = "News",
+      headline = "Hardcore adds 12 exclusive Legacy Points, five of them solo kills",
+      dek = "Survive long enough in Hardcore and you can earn Legacy Points that also count on your regular characters.",
+      body = { "The 1.60.2 PTR shows 12 new Legacy achievements that only Hardcore characters can earn. Seven are about staying alive: reaching levels 10 through 50, plus levels 30 and 60 on Hardcore with Self-Found.", "The other five are the scary ones. Each asks you to solo a tough named enemy and finish its quest under a level cap, like King Bangalash before 40 or the Spectral Frostwyrm before 58.", "Points work one way. What you earn in Hardcore also counts on other rulesets, but Legacy Points from your other characters will not carry into Hardcore." },
+      bullets = { "Seven points for reaching level milestones on Hardcore, two of them with Self-Found.", "Five points for solo kills: King Bangalash, Overlord Kilgar, Overseer Maltorius, Myzrael, Spectral Frostwyrm.", "Hardcore points carry to other rulesets, but not the other way around." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/ready-to-risk-it-all-hardcore-forever-adds-12-exclusive-legacy-points/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s48e3990e92-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\s48e3990e92-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "s3d8a82a9b2",
       time = 1797388632,
@@ -161,6 +378,10 @@ AzerothAfterDarkNews = {
           name = "Wowhead",
           url = "https://www.wowhead.com/news=384168/how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosses",
         },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/only-one-raider-needs-the-key-to-open-all-of-barrow-deeps-in-wow-forever/",
+        },
       },
       images = {
         {
@@ -208,221 +429,14 @@ AzerothAfterDarkNews = {
           name = "Wowhead",
           url = "https://www.wowhead.com/news=384242/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final",
         },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses",
+        },
       },
       images = {
         {
           file = "news\\s83150ffaad-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s3d9f7b776d",
-      time = 1797355511,
-      category = "Community",
-      headline = "Rogues rule the first week of raid DPS charts in Forever",
-      dek = "Rogue specs top the damage rankings in Hyjal and Barrow Deeps, while Affliction is the most played spec everywhere.",
-      body = { "Icy Veins took a first look at Warcraft Logs for all three Forever raids, and Rogues are having a great week. Subtlety leads top-end DPS in Hyjal Summit, and Rogues hold most of the top spots in Barrow Deeps too.", "Onyxia is the odd one out, where Balance Druids take first place among top players. On popularity, Affliction is the most logged spec in all three raids, while Demonology, Destruction and Arms bring up the rear every time." },
-      bullets = { "Hyjal Summit: over 600K logs, with Subtlety Rogue leading top-percentile DPS.", "Barrow Deeps: about 380K logs, with Rogues filling most of the top DPS spots.", "Onyxia: 239K logs, with Balance Druid on top at the 95th percentile.", "Least played everywhere: Demonology, Destruction and Arms." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/rogues-dominating-most-popular-and-top-dps-specs-for-the-first-week-of-wow-forever-raids/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s3d9f7b776d-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s3d9f7b776d-2",
-          credit = "Icy Veins",
-          caption = "Spec Population",
-        },
-        {
-          file = "news\\s3d9f7b776d-3",
-          credit = "Icy Veins",
-          caption = "95th percentile data by Warcraft Logs",
-        },
-      },
-    },
-    {
-      id = "sa17a63c32d",
-      time = 1797351319,
-      category = "News",
-      headline = "Weekly gold quest returns to Blackmaw Hold, Sunken Temple, Shaper's",
-      dek = "A little extra gold for raid consumables, if you are willing to run some of the least visited dungeons this week.",
-      body = { "After a week in Blackrock Spire, the weekly gold quest is back in Blackmaw Hold, Sunken Temple and Shaper's Terrace. These dungeons do not drop Tier 0 pieces, so they see less traffic, but the payout helps with pricey raid consumables.", "Temper expectations: Wowhead's looter data shows roughly a 50% chance of 10 gold from the Undermine Satchel reward. A weekly quest for Stratholme and Scholomance has also been datamined, though it has not shown up yet." },
-      bullets = { "Dungeons this week: Blackmaw Hold, Sunken Temple and Shaper's Terrace.", "Reward: Undermine Satchel, with about a 50% chance of 10 gold.", "Datamined: a future weekly for Stratholme and Scholomance." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in",
-        },
-      },
-      images = {
-        {
-          file = "news\\sa17a63c32d-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s284d69a8ba",
-      time = 1797305683,
-      category = "News",
-      headline = "PvP gear buffs coming: epic armor to ilvl 68, chests and legs to 70",
-      dek = "Grinding honor? Your epic PvP set and Rank 14 weapons are about to get stronger, likely confirmed in the next hotfix update.",
-      body = { "Raid loot isn't the only thing getting a lift. Blizzard says it has been working on PvP item updates, and the epic PvP gear is moving up in item level.", "The work should wrap up soon, probably within a day by Blizzard's estimate, and the changes will be confirmed in the next round of hotfix notes. Until then, treat the numbers as the plan rather than live." },
-      bullets = { "Epic PvP armor moving to item level 68.", "Epic PvP chests and legs moving to item level 70.", "Rank 14 High Warlord and Grand Marshal weapons moving to item level 68.", "Rank 14 weapon stats shifting toward Stamina." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/pvp-gear-adjustments-coming-as-well-here-are-the-details/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s284d69a8ba-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s284d69a8ba-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s22f5f234f6",
-      time = 1797297428,
-      category = "Hotfixes",
-      headline = "December 14 hotfixes: raid loot buffs live, Winter's Chill reworked",
-      dek = "Your raid drops just got better, Frost Mages apply Winter's Chill differently, and Hyjal's Underdusk Frenzies hit far softer.",
-      body = { "The promised raid loot buffs are now live. Most gear from Barrow Deeps, Hyjal Summit and Onyxia's Lair got a modest upgrade, and Wowhead counts over 350 items touched. Many weapons went from item level 65 to 70, and plenty of armor from 65 to 68, often with stats reshuffled toward hit, crit or spell power.", "Blizzard says it was careful here, citing its long-term promise to keep player power growth in check while still rewarding the effort it takes to get a raid together.", "Mages should note the Winter's Chill change: the proc chance now scales with how long your Frostbolt cast is compared to the maximum rank's cast, so lower ranks no longer race to five stacks faster or slower than max rank." },
-      bullets = { "Mage: Winter's Chill chance from Frostbolt now scales with Frostbolt cast time versus the max-rank cast time.", "Mage: A 1-second Frostbolt with Improved Frostbolt has a 40% chance to apply Winter's Chill.", "Items: Most raid gear from Barrow Deeps, Hyjal Summit and Onyxia's Lair modestly improved.", "Items: Many raid weapons raised from item level 65 to 70, much armor from 65 to 68.", "Barrow Deeps: Fixed spells failing while Power Overwhelming and Clearcasting were both active.", "Hyjal Summit: Underdusk Frenzies' melee power significantly reduced.", "Spells: Power Overwhelming can no longer be taken outside raid instances.", "Mount Hyjal: More guards posted at the Summit of Eternity flight point to cut down on brawling.", "NPCs: Miranda Breechlock no longer gives Horde players garbled dialog on replacement commissions.", "Quests: Katrana Prestor and Bolvar stay available longer for The True Masters during The Great Masquerade." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/winters-chill-proc-changes-raid-loot-buffs-and-more-wow-forever-hotfixes-december-14th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384230/patch-wow-forever-hotfixes-december-14-2026",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384226/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s22f5f234f6-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s22f5f234f6-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s22f5f234f6-3",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s48a4f32638",
-      time = 1797293672,
-      category = "Guides",
-      headline = "Onyxia's Rallying Cry buff is stronger in Forever and great for leveling",
-      dek = "Hang around a capital and you can catch a two-hour buff with crit, attack power and spell power for dungeons and questing.",
-      body = { "Now that Onyxia is down, players are turning in her head, and every turn-in gives everyone in any capital city Rallying Cry of the Dragonslayer for two hours. In Forever it is beefier than the Classic version.", "With the megaservers, you shouldn't wait long for someone to pop it, especially at night. It doesn't work inside raid instances, but it does in dungeons and the open world, which makes it a huge boost for leveling characters." },
-      bullets = { "10% critical strike chance.", "140 attack power and 80 spell power.", "Lasts 2 hours; works in dungeons and the open world, not in raids." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384221/rallying-cry-of-the-dragonslayer-world-buff-is-fantastic-for-leveling-in-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s48a4f32638-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s48a4f32638-2",
-          credit = "Wowhead",
-          caption = "Rallying Cry",
-        },
-      },
-    },
-    {
-      id = "se35caeb06d",
-      time = 1797283973,
-      category = "Community",
-      headline = "First legendary staff drop: Nythus gives up Twisted Bough on EU",
-      dek = "The Taldramir quest chain has begun, but the epic version is so close in stats that the grind may not pay off for everyone.",
-      body = { "The first Twisted Bough of the World Tree, the epic step toward the legendary Taldramir, the Whispering Wood, has dropped from Nythus the Dreambound in Hyjal Summit. A player from the guild Nihilum on an EU Normal realm picked it up and has started the quest chain.", "Don't expect a finished legendary soon. The farm looks heavy enough that it may stretch into the next raid tier, and Blizzard has said the staff is meant to be a whole-raid effort.", "Stat-wise, the legendary only adds a couple of Intellect and a bit of healing over the epic, so its wisp proc has to carry it. A materials list is circulating on Reddit, but it is unverified." },
-      bullets = { "Drops from Nythus the Dreambound in Hyjal Summit.", "Legendary adds +2 Intellect and +7 Healing over the epic.", "Community is split on whether the proc makes the grind worth it." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forevers-first-legendary-staff-just-dropped-but-the-epic-is-nearly-identical/",
-        },
-      },
-      images = {
-        {
-          file = "news\\se35caeb06d-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sfd32cd9cae",
-      time = 1797277867,
-      category = "Guides",
-      headline = "Raid loot mostly mapped, but four Barrow Deeps bosses stay locked",
-      dek = "Check which bosses drop your upgrades before raid night; the last Barrow Deeps wing needs Honored with The Watchers.",
-      body = { "Forever's three Tier 1 raids have been open a few days and most of their loot is now known. Five Barrow Deeps bosses are reachable: Chillhowl, Elder Tangleclaw, Well of Sorrow, Khalith the Dreadspinner and Amethrax.", "The final four, Del'lynar Songwood, Ravus and Darlissa, Sonya Darkhallow and Umbrinoth, sit behind a gate opened by the Brooch of the Wardens, which needs at least Honored with The Watchers, so they are out of reach this week.", "All thirteen Hyjal Summit bosses are open, though kills on the later ones are scarce and some loot is still unknown. Onyxia returns as Forever's first 40-player raid with tougher mechanics and upgraded loot." },
-      bullets = { "Barrow Deeps: five bosses open now, four locked behind the Brooch of the Wardens gate.", "The gate needs at least Honored with The Watchers.", "Hyjal Summit: all 13 bosses available, some late-boss loot still undiscovered." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/check-which-wow-forever-bosses-drop-your-upgrades-before-raid-night/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sfd32cd9cae-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sfc04c5e082",
-      time = 1797275526,
-      category = "Maintenance",
-      headline = "Login problem after patch 1.60.1.71427 has been fixed",
-      dek = "If the new patch locked you out of the servers earlier, you should be able to log in again now.",
-      body = { "Shortly after build 1.60.1.71427 went out to live servers, players who downloaded it found they could not log in. Those already in game were advised to stay put and not log out.", "The issue is now marked as fixed. If you still can't get in, make sure your client has finished updating and try again." },
-      bullets = { "Affected build: 1.60.1.71427.", "Only players who had downloaded the patch were locked out.", "Status: fixed." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update",
-        },
-      },
-      images = {
-        {
-          file = "news\\sfc04c5e082-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sfc04c5e082-2",
           credit = "Wowhead",
         },
       },
