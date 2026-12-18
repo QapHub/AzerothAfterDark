@@ -1,9 +1,161 @@
--- Azeroth After Dark news edition 2026-12-17. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-18. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797512552,
-  edition = "2026-12-17",
+  generated = 1797600673,
+  edition = "2026-12-18",
   stories = {
+    {
+      id = "sec15292df5",
+      time = 1797591735,
+      category = "News",
+      headline = "Wild King's Gray Druid Moose was BoE, now hotfixed to BoP",
+      dek = "Lucky early looters reportedly sold the rare mount for around 15,000 gold before Blizzard quietly locked it down.",
+      body = { "One of Hyjal Summit's flashier drops is the Gray Druid Moose, a rare mount from The Wild King. For a short while it was Bind on Equip, which meant the lucky few could trade it or list it on the Auction House.", "Icy Veins reports listings went for around 15,000 gold. Reports now say Blizzard has quietly hotfixed the moose to Bind on Pickup, so from here on you will need to win it yourself. Anyone who sold one early walked away with a very nice payday." },
+      bullets = { "Gray Druid Moose: a rare mount drop from The Wild King in Hyjal Summit.", "It was Bind on Equip and reportedly sold for around 15,000 gold.", "Now reported to be Bind on Pickup after a quiet hotfix." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-found-a-very-expensive-moose-but-was-it-a-mistake/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sec15292df5-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sec15292df5-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sc6bf0750ae",
+      time = 1797556700,
+      category = "Hotfixes",
+      headline = "December 17 hotfixes: herbs per node doubled, bonus Black Lotus",
+      dek = "Raid consumables should get cheaper now that herb nodes yield twice as much and mana potions drop twice as often.",
+      body = { "Blizzard's December 17 hotfixes go after the cost of raid night. Herb nodes now give twice as many herbs on average, though scarce herbs and zone or quest specific ones are left out. High-level herbs also get a small 1 to 3 percent chance to hold a bonus Black Lotus.", "Blizzard says it is reusing tricks that worked in Classic Anniversary and Season of Discovery. Mobs that drop food and potions now drop mana potions twice as often, with food a bit rarer. Wowhead warns anyone sitting on a herb stockpile to expect prices to fall, at least for a while.", "On the raid side, yesterday's Crushing Brambles change on Nythus has been pulled entirely, and the Wild King's 60 percent health cut was a typo: it was 40 percent all along. Barrow Deeps final bosses now grant Legacy credit properly, and the Legacy Point itself arrives with your next clear." },
+      bullets = { "Herbalism: average herbs per node raised 100%, except scarce and zone or quest specific herbs.", "Herbalism: high-level herbs have a 1-3% chance to contain one bonus Black Lotus.", "Loot: mobs that drop potions and food now drop mana potions twice as often, food somewhat less.", "Nythus: yesterday's Crushing Brambles damage change has been fully reverted.", "The Wild King: the health cut was 40%, not the 60% Blizzard posted by mistake.", "Barrow Deeps: final bosses now grant Legacy credit; the Legacy Point comes with your next clear.", "Barrow Deeps: dead players can ask a ghostly Fallen Warden to send their spirit to the Hyjal entrance.", "Hyjal Summit: Council of Thorns and Anara Chillwind now reset when you leave their encounter areas.", "Mage: Arcane Wrath and Counterspell now benefit from Arcane Subtlety; Arcane Wrath also from Eureka!", "Warlock: Rain of Fire's channel no longer benefits from Haste.", "Winter's Veil: Red and Green Winter Hats are now Cosmetic, so every class can wear them.", "Mounts: Venomhide Ravasaur no longer needs Raptor Riding and now has a 3 second cast." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/basic-herb-drops-doubled-lotus-buffed-wow-forever-hotfixes-december-17th/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
+        },
+      },
+      images = {
+        {
+          file = "news\\sc6bf0750ae-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sc6bf0750ae-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s24b0d7bb0c",
+      time = 1797551508,
+      category = "Guides",
+      headline = "Sonya's Darkened Glaive hides a quest to forge Quel'shalla",
+      dek = "That -11 Stamina sword from Sonya Darkhallow is worth keeping: a secret quest turns it into a demon-slaying warglaive.",
+      body = { "Sonya Darkhallow, the last main boss of the Barrow Deeps, can drop Sonya's Darkened Glaive. With -11 Stamina it looks like vendor fodder, but players in the Secret Finding Discord found it hides a quest.", "Equip it and visit Maerion Thaelemaches near Dae'gun in Mount Hyjal. He points you to Lorekeeper Lydros in the Dire Maul library, who names the blade Quel'shalla and sends you back to Maerion.", "The last step is Umbrinoth, the hidden boss you reach by resurrecting Sonya after her fight. Keep the glaive equipped and use it to kill the minions he summons. The exact trigger is still unknown; the blade reportedly tells you when it is ready.", "The reward, Quel'shalla, the Perfect Darkness, adds particle effects, Attack Power, crit chance and an Attack Power proc that doubles against demons. The -11 Stamina stays, though." },
+      bullets = { "Loot Sonya's Darkened Glaive from Sonya Darkhallow in the Barrow Deeps.", "Wield it and talk to Maerion Thaelemaches near Dae'gun in Mount Hyjal.", "Visit Lorekeeper Lydros in the Dire Maul library, then return to Maerion.", "Kill Umbrinoth's summoned minions with the glaive equipped until it signals it is ready." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/this-warglaive-drop-in-wow-forever-hides-a-secret-quest/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s24b0d7bb0c-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s24b0d7bb0c-2",
+          credit = "Icy Veins",
+          caption = "Sonya's Darkened Glaive.",
+        },
+        {
+          file = "news\\s24b0d7bb0c-3",
+          credit = "Icy Veins",
+          caption = "Lorekeeper Lydros's dialogue.",
+        },
+      },
+    },
+    {
+      id = "sa612de0ae3",
+      time = 1797542290,
+      category = "Community",
+      headline = "Players float raid consumable vendors as prep costs still bite",
+      dek = "Raid prep is still pricey for many, and a popular idea would let raid currency buy flasks and potions like in TBC.",
+      body = { "Even after boss nerfs and cheaper crafting materials, the cost of consumables for The Barrow Deeps and Hyjal Summit is still a sore spot. A since-deleted r/classicwow post suggested Forever add a raid consumable vendor, modeled on the Mark of the Illidari vendor from TBC Phase 3.", "That system let raiders earn a currency and trade it for flasks, and in TBC Anniversary for stacks of Haste or Destruction Potions. Other players suggested letting the Tarnished Undermine Real or the Damaged Undermine Supply Crate cover raid consumables instead.", "Not everyone is sold. Some worry a vendor would hurt Alchemy and Herbalism, while others would rather see buffs survive death inside raids or fights tuned around fewer consumables. For now this is a player idea, not a Blizzard plan." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
+        },
+      },
+      images = {
+        {
+          file = "news\\sa612de0ae3-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s43c022d29e",
+      time = 1797535360,
+      category = "Community",
+      headline = "Rogues are Forever's least played class but top the DPS charts",
+      dek = "Raider.IO counts 10.3 million Forever characters: Hunters lead at 15.1%, Rogues trail at 8.8% while topping Hyjal DPS.",
+      body = { "Raider.IO's population numbers, covering about 10.3 million WoW Forever characters across every region, ruleset and level as of December 17, put Hunters on top at 15.1 percent. Paladins sit second and Druids third, the same top three seen back in November.", "At the other end, Rogues make up just 8.8 percent of characters, the smallest share of any class. That is an odd fit with the DPS charts, where Rogues are currently dealing the most damage. Looking for a less crowded main? Take the hint." },
+      bullets = { "Hunters: most played class at 15.1% of characters.", "Paladins second and Druids third, unchanged since November.", "Rogues: least played at 8.8%, yet the top DPS class right now." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/rogues-top-wow-forevers-dps-charts-yet-theyre-the-least-played-class/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s43c022d29e-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s6d74c2e724",
+      time = 1797531168,
+      category = "News",
+      headline = "Blizzard video spotlights Forever professions and campfires",
+      dek = "A new official video walks through professions and the campfire features in WoW: Forever.",
+      body = { "Blizzard has released a new video for WoW: Forever, and this one is all about professions and the campfire features.", "If you have been meaning to get to grips with crafting or camping, it is a quick way to see both in action before you log in tonight." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
+        },
+      },
+      images = {
+        {
+          file = "news\\s6d74c2e724-1",
+          credit = "Wowhead",
+        },
+      },
+    },
     {
       id = "se1a43c3980",
       time = 1797492049,
@@ -267,176 +419,6 @@ AzerothAfterDarkNews = {
       images = {
         {
           file = "news\\s7c2baec126-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sf62089881a",
-      time = 1797379158,
-      category = "News",
-      headline = "Forever PTR opens with SD models for Skyborne and their Druid forms",
-      dek = "A first look at the Skyborne in standard definition, including bear, cat, moonkin and travel forms, plus new Shaman totems.",
-      body = { "The WoW: Forever PTR is now available, and dataminers have already turned up the SD models for the Skyborne.", "Along with the base Skyborne models, the PTR files include new Skyborne Druid forms for Bear, Cat, Moonkin and Travel Form, as well as new Shaman totems. Worth a peek if you are planning a Skyborne alt." },
-      bullets = { "PTR: the WoW: Forever test realm is now available.", "Skyborne: SD character models found in the game files.", "Druid: new Skyborne Bear, Cat, Moonkin and Travel forms datamined.", "Shaman: new totem models datamined." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
-        },
-      },
-      images = {
-        {
-          file = "news\\sf62089881a-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sf62089881a-2",
-          credit = "Wowhead",
-          caption = "Skyborne SD",
-        },
-        {
-          file = "news\\sf62089881a-3",
-          credit = "Wowhead",
-          caption = "Skyborne SD",
-        },
-      },
-    },
-    {
-      id = "saa8050e788",
-      time = 1797371656,
-      category = "Hotfixes",
-      headline = "December 15 hotfixes: raid trash 15% weaker, healer buffs now live",
-      dek = "Raid trash and several bosses hit softer, and Holy Paladins, Priests, Shamans and Warriors get their promised buffs.",
-      body = { "The weekly reset brought another batch of hotfixes. The healer and Warrior PvP changes previewed on December 11 are now in, giving Paladins, Priests and Shamans a lot more healing and mana efficiency, and Arms and Fury Warriors more punch.", "Both new raids got softer too. Every non-boss enemy in Barrow Deeps and Hyjal Summit has 15% less health, and a long list of boss abilities hit less hard, aimed at easing the heavy healing demands that had healers chugging mana potions.", "A few housekeeping fixes round it out. Several set bonuses that never turned on now work, and if you already finished The Wild King Must Die without a reward, visit Rix Xizzix, the Lost and Found vendor in Booty Bay." },
-      bullets = { "Paladin: Holy Shock base healing doubled, and Oath of Light no longer costs mana.", "Paladin: Illumination refunds 70% of base mana cost (was 50%); Light's Vigil costs 20% less mana.", "Priest: Soul Warding cuts Power Word: Shield mana cost by 60% (was 15%); Penance base healing doubled.", "Priest: Power Infusion now always also affects the Priest and now boosts Power Word: Shield.", "Shaman: Riptide cooldown down to 8 sec (was 12), ticks on cast, and gives a bigger Chain Heal bonus.", "Shaman: Mana Tide Totem grants 25% more mana; Tidal Focus mana savings doubled.", "Warrior: Arms Mortal Strike now deals 150% weapon damage; Spearing Strike now generates 15 Rage.", "Warrior: Protection Iron Will is now a 3-point talent for 5/10/15% shorter Fear and Stun effects.", "Raids: all non-boss enemies in Barrow Deeps and Hyjal Summit have 15% less health.", "Barrow Deeps: Chillhowl, Khalith, Elder Tangleclaw and Well of Sorrow abilities deal 9 to 15% less damage.", "Hyjal Summit: Bandalar Thorns Aura down 15%, Mycosis down 33%, Wild Spirits have 25% less health.", "Items: Rock Sentinel Slicer, Matron's Call and Spirit of Eskhandar 4-piece bonuses now activate." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/raid-nerfs-class-tuning-wow-forever-hotfixes-december-15th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384248/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\saa8050e788-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\saa8050e788-2",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\saa8050e788-3",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s3ec5146f82",
-      time = 1797367701,
-      category = "News",
-      headline = "Secret ninth boss Umbrinoth found hiding in Barrow Deeps",
-      dek = "Barrow Deeps has one more fight after Sonya Darkhollow, and Blizzard says it will not be nerfed.",
-      body = { "The Barrow Deeps achievement lists eight bosses, but there is a ninth. According to R37r0, resurrecting Sonya Darkhollow after you beat her unlocks the raid's true final boss, Umbrinoth.", "It is a long, demon-flavored fight with marks, Rain of Chaos and a Nether Tear that spawns imps, infernals and an enraged felguard. Ice Bear, first to go 8 of 8, had him down to 23% when he enraged in one logged pull.", "Warcraft Logs has already added Umbrinoth to its rankings. Blizzard has also said he will be left out of the upcoming raid nerfs, since he is meant to be an optional challenge." },
-      bullets = { "Unlock: resurrect Sonya Darkhollow after defeating her to summon Umbrinoth.", "Abilities include Infernal Slash, Mark of Chaos, Mark of Doom, Rain of Chaos and Nether Tear.", "Umbrinoth is excluded from the coming raid nerfs." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384247/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s3ec5146f82-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s3ec5146f82-2",
-          credit = "Wowhead",
-          caption = "Umbranoth",
-        },
-      },
-    },
-    {
-      id = "s3f56a5b91f",
-      time = 1797367300,
-      category = "Guides",
-      headline = "How to open the locked doors to the last Barrow Deeps bosses",
-      dek = "One raider needs the Brooch of the Wardens, and the Watchers reputation behind it takes at least two weeks from scratch.",
-      body = { "The final bosses of Barrow Deeps sit behind locked doors, and only one player in your group needs the key: the Brooch of the Wardens. Start by collecting the corrupted shards that drop from the earlier bosses and combining them into a Corrupted Gemstone.", "Turning that in starts Secret of the Barrow Deeps, which asks for two Arcanite Bars, a Greater Eternal Essence and an Intricate Filigree. The Filigree is sold by Nelanna Keeneye once you reach Honored with The Watchers.", "The smart route is to farm raid trash until Friendly before you kill any bosses, since trash reputation stops there. Boss kills and owl statuettes then carry you well into Honored." },
-      bullets = { "Shards: Chillhowl, Dreadspinner, Tangleclaw and Amethrax shards combine into a Corrupted Gemstone.", "Quest: Secret of the Barrow Deeps needs 2 Arcanite Bar, 1 Greater Eternal Essence and 1 Intricate Filigree.", "Reputation: trash works up to Friendly, each boss gives 750, an Unsullied Owl Statuette gives 1,500.", "Filigree: buy it from Nelanna Keeneye at Honored with The Watchers." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384168/how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosses",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/only-one-raider-needs-the-key-to-open-all-of-barrow-deeps-in-wow-forever/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s3f56a5b91f-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s3f56a5b91f-2",
-          credit = "Wowhead",
-          caption = "Barrow Deeps Door",
-        },
-      },
-    },
-    {
-      id = "s8a67935379",
-      time = 1797360675,
-      category = "Community",
-      headline = "Ice Bear claims World First 22 of 22 raid tier clear in Forever",
-      dek = "The first guild to beat every boss in Onyxia, Hyjal Summit and Barrow Deeps did it hours after the NA reset.",
-      body = { "Congratulations to Ice Bear. About two and a half hours after the NA weekly reset, Warcraft Logs showed them clearing Barrow Deeps for a world first. With Hyjal Summit and Onyxia already down, that makes them the first guild to finish the whole first raid tier, 22 bosses in all.", "The last three Barrow Deeps bosses were reputation-locked last week, and the reset finally let enough rep land to open the door. No kill video yet, but more should show up as other guilds catch up." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384244/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s8a67935379-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s83150ffaad",
-      time = 1797357595,
-      category = "News",
-      headline = "Final Barrow Deeps bosses drop a trinket that makes you backpedal fast",
-      dek = "The newly opened end bosses bring fresh loot, including a fun escape trinket and a new idol for cat Druids.",
-      body = { "With the doors to the last Barrow Deeps bosses now open, new loot is turning up. Each boss in the 10-player raid drops just one item, so the full list will take a while to fill in.", "The standout is a trinket with 1.5% attack and casting speed whose use effect triples your backpedal speed for 12 seconds, nearly epic mount pace, on a 5 minute cooldown. Feral Druids also get a new cat DPS idol, Idol of Primal Attraction." },
-      bullets = { "Trinket: 200% faster backpedaling for 12 seconds, usable every 5 minutes.", "Druid: new Feral cat idol, Idol of Primal Attraction.", "Weapons spotted so far: Riftbite, Edge of Obsession and Parallax.", "Jewelry spotted so far: The Uncertain Circle, Locket of Forbidden Love and Paradox Band." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384242/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses",
-        },
-      },
-      images = {
-        {
-          file = "news\\s83150ffaad-1",
           credit = "Wowhead",
         },
       },
