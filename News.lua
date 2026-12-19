@@ -1,9 +1,168 @@
--- Azeroth After Dark news edition 2026-12-18. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-19. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797600673,
-  edition = "2026-12-18",
+  generated = 1797685314,
+  edition = "2026-12-19",
   stories = {
+    {
+      id = "sc088e17944",
+      time = 1797645169,
+      category = "Hotfixes",
+      headline = "December 18 hotfixes: camping buffs stick, missing riding fixed",
+      dek = "Campfire buffs no longer vanish when a class buff lands, and Paladins and Warlocks short on riding can get it free tonight.",
+      body = { "The last hotfix batch of the week is live, and the headline change is one campers asked for. A Camping buff no longer falls off when a similar buff lands on you. It just drops to zero while the other buff is up, then switches back on once that buff expires or is cancelled.", "Blizzard's example: a Paladin's Blessing of Wisdom on top of Mana Well sets Mana Well to 0 mp5 until the Blessing goes away, and that holds for any rank of Blessing, even a weaker one.", "Paladins and Warlocks who finished the level 40 class quest but never got apprentice riding can now grab the training free from their class NPCs. Sonya Darkhallow raiders also get two fixes, including a Cache of the Wardens that finally opens for everyone." },
+      bullets = { "Camping: Camping buffs now stay when a similar buff lands, sitting at 0 and resuming when it ends.", "Warrior: Iron Will now correctly reduces fear and stun effects.", "Blackmaw Hold: Several party members can now loot the quest item for The Reliquary of Tyr.", "Gadgetzan: Player spells should no longer act erratically while in town.", "Maraudon: Shadowshard Fragments now drop for every member of the group.", "Barrow Deeps, Sonya Darkhallow: Players no longer get stuck in combat inside the Seat of the Raven.", "Barrow Deeps, Sonya Darkhallow: Cache of the Wardens spawns unlocked and is lootable by everyone in the fight.", "Holidays: Winter Wonderform works again in Powderfuse Port, so you can turn into a winter helper.", "Items: Some creature-specific Attack Power set bonuses now also apply to Ranged Attack Power.", "Mounts: Paladins and Warlocks missing apprentice riding after the level 40 class quest can get it free.", "Mounts: Ask Danitha Morr, Lord Grayson Shadowbreaker, Zevrost or Ursula Deline for the free training." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/campfire-dungeon-raid-fixes-wow-forever-hotfixes-december-18th/",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/camping-buffs-improved-no-longer-get-cancelled-by-more-powerful-buff/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
+        },
+      },
+      images = {
+        {
+          file = "news\\sc088e17944-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\sc088e17944-2",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sc088e17944-3",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "se73a9d8aa8",
+      time = 1797643931,
+      category = "News",
+      headline = "Forever team says the flood of daily changes won't be the norm",
+      dek = "After a month of near-daily tuning, Blizzard says the pace will calm down, with talk of future content coming in the new year.",
+      body = { "If it has felt like the game changed under your feet every time you logged in, Blizzard agrees. In a short letter, the Forever team said the size and frequency of changes over the past month are not how things will run going forward.", "The reasoning: lots of fresh data came in as players hit new content, and the team wanted to fix problems decisively while most people are still leveling and gearing.", "The letter closes with thanks to the community and a promise to talk more in the new year about plans for future content, systems and other topics Forever players care about." },
+      bullets = { "The pace of the past month is not meant to be the usual cadence.", "Big early fixes were aimed at players still leveling and gearing.", "More on future content and systems is promised for the new year." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/a-letter-from-the-wow-forever-team-fewer-changes-will-be-the-norm/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
+        },
+      },
+      images = {
+        {
+          file = "news\\se73a9d8aa8-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\se73a9d8aa8-2",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s235d618eeb",
+      time = 1797632131,
+      category = "News",
+      headline = "Barrow Deeps loot list grows: Felbrand, Umbrinoth tusks and more",
+      dek = "A fresh batch of raid drops has surfaced, including healer legs that double healing power if you hold still for 5 seconds.",
+      body = { "More Barrow Deeps loot has been spotted on live servers, and a few pieces have some odd tricks. Legwraps of Gathering Flame double your healing power once you stay put for 5 seconds, so happy campers among healers may love them.", "Felbrand is a healer item that trades away spirit for crit, haste and a big chunk of healing power. The Left Tusk of Umbrinoth trinket brings passive hit rating plus heavy damage against demons.", "Items only show up once they drop at least once on live, so expect the list to keep growing as more raids clear." },
+      bullets = { "Weapons: Drazhuul, Harvester of Empires, Felbrand and Quel'Shalla, the Perfect Darkness.", "Trinkets: Left and Right Tusk of Umbrinoth.", "Legwraps of Gathering Flame: double healing power after 5 seconds without moving.", "New armor spans cloth, leather, mail and plate, plus the Drape of the Black March cloak." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
+        },
+      },
+      images = {
+        {
+          file = "news\\s235d618eeb-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "se8464f30f2",
+      time = 1797620988,
+      category = "News",
+      headline = "NA Auction House went dark across rulesets, now back up",
+      dek = "North American players briefly couldn't buy or sell on the Auction House; the outage has since been marked fixed.",
+      body = { "North American Auction Houses suddenly shut down on Thursday, with players on several rulesets reporting they could not buy or sell anything.", "No explanation was posted at the time, and the issue has since been reported as fixed. If a listing or purchase failed during the outage, it is worth checking your mailbox and trying again." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\se8464f30f2-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\se8464f30f2-2",
+          credit = "Wowhead",
+          caption = "AH Down",
+        },
+      },
+    },
+    {
+      id = "s5d43b7d171",
+      time = 1797609205,
+      category = "Hotfixes",
+      headline = "Elder Minderel's Hyjal nerfs were missing at first, now fixed",
+      dek = "The Hyjal Summit boss kept full health and damage after the big nerf pass, making it far harder than the rest of the raid until a fix.",
+      body = { "When the big Hyjal Summit nerfs went out, Elder Minderel somehow skipped the line. Logs showed the boss and its adds with the same health and timers as before, from Ala'ro to the Druids of the Claw.", "That left Minderel much tougher than most of the raid. Hotfixes pushed Thursday morning Pacific time appear to have sorted it, and the planned changes are now reported as fixed." },
+      bullets = { "Elder Minderel and Ala'ro: health reduced 20%.", "Moonfire periodic damage down 35%, Enfeeble damage down 35%.", "Wither and Bloom now hit 4 targets instead of 5.", "Huntress Glaives now jump to 2 targets instead of 4." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
+        },
+      },
+      images = {
+        {
+          file = "news\\s5d43b7d171-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s06d48b4925",
+      time = 1797606000,
+      category = "Community",
+      headline = "PULL 10 podcast digs into Warcraft Logs and Forever's first raid week",
+      dek = "Warcraft Logs' Vel and Emallson talk parses, rankings and what week one of Forever raiding looked like in the data.",
+      body = { "Episode 13 of Wowhead's PULL 10 podcast brings on Vel and Emallson from Warcraft Logs and Archon for a look at how parsing and rankings shape the way people play.", "They cover how new raids get handled, spotting cheated logs and whether tier lists create the meta. The back half breaks down Forever's first raid week, upcoming nerfs, class balance, itemization and the Hardcore announcement." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384286/everything-about-warcraft-logs-the-pull-10-podcast-featuring-vel-and-emallson",
+        },
+      },
+      images = {
+        {
+          file = "news\\s06d48b4925-1",
+          credit = "Wowhead",
+        },
+      },
+    },
     {
       id = "sec15292df5",
       time = 1797591735,
@@ -74,6 +233,10 @@ AzerothAfterDarkNews = {
         {
           name = "Icy Veins",
           url = "https://www.icy-veins.com/wow-forever/news/this-warglaive-drop-in-wow-forever-hides-a-secret-quest/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
         },
       },
       images = {
@@ -261,165 +424,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\sfeaaa40837-2",
           credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s4e9aaa63af",
-      time = 1797451890,
-      category = "Community",
-      headline = "NetEase asks Chinese Forever players what would make them quit",
-      dek = "A survey for CN players lists ten possible deal-breakers, and Blizzard is already working on the top three.",
-      body = { "NetEase, which runs Blizzard's games in China, sent Forever players a survey about the current raids. It asks whether people are still raiding, what's holding them back, and what they thought of the December 11 to 15 hotfixes.", "It ends by asking players to name the problem that would make them leave if nothing gets better in 30 days. Options include raid costs, weak loot, raids that are too hard, GDKP and ninja-looting, and an auction house run by a few rich players.", "The first three are already on Blizzard's list. They admitted the raids missed the mark, and more nerfs are going in." },
-      bullets = { "Survey went to Chinese Forever players through NetEase.", "Players pick their deal-breaker from ten options if nothing improves in 30 days." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/chinese-wow-forever-players-are-being-asked-what-would-make-them-quit/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s4e9aaa63af-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sd6c3a961ac",
-      time = 1797450535,
-      category = "News",
-      headline = "Wild King quest now rewards a 22-slot bag, the biggest yet",
-      dek = "Beat Hyjal's final boss and you can walk away with the Big Bauble Bag, two slots bigger than the Bottomless Bag.",
-      body = { "A recent hotfix added the Big Bauble Bag, a 22-slot bag and the largest in WoW: Forever so far. The old record holder was the 20-slot Bottomless Bag.", "You get it from the quest The Wild King Must Die, which means beating Hyjal Summit's 13th and final boss. Already did the quest before the hotfix? Your bag is waiting at the Lost and Found vendor in Booty Bay." },
-      bullets = { "Big Bauble Bag: 22 slots, from the quest The Wild King Must Die.", "Finished the quest earlier? Pick it up from the Lost and Found vendor in Booty Bay." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384267/new-22-slot-bag-available-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\sd6c3a961ac-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s23e3e72783",
-      time = 1797444726,
-      category = "News",
-      headline = "Hardcore ruleset launches February 4: one life, no second chances",
-      dek = "Forever's permadeath ruleset has a date and a full rulebook, from opt-in PvP to duels to the death.",
-      body = { "Mark the calendar: the Hardcore ruleset for WoW: Forever goes live worldwide on February 4 at 3:00 pm PST, which is 23:00 GMT. Die there and you stay dead. No corpse runs, no Soulstones, no Reincarnation.", "A fallen character lingers as a ghost so you can say goodbye or hand off the guild. You can also move it to another ruleset through the included Hardcore Character Transfer, where it can resurrect, but it can never come back to Hardcore.", "Blizzard is reshaping a lot to keep things fair. PvP is opt-in with the /pvp command, battlegrounds are off, monsters leash when kited out of their area, and dungeons below level 60 carry a lockout of at least 24 hours. Paladins can't hearth while bubbled.", "For the brave, there's the Duel to the Death, started with /makgora, where the loser's death is permanent. Winners collect a String of Ears buff for bragging rights. Griefing, like kiting elites onto other players, can get an account permanently closed." },
-      bullets = { "Launch: February 4, 3:00 pm PST (23:00 GMT), all regions.", "Dead characters can transfer to other rulesets and resurrect, but never return to Hardcore.", "PvP needs /pvp to flag; battlegrounds and Battlemasters are disabled.", "Dungeons have a 24-hour minimum lockout under level 60; level 60s can't run low dungeons with lowbies." },
-      sources = {
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24319210",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384264/world-of-warcraft-forever-hardcore-ruleset-goes-live-february-4th",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/titles-legacy-rules-dungeon-lockouts-and-grouping-official-hardcore-ruleset-preview/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s23e3e72783-1",
-          credit = "Blizzard",
-        },
-        {
-          file = "news\\s23e3e72783-2",
-          credit = "Blizzard",
-          caption = "The World of Warcraft: Forever Hardcore Ruleset Goes Live February 4",
-        },
-        {
-          file = "news\\s23e3e72783-3",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s48e3990e92",
-      time = 1797438957,
-      category = "News",
-      headline = "Hardcore adds 12 exclusive Legacy Points, five of them solo kills",
-      dek = "Survive long enough in Hardcore and you can earn Legacy Points that also count on your regular characters.",
-      body = { "The 1.60.2 PTR shows 12 new Legacy achievements that only Hardcore characters can earn. Seven are about staying alive: reaching levels 10 through 50, plus levels 30 and 60 on Hardcore with Self-Found.", "The other five are the scary ones. Each asks you to solo a tough named enemy and finish its quest under a level cap, like King Bangalash before 40 or the Spectral Frostwyrm before 58.", "Points work one way. What you earn in Hardcore also counts on other rulesets, but Legacy Points from your other characters will not carry into Hardcore." },
-      bullets = { "Seven points for reaching level milestones on Hardcore, two of them with Self-Found.", "Five points for solo kills: King Bangalash, Overlord Kilgar, Overseer Maltorius, Myzrael, Spectral Frostwyrm.", "Hardcore points carry to other rulesets, but not the other way around." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/ready-to-risk-it-all-hardcore-forever-adds-12-exclusive-legacy-points/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s48e3990e92-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\s48e3990e92-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s3d8a82a9b2",
-      time = 1797388632,
-      category = "News",
-      headline = "Blizzard admits raids missed the mark, bigger nerfs start Dec 16",
-      dek = "Almost every boss in Hyjal Summit and Barrow Deeps loses health and damage, so your consumable bill should finally shrink.",
-      body = { "The WoW: Forever team says Hyjal Summit and Barrow Deeps launched harder and pricier on consumables than they intended. Last week's hotfixes helped, but their data shows groups still can't progress steadily without burning through flasks and potions.", "Starting December 16, nearly every encounter in both raids gets what the developers call impactful cuts to health and damage. The aim is to land closer to what players expect from an opening raid tier. The one exception is the hidden boss Umbrinoth, who stays untouched as an optional challenge.", "Blizzard is also weighing targeted changes to how easy consumables and materials are to get, and plans to talk more about raid tuning and consumes on the WoW: Forever Podcast in January. If you are mid-progression tonight, an easier week may be just around the corner." },
-      bullets = { "Raids: health and damage cuts to almost every boss in Hyjal Summit and Barrow Deeps, starting December 16.", "Umbrinoth, the hidden Barrow Deeps boss, is not being changed.", "Consumable and material availability changes are under discussion, with nothing to share yet.", "More detail promised on the WoW: Forever Podcast in January." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/is-blizzard-going-too-far-more-wow-forever-raid-nerfs-coming/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every",
-        },
-      },
-      images = {
-        {
-          file = "news\\s3d8a82a9b2-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s3d8a82a9b2-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s7c2baec126",
-      time = 1797385832,
-      category = "Hotfixes",
-      headline = "Over 250 items buffed: PvP sets, tier gear and Barrow Deeps rings",
-      dek = "If you already own PvP pieces, tier helms or robes, or a Warden's Signet, your gear just got a free upgrade.",
-      body = { "A fresh round of hotfixes raised the item level and stats on more than 250 items. The list covers the PvE tier pieces, the Premier PvP set pieces for every class, and the reputation rings from Barrow Deeps.", "Most pieces get a small bump to each stat along with the higher item level, plus extra armor. Nothing to do on your end: check your bags and your character sheet, since the upgrades apply to gear you already have." },
-      bullets = { "Tier gear: Manaflare, Demonheart and Conviction robes raised from item level 65 to 72.", "Tier gear: class helms such as Helm of Glory and Justice Crown raised from item level 68 to 70.", "Barrow Deeps: all four Warden's Signet reputation rings raised from item level 65 to 70.", "PvP: Premier set chests and legs raised from item level 65 to 70.", "PvP: other Premier set pieces like helms, bracers, belts, gloves and boots raised from 65 to 68.", "Stats: most buffed items gain about one point per stat and a little more armor." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384255/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow",
-        },
-      },
-      images = {
-        {
-          file = "news\\s7c2baec126-1",
-          credit = "Wowhead",
         },
       },
     },
