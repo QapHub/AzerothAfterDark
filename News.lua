@@ -1,9 +1,217 @@
--- Azeroth After Dark news edition 2026-12-19. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-22. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797685314,
-  edition = "2026-12-19",
+  generated = 1797946695,
+  edition = "2026-12-22",
   stories = {
+    {
+      id = "s7adf3739dc",
+      time = 1797908296,
+      category = "Hotfixes",
+      headline = "Shaper's Terrace Mage gold farm hotfixed, Lashers now shoot back",
+      dek = "If your Mage was farming Shaper's Terrace for gold, the crystal-jump trick no longer works safely, so plan a new route.",
+      body = { "Another solo Mage gold farm bites the dust. Last week Blizzard shut down the popular Krol'dok Stronghold farm by giving some creatures a ranged attack, and many Mages simply moved on to Shaper's Terrace.", "The Shaper's Terrace trick used a green crystal formation near the last boss: jump over it, and a huge pull of mobs had to run all the way around. Reported earnings were around 150 to 180 gold or more per hour.", "A recent hotfix closes that gap the same way. Lashers now cast Poison Bolt, and players report other mobs picked up ranged abilities too." },
+      bullets = { "Shaper's Terrace: Lashers now have a ranged Poison Bolt ability.", "Shaper's Terrace: players report other mobs in the instance also gained ranged attacks.", "Krol'dok Stronghold: last week's fix added ranged attacks to some creatures to stop solo Mage farms." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s7adf3739dc-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "sfd206f2599",
+      time = 1797892830,
+      category = "Hotfixes",
+      headline = "Sonya Darkhallow nerfed again: Shadow Sphere hits 25% softer",
+      dek = "The toughest phase of Barrow Deeps' eighth boss just got easier, so lower-DPS groups have a better shot tonight.",
+      body = { "The raid nerfs keep coming. A fresh hotfix on live servers takes aim at Sonya Darkhallow, the eighth boss of Barrow Deeps, and specifically at her brutal final stretch.", "At 25% health she runs one last Darkness phase, then summons an add that deals magic damage and keeps spawning untargetable clones. Those clones blast the nearest player with Shadow Sphere, and by the end groups could face six to ten of them at once.", "Shadow Sphere now deals 25% less damage. Most groups still burn the add as fast as possible, and Shadow Resistance and consumables will still help, but the damage pile-up should be far more forgiving." },
+      bullets = { "The Barrow Deeps, Sonya Darkhallow: Shadow Sphere damage reduced by 25%." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384318/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\sfd206f2599-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "sb427b9cdaf",
+      time = 1797880114,
+      category = "Hotfixes",
+      headline = "Mages get 9 to 19% Fire and Arcane damage buffs with weekly reset",
+      dek = "Playing a Mage tonight? Your Fireballs, Pyroblasts and Arcane spells hit harder once your region's weekly maintenance wraps up.",
+      body = { "Good news for the blue robes. Blizzard is pushing a round of Mage damage buffs with the December 22 weekly maintenance in each region, touching seven Fire and Arcane spells. The boosts run from 9% on Fire Blast up to 19% on Arcane Wrath.", "Blizzard says the changes are based on early performance data and that it will keep watching class numbers. More class tuning is expected in January once the team sees how these buffs land. Nothing to do on your end: log in after maintenance and the new numbers are live." },
+      bullets = { "Mage: Pyroblast direct impact damage raised 11%.", "Mage: Fire Blast base damage raised 9%.", "Mage: Fireball direct impact damage raised 13%.", "Mage: Scorch damage raised 12%.", "Mage: Arcane Missiles damage raised 13%.", "Mage: Arcane Blast damage raised 14%.", "Mage: Arcane Wrath damage raised 19%." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/",
+        },
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
+        },
+      },
+      images = {
+        {
+          file = "news\\sb427b9cdaf-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sb427b9cdaf-2",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s6a8c0c8a4c",
+      time = 1797877139,
+      category = "News",
+      headline = "Blizzard again says no WoW Token or boosts are planned for Forever",
+      dek = "Rumors said a token was coming after a datamine, but developers say it is still not planned, so your gold stays earned the hard way.",
+      body = { "Social media lit up recently with claims that a WoW Token in Forever's game files proved one was on the way. Blizzard developers stepped in on X to say it is still not planned, repeating what was said at BlizzCon: Forever is about the journey, with no token and no boosts.", "The token entries are not new. Both versions, one tied to the Auction House and one not, have sat in the database since the very first Forever build. Shared files across WoW versions are normal, and datamined content often never reaches live servers." },
+      bullets = { "Both WoW Token entries date back to the first Forever build, 1.60.1.69876.", "No new token was added in the latest build.", "Live Forever is on build 1.60.1.71542; the PTR is on 1.60.2.71567." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s6a8c0c8a4c-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s2b9dc7fc20",
+      time = 1797865200,
+      category = "Guides",
+      headline = "Tier 1 tokens: which bosses drop them and which dungeons you need",
+      dek = "Each Tier 1 token needs a quest and a dungeon run before it becomes gear, so know your route before loot night.",
+      body = { "Forever spreads six Tier 1 tokens across all three raids, so a full set means raiding Onyxia, Hyjal Summit and Barrow Deeps. Tokens are shared by class groups, listed below.", "A token is not an instant upgrade. Take it to Loren Ravenlock for a quest that sends you through a dungeon, and you get your tier piece when it is done.", "Helm drops from Onyxia and needs UBRS. Shoulders come from Kathris in Hyjal Summit and need Stratholme. Chest drops from the Wild King and needs Shaper's Terrace. Boots come from Tracker Chillwind and need Scholomance.", "In Barrow Deeps, Gloves drop from Ravus and Darlissa and need Dire Maul West, and Legs drop from Sonya Darkhallow and need a Dire Maul Tribute run. None of the six require Blackmaw Hold." },
+      bullets = { "Harbinger tokens: Warrior, Shaman, Warlock.", "Sentinel tokens: Paladin, Rogue, Priest.", "Warden tokens: Hunter, Mage, Druid.", "Turn tokens in to Loren Ravenlock to start the dungeon quest." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
+        },
+      },
+      images = {},
+    },
+    {
+      id = "se53889c5d2",
+      time = 1797798159,
+      category = "Community",
+      headline = "Hardcore worries grow before Feb 4: layer swaps, respawns, leashing",
+      dek = "One-life players fear deaths they cannot control, and Blizzard has not yet addressed layering, so tread carefully when it opens.",
+      body = { "The Hardcore ruleset is still weeks away, but players are already uneasy. Reddit threads point to fast respawns, mob packs that latch onto nearby players when someone flees a cave, and layer swaps in the middle of combat as risks that could end a character through no fault of the player.", "Blizzard has not spoken to the layering worries directly. Its Hardcore overview does change PvP: attacking a player no longer flags you automatically, and you must type /pvp to opt in. Hitting an enemy faction NPC still flags you, so stay away from their towns. A Duel to the Death, started with /makgora, is in too." },
+      bullets = { "Hardcore: type /pvp to flag; attacking a player no longer flags you automatically.", "Hardcore: attacking an enemy faction NPC still flags you for PvP.", "Hardcore: /makgora starts a Duel to the Death." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/",
+        },
+      },
+      images = {
+        {
+          file = "news\\se53889c5d2-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\se53889c5d2-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s7ace7454a8",
+      time = 1797796448,
+      category = "Guides",
+      headline = "Umbrinoth skips the raid nerfs: how to beat the secret ninth boss",
+      dek = "Barrow Deeps' hidden Pit Lord stays at full strength on purpose, so here is what your raid needs to know before pulling.",
+      body = { "While Blizzard trims health and damage on the eight regular bosses of Barrow Deeps and Hyjal Summit, Umbrinoth is left alone. The optional ninth boss is meant to stay a real challenge, and raid logs put his enrage at about 8 minutes 30 seconds.", "Infernal Slash splits Fire damage across players in front of him and leaves them taking 50% more from the next one for 20 seconds, so rotate two soak groups. Mark of Doom kills in 10 seconds unless dispelled, and the dispel explodes within 3 yards, so step out first.", "Mark of Chaos drops Legion Flames and then an Infernal, so take it to the room's edge. Dodge Rain of Chaos fast. Nether Tears open at 80, 60, 40 and 20%: Fel Imps, an Enraged Felguard to chain stun, then four Felhunters.", "At 20% he gains Might of the Legion and every add type returns at once. Successful guilds ignore that last wave and dump saved cooldowns and Goblin Sapper Charges into the boss." },
+      bullets = { "Infernal Slash: alternate two soak groups to dodge the 50% damage taken debuff.", "Mark of Doom: move away from the raid before the dispel, it explodes within 3 yards.", "Nether Tears at 80, 60, 40 and 20% health, with all adds together in the last wave.", "Enrage lands around 8 minutes 30 seconds, so save cooldowns for the final 20% burn." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/blizzard-wont-nerf-wow-forevers-secret-boss-heres-how-to-beat-umbrinoth/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s7ace7454a8-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s7ace7454a8-2",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s7ace7454a8-3",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "se3eb321b40",
+      time = 1797710006,
+      category = "Guides",
+      headline = "Arathi Highlands elementals: four camps for Fire, Earth, Air, Water",
+      dek = "A low-level gold loop through Arathi's Circles of Binding nets all four elemental reagents that sell well on the Auction House.",
+      body = { "Looking for gold on an alt? Arathi Highlands hides four elemental camps at its Circles of Binding, each dropping a different reagent: Elemental Fire, Earth, Air and Water. All four are used in plenty of recipes and tend to sell in bulk.", "Run the loop between the camps or park at one. The elementals are level 38 and up, so be close to that level. Expect company, since this is a well-known farming zone and every layer will have competition." },
+      bullets = { "Elemental Fire: Circle of West Binding, /way 25,30.", "Elemental Earth: Circle of Inner Binding, /way 36,58.", "Elemental Air: Circle of Outer Binding, /way 52,50.", "Elemental Water: Circle of East Binding, /way 66,29." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/this-low-level-gold-farm-can-be-easy-to-miss-in-arathi-highlands/",
+        },
+      },
+      images = {
+        {
+          file = "news\\se3eb321b40-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\se3eb321b40-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sc140ffeee8",
+      time = 1797707874,
+      category = "News",
+      headline = "Greathelm of the Colossus makes you 10% bigger and reach farther",
+      dek = "A Hyjal Summit plate helm adds a yard of melee range and literally grows your character, worth a look for melee raiders.",
+      body = { "Players have found a fun quirk on the Greathelm of the Colossus, an epic plate helmet added in 1.60.1 and exclusive to Forever. It drops from Vaelorian of the Time-Lost Battalion in Hyjal Summit.", "Beyond +1 yard of melee range and +1% hit chance, wearing it makes your character 10% larger. Many see it as a wink at retail's Colossus Warrior hero talents, which also grow your character, though Blizzard has not confirmed any link. It even stacks with Winterfall Firewater if you want to tower over the raid." },
+      bullets = { "Drops from Vaelorian, Time-Lost Battalion, in Hyjal Summit.", "Effects: +1 yard melee attack range and +1% hit chance.", "Equipping it increases character size by 10%, and it stacks with Winterfall Firewater." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-become-colossal-with-this-new-warrior-helmet/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sc140ffeee8-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "sc088e17944",
       time = 1797645169,
@@ -28,6 +236,14 @@ AzerothAfterDarkNews = {
         {
           name = "Wowhead",
           url = "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
+        },
+        {
+          name = "Blizzard",
+          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
+        },
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/raid-nerfs-class-tuning-herbalism-buffs-wow-forever-weekly-hotfix-summary-december-15-21/",
         },
       },
       images = {
@@ -184,245 +400,6 @@ AzerothAfterDarkNews = {
         },
         {
           file = "news\\sec15292df5-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sc6bf0750ae",
-      time = 1797556700,
-      category = "Hotfixes",
-      headline = "December 17 hotfixes: herbs per node doubled, bonus Black Lotus",
-      dek = "Raid consumables should get cheaper now that herb nodes yield twice as much and mana potions drop twice as often.",
-      body = { "Blizzard's December 17 hotfixes go after the cost of raid night. Herb nodes now give twice as many herbs on average, though scarce herbs and zone or quest specific ones are left out. High-level herbs also get a small 1 to 3 percent chance to hold a bonus Black Lotus.", "Blizzard says it is reusing tricks that worked in Classic Anniversary and Season of Discovery. Mobs that drop food and potions now drop mana potions twice as often, with food a bit rarer. Wowhead warns anyone sitting on a herb stockpile to expect prices to fall, at least for a while.", "On the raid side, yesterday's Crushing Brambles change on Nythus has been pulled entirely, and the Wild King's 60 percent health cut was a typo: it was 40 percent all along. Barrow Deeps final bosses now grant Legacy credit properly, and the Legacy Point itself arrives with your next clear." },
-      bullets = { "Herbalism: average herbs per node raised 100%, except scarce and zone or quest specific herbs.", "Herbalism: high-level herbs have a 1-3% chance to contain one bonus Black Lotus.", "Loot: mobs that drop potions and food now drop mana potions twice as often, food somewhat less.", "Nythus: yesterday's Crushing Brambles damage change has been fully reverted.", "The Wild King: the health cut was 40%, not the 60% Blizzard posted by mistake.", "Barrow Deeps: final bosses now grant Legacy credit; the Legacy Point comes with your next clear.", "Barrow Deeps: dead players can ask a ghostly Fallen Warden to send their spirit to the Hyjal entrance.", "Hyjal Summit: Council of Thorns and Anara Chillwind now reset when you leave their encounter areas.", "Mage: Arcane Wrath and Counterspell now benefit from Arcane Subtlety; Arcane Wrath also from Eureka!", "Warlock: Rain of Fire's channel no longer benefits from Haste.", "Winter's Veil: Red and Green Winter Hats are now Cosmetic, so every class can wear them.", "Mounts: Venomhide Ravasaur no longer needs Raptor Riding and now has a 3 second cast." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/basic-herb-drops-doubled-lotus-buffed-wow-forever-hotfixes-december-17th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
-        },
-      },
-      images = {
-        {
-          file = "news\\sc6bf0750ae-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sc6bf0750ae-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s24b0d7bb0c",
-      time = 1797551508,
-      category = "Guides",
-      headline = "Sonya's Darkened Glaive hides a quest to forge Quel'shalla",
-      dek = "That -11 Stamina sword from Sonya Darkhallow is worth keeping: a secret quest turns it into a demon-slaying warglaive.",
-      body = { "Sonya Darkhallow, the last main boss of the Barrow Deeps, can drop Sonya's Darkened Glaive. With -11 Stamina it looks like vendor fodder, but players in the Secret Finding Discord found it hides a quest.", "Equip it and visit Maerion Thaelemaches near Dae'gun in Mount Hyjal. He points you to Lorekeeper Lydros in the Dire Maul library, who names the blade Quel'shalla and sends you back to Maerion.", "The last step is Umbrinoth, the hidden boss you reach by resurrecting Sonya after her fight. Keep the glaive equipped and use it to kill the minions he summons. The exact trigger is still unknown; the blade reportedly tells you when it is ready.", "The reward, Quel'shalla, the Perfect Darkness, adds particle effects, Attack Power, crit chance and an Attack Power proc that doubles against demons. The -11 Stamina stays, though." },
-      bullets = { "Loot Sonya's Darkened Glaive from Sonya Darkhallow in the Barrow Deeps.", "Wield it and talk to Maerion Thaelemaches near Dae'gun in Mount Hyjal.", "Visit Lorekeeper Lydros in the Dire Maul library, then return to Maerion.", "Kill Umbrinoth's summoned minions with the glaive equipped until it signals it is ready." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/this-warglaive-drop-in-wow-forever-hides-a-secret-quest/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s24b0d7bb0c-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s24b0d7bb0c-2",
-          credit = "Icy Veins",
-          caption = "Sonya's Darkened Glaive.",
-        },
-        {
-          file = "news\\s24b0d7bb0c-3",
-          credit = "Icy Veins",
-          caption = "Lorekeeper Lydros's dialogue.",
-        },
-      },
-    },
-    {
-      id = "sa612de0ae3",
-      time = 1797542290,
-      category = "Community",
-      headline = "Players float raid consumable vendors as prep costs still bite",
-      dek = "Raid prep is still pricey for many, and a popular idea would let raid currency buy flasks and potions like in TBC.",
-      body = { "Even after boss nerfs and cheaper crafting materials, the cost of consumables for The Barrow Deeps and Hyjal Summit is still a sore spot. A since-deleted r/classicwow post suggested Forever add a raid consumable vendor, modeled on the Mark of the Illidari vendor from TBC Phase 3.", "That system let raiders earn a currency and trade it for flasks, and in TBC Anniversary for stacks of Haste or Destruction Potions. Other players suggested letting the Tarnished Undermine Real or the Damaged Undermine Supply Crate cover raid consumables instead.", "Not everyone is sold. Some worry a vendor would hurt Alchemy and Herbalism, while others would rather see buffs survive death inside raids or fights tuned around fewer consumables. For now this is a player idea, not a Blizzard plan." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
-        },
-      },
-      images = {
-        {
-          file = "news\\sa612de0ae3-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s43c022d29e",
-      time = 1797535360,
-      category = "Community",
-      headline = "Rogues are Forever's least played class but top the DPS charts",
-      dek = "Raider.IO counts 10.3 million Forever characters: Hunters lead at 15.1%, Rogues trail at 8.8% while topping Hyjal DPS.",
-      body = { "Raider.IO's population numbers, covering about 10.3 million WoW Forever characters across every region, ruleset and level as of December 17, put Hunters on top at 15.1 percent. Paladins sit second and Druids third, the same top three seen back in November.", "At the other end, Rogues make up just 8.8 percent of characters, the smallest share of any class. That is an odd fit with the DPS charts, where Rogues are currently dealing the most damage. Looking for a less crowded main? Take the hint." },
-      bullets = { "Hunters: most played class at 15.1% of characters.", "Paladins second and Druids third, unchanged since November.", "Rogues: least played at 8.8%, yet the top DPS class right now." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/rogues-top-wow-forevers-dps-charts-yet-theyre-the-least-played-class/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s43c022d29e-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s6d74c2e724",
-      time = 1797531168,
-      category = "News",
-      headline = "Blizzard video spotlights Forever professions and campfires",
-      dek = "A new official video walks through professions and the campfire features in WoW: Forever.",
-      body = { "Blizzard has released a new video for WoW: Forever, and this one is all about professions and the campfire features.", "If you have been meaning to get to grips with crafting or camping, it is a quick way to see both in action before you log in tonight." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in",
-        },
-      },
-      images = {
-        {
-          file = "news\\s6d74c2e724-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "se1a43c3980",
-      time = 1797492049,
-      category = "Hotfixes",
-      headline = "Nythus Brambles now hit 35% harder, Wild King lost 40% not 60%",
-      dek = "Two Hyjal nerfs did not land as written, and one makes Nythus's Crushing Brambles more deadly. Bring a health potion.",
-      body = { "Not every Hyjal Summit nerf went in the way the notes said. On Nythus the Dreambound, Crushing Brambles was supposed to deal 10 percent less damage. Instead, Wowhead's log comparison shows it now hits about 35 percent harder, ticking for around 1,624 Nature damage instead of roughly 1,203.", "That damage cannot be resisted, and a DPS player with 5,000 to 6,000 health can now die a tick sooner. Have a health potion ready if you get rooted, and have everyone swap to the Brambles fast. They and the boss both have less health now, so it costs you little.", "The Wild King's health was listed as cut by 60 percent, but logs show about 40 percent, down from roughly 3.98 million to 2.39 million. He is still a much easier fight than last week, with big cuts to his melee, Dreamfall and Dire Laceration." },
-      bullets = { "Nythus: Crushing Brambles damage went up about 35% instead of the planned 10% cut.", "Nythus: Crushing Brambles can no longer be stunned and have 30% less health.", "The Wild King: health reduced about 40%, not the 60% the notes listed.", "The Wild King: Dreamfall damage down 60%, melee damage down 30%." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
-        },
-      },
-      images = {
-        {
-          file = "news\\se1a43c3980-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s415c6edd9e",
-      time = 1797473066,
-      category = "News",
-      headline = "Raid still shows locked? It's only a Group Finder display bug",
-      dek = "If the Group Finder says last week's raid is still locked, walk in anyway. Blizzard says the lockout really did reset.",
-      body = { "Some players logged in after reset to find the Group Finder still showing lockouts for raids they cleared last week. Blizzard has looked into it and says the problem is only in the interface.", "For every player they checked, the raids had in fact reset. You should be able to zone in and find a fresh instance, so don't cancel the raid night over a stale lock icon." },
-      bullets = { "Bug: Group Finder shows old raid lockouts from last week.", "Blizzard says the raids did reset and can be entered normally." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/weekly-raid-lockout-not-resetting-for-some-players-is-a-visual-bug/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384272/blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-ui-showing",
-        },
-      },
-      images = {
-        {
-          file = "news\\s415c6edd9e-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s415c6edd9e-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s4ea0e558c0",
-      time = 1797472360,
-      category = "Hotfixes",
-      headline = "December 16 hotfixes: 22 raid bosses nerfed across both raids",
-      dek = "Barrow Deeps and Hyjal Summit both got a lot easier, from the trash packs to the final bosses, so tonight's raid should go smoother.",
-      body = { "Blizzard said the raids missed the mark, and the December 16 hotfixes are the follow-through. Twenty-two bosses across The Barrow Deeps and Hyjal Summit took nerfs to health, melee, ability damage, recast timers and target counts, with some abilities cut by as much as 60 percent.", "Trash got the same treatment: every non-boss enemy in both raids lost 15 percent health and 10 percent melee damage. Barrow Deeps Crystal Revenants are now immune to crowd control, and Hungering Felhounds can no longer be subjugated or feared, so plan your pulls with that in mind.", "Outside the raids, Fury Warriors get a fix for their Enrage talent, which was not giving the right damage boost after being crit. If your guild bounced off a boss last week, tonight is a good night to go back." },
-      bullets = { "Barrow Deeps and Hyjal Summit: all trash health down 15% and melee damage down 10%.", "Barrow Deeps: Crystal Revenants now immune to crowd control; Hungering Felhounds can't be subjugated or feared.", "Barrow Deeps, Ravus and Darlissa: both bosses lose 40% health and 40% melee damage.", "Barrow Deeps, Amethrax: health and melee damage down 20%, Jagged Wounds now lasts 15 seconds (was 20).", "Barrow Deeps, Well of Sorrow: enrage timer extended by 60 seconds.", "Barrow Deeps, Sonya Darkhallow: health down 20%, Deepening Shadows damage halved.", "Barrow Deeps, Del'lynar Songwood: health down 20%, Runic Tempest and Arcane Orb damage down 33%.", "Hyjal Summit, Time-Lost Battalion: Vaelorian, Basaltus and Astraea each lose 40% health; Boulder Toss down 60%.", "Hyjal Summit, Kathris: health down 20%, Tortured Mind now hits 5 targets (was 7).", "Hyjal Summit, Elder Minderel: health down 20%, stuck encounter creatures now teleport back to players.", "Hyjal Summit, Council of Thorns: boss health down 15%, Treant health down 50%.", "Warrior: Fury Enrage talent now grants the correct damage bonus after being critically hit." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/massive-raid-nerfs-wow-forever-hotfixes-december-16th/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384273/wild-king-nerfed-by-60-health-absolutely-massive-nerfs-to-barrow-deeps-and-hyjal",
-        },
-      },
-      images = {
-        {
-          file = "news\\s4ea0e558c0-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s4ea0e558c0-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sfeaaa40837",
-      time = 1797456535,
-      category = "News",
-      headline = "Hardcore ruleset opens for testing on the Forever 1.60.2 PTR",
-      dek = "You can try permadeath early on the PTR now, though Blizzard warns it may go offline at any moment.",
-      body = { "Blizzard has switched on the Hardcore ruleset on the WoW: Forever PTR for patch 1.60.2, its first round of public testing ahead of the February 4 launch.", "It's an early build, and the PTR could be pulled offline without warning. If you hit a bug, use the in-game issue reporter: hover over the NPC, creature, item or spell and press F6 to fill in the report." },
-      bullets = { "Hardcore ruleset is live on the 1.60.2 PTR for early testing.", "Report bugs by hovering the problem and pressing F6." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/hardcore-ruleset-is-up-for-testing-on-the-wow-forever-1-60-2-ptr/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sfeaaa40837-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sfeaaa40837-2",
           credit = "Icy Veins",
         },
       },
