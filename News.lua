@@ -1,9 +1,186 @@
--- Azeroth After Dark news edition 2026-12-22. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-23. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1797946695,
-  edition = "2026-12-22",
+  generated = 1798063203,
+  edition = "2026-12-23",
   stories = {
+    {
+      id = "sa7c208078f",
+      time = 1797973507,
+      category = "Community",
+      headline = "Player says a stranger's mailed gold led to a month-long suspension",
+      dek = "Unsolicited gold and items in your mailbox may draw attention, so report odd mail and stay careful with gifts from strangers.",
+      body = { "A Forever player on Reddit says they were handed a one-month suspension for alleged real-money gold trading after an unknown character sent them gold and threatened their account. They say they reported that first contact.", "Days later, Mooncloth arrived with a holiday greeting attached. The player says they sent it back unopened and told Blizzard about it, then got the suspension anyway. They deny buying gold and believe they were deliberately targeted.", "Other players have shared similar worries: a second account suspended after someone leveled two Rogues by hand and was apparently mistaken for a multiboxer, and a 130-member guild that says it got a forced rename and a 24-hour suspension.", "Blizzard has said before that reports only flag possible violations for a Game Master to review. It is still unclear whether the mailed gold caused this ban or something else did." },
+      bullets = { "The player says they returned the unsolicited Mooncloth and contacted Blizzard before the ban.", "The suspension cited abuse of the in-game economy involving real-money transactions.", "Blizzard says reports send cases to a Game Master; penalties need further review." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-raise-concerns-over-alleged-abuse-of-blizzards-reporting-system/",
+        },
+      },
+      images = {
+        {
+          file = "news\\sa7c208078f-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\sa7c208078f-2",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s9535add500",
+      time = 1797971462,
+      category = "Hotfixes",
+      headline = "Dragonbreath Chili and weapon oils lose their spell power scaling",
+      dek = "Melee hybrids like Enhancement and Ret who stacked spell power for proc damage will see those effects hit much softer.",
+      body = { "Proc effects that fire off melee hits or Hunter shots used to scale with spell power, which made them far stronger for hybrid specs like Enhancement Shaman and Protection and Retribution Paladins.", "Some players even ate spell power consumables just to juice those procs. That trick is gone: the spell power coefficients on a batch of consumables, item effects and set bonuses have been removed." },
+      bullets = { "Shadow Oil: Shadow Bolt proc no longer scales with spell power (was 0.56).", "Dragonbreath Chili: spell power scaling removed (was 1).", "Frost Oil: Frostbolt proc no longer scales with spell power (was 0.269).", "Arcane Infused Gem: Arcane Detonation spell power scaling removed (was 1).", "Venomhide Poison: spell power scaling removed (was 0.25).", "Lightning Shield item effect: spell power scaling removed (was 0.267).", "Zulian Slice: spell power scaling removed (was 1).", "Bloodfang set effect: spell power scaling removed (was 1).", "Serpent's Hiss: spell power scaling removed (was 1).", "Fireball and Chain Lightning item procs: spell power scaling removed (was 1).", "Blessing of Shahram: spell power scaling removed (was 1)." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\s9535add500-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s12c7282ae6",
+      time = 1797967200,
+      category = "Hotfixes",
+      headline = "Arcanum of Rapidity now grants spell haste, a big win for casters",
+      dek = "The helm and leg enchant finally speeds up spellcasting too, which may make it a top pick for casters.",
+      body = { "The Arcanum of Rapidity, the helm and leg enchant from the Libram of Rapidity, always promised 1% haste in its tooltip. In practice it only sped up melee and ranged attacks, and the enchant itself read as attack speed.", "A hotfix changes that in Forever. The enchant now adds 1% spell haste as well, and its text reads Haste +1%. Wowhead suggests it could now be one of the best caster enchants around." },
+      bullets = { "Arcanum of Rapidity: now also grants 1% spell haste.", "Arcanum of Rapidity: melee and ranged attack speed bonus of 1% kept.", "Arcanum of Rapidity: enchant text now reads Haste +1% (was Attack Speed +1%)." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix",
+        },
+      },
+      images = {
+        {
+          file = "news\\s12c7282ae6-1",
+          credit = "Wowhead",
+        },
+      },
+    },
+    {
+      id = "s7b77c50804",
+      time = 1797965204,
+      category = "Community",
+      headline = "Raid logs triple in week two as Rogues keep ruling the DPS charts",
+      dek = "More players hit 60 and piled into the raids, and Arms Warriors made the biggest jump up the damage rankings.",
+      body = { "Week two of Forever raiding brought a flood of new players. Icy Veins counts about 2.1 million logs for Hyjal Summit and just over a million for Barrow Deeps, roughly three times last week. Onyxia grew a more modest 30% or so.", "Rogues still sit on top. Subtlety pulled further ahead in Hyjal, and Rogues hold the top two spots on Onyxia too. The big climber is Arms, which jumped 13 spots to fifth in Hyjal's top bracket and 14 spots in Barrow Deeps.", "Mages remain near the bottom for now, but Fire and Arcane get buffs this week. Frost was left out, so it may stay low for a while." },
+      bullets = { "Hyjal Summit: about 2.1 million logs, more than triple last week.", "Arms Warrior: up 13 spots to 5th in Hyjal's 95th percentile damage.", "Barrow Deeps: Ravus and Darlissa and Umbrinoth now unlocked via reputation.", "Onyxia: Rogues take the top two spots in overall damage." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/skyrocketing-populations-most-popular-and-top-dps-specs-for-the-first-week-of-wow-forever-raids-week-2/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s7b77c50804-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s7b77c50804-2",
+          credit = "Icy Veins",
+          caption = "95th percentile data by Warcraft Logs",
+        },
+        {
+          file = "news\\s7b77c50804-3",
+          credit = "Icy Veins",
+          caption = "All percentiles data by Warcraft Logs",
+        },
+      },
+    },
+    {
+      id = "s5b6d79d7a2",
+      time = 1797964803,
+      category = "Hotfixes",
+      headline = "Rogue Dire Maul Tribute solo farm nerfed: Cho'Rush immune to Sap",
+      dek = "Rogues who soloed DM Tribute for gold now face a much harder run, and Sap changes reach Blackrock Depths too.",
+      body = { "Another solo gold farm has taken a hit. Since the weekly reset, players report that Cho'Rush the Observer in Dire Maul can no longer be Sapped, which was the key step in Rogue solo Tribute runs worth around 100 to 150 gold an hour.", "Without the Sap, a Rogue going for King Gordok now has to deal with Cho'Rush's casts and maybe interrupts too. Druids and Hunters should be unaffected for now, since the change targets Sap. Warder Stilgiss in Blackrock Depths is also reported immune to Sap." },
+      bullets = { "Dire Maul: Cho'Rush the Observer is now immune to Sap.", "Blackrock Depths: Warder Stilgiss reported as immune to Sap.", "Druid and Hunter DMT solo runs are not directly affected by the Sap change." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384327/another-solo-farm-bites-the-dust-rogue-dmt-nerfed",
+        },
+      },
+      images = {},
+    },
+    {
+      id = "s0b9f656fc9",
+      time = 1797963009,
+      category = "Hotfixes",
+      headline = "Red and Green Winter Hats are now Cosmetic for every class",
+      dek = "Any class can now wear the festive Winter Veil hats over their helmet, just in time for the holidays.",
+      body = { "Good news for anyone dressing up for the Feast of Winter Veil. The Red Winter Hat and Green Winter Hat used to be cloth, but they are now Cosmetic items, so every class can wear one over its regular helmet.", "The same hotfix tidies up the Winter Revelers. They no longer turn into plain, unfestive humans when they die, and dead Revelers no longer spread holiday cheer if you try a mistletoe kiss." },
+      bullets = { "Winter Veil: Red Winter Hat and Green Winter Hat are now Cosmetic (was Cloth).", "Winter Revelers: no longer turn into regular humans when killed.", "Winter Revelers: dead ones no longer spread holiday cheer under the mistletoe." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-just-made-a-winter-veil-change-players-have-been-waiting-for/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s0b9f656fc9-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "sdb0209f19c",
+      time = 1797956829,
+      category = "News",
+      headline = "Weekly gold quest sends you to Stratholme and Scholomance",
+      dek = "This week's gold quest lines up with runs that also drop Tier 0 helm and pants, so gold and gear in one trip.",
+      body = { "For the first time in Forever, the weekly gold quest points at Stratholme and Scholomance. This week's quest is In Demand: Plague Records, and it asks for three boss kills across the two dungeons.", "These are popular runs anyway, and two of the bosses drop Tier 0 pieces for the Tier 0.5 questline: the helm from Darkmaster Gandling and the pants from Baron Rivendare. Worth it if you want gold and a shot at an upgrade." },
+      bullets = { "Defeat Balnazzar in Live Stratholme.", "Defeat Baron Rivendare in Undead Stratholme (Tier 0 pants).", "Defeat Darkmaster Gandling in Scholomance (Tier 0 helm)." },
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever",
+        },
+      },
+      images = {},
+    },
+    {
+      id = "se9508dae3f",
+      time = 1797951600,
+      category = "News",
+      headline = "Wild King's rare moose mount gets a real name: Mossmane Groverunner",
+      dek = "With more guilds killing the Wild King after the nerfs, the rare Hyjal mount now has its proper name.",
+      body = { "The rare mount from The Wild King, Hyjal Summit's final boss, has been renamed. It launched as the Gray Druid Moose Mount, which players suspected was a placeholder, and it now goes by Mossmane Groverunner.", "Since the Hyjal nerfs, more guilds are taking down the Wild King, and a few lucky groups have already seen the mount drop. Good luck on your next kill." },
+      bullets = {},
+      sources = {
+        {
+          name = "Wowhead",
+          url = "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
+        },
+      },
+      images = {
+        {
+          file = "news\\se9508dae3f-1",
+          credit = "Wowhead",
+        },
+        {
+          file = "news\\se9508dae3f-2",
+          credit = "Wowhead",
+          caption = "Mossmane Groverunner",
+        },
+      },
+    },
     {
       id = "s7adf3739dc",
       time = 1797908296,
@@ -187,219 +364,6 @@ AzerothAfterDarkNews = {
         },
         {
           file = "news\\se3eb321b40-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sc140ffeee8",
-      time = 1797707874,
-      category = "News",
-      headline = "Greathelm of the Colossus makes you 10% bigger and reach farther",
-      dek = "A Hyjal Summit plate helm adds a yard of melee range and literally grows your character, worth a look for melee raiders.",
-      body = { "Players have found a fun quirk on the Greathelm of the Colossus, an epic plate helmet added in 1.60.1 and exclusive to Forever. It drops from Vaelorian of the Time-Lost Battalion in Hyjal Summit.", "Beyond +1 yard of melee range and +1% hit chance, wearing it makes your character 10% larger. Many see it as a wink at retail's Colossus Warrior hero talents, which also grow your character, though Blizzard has not confirmed any link. It even stacks with Winterfall Firewater if you want to tower over the raid." },
-      bullets = { "Drops from Vaelorian, Time-Lost Battalion, in Hyjal Summit.", "Effects: +1 yard melee attack range and +1% hit chance.", "Equipping it increases character size by 10%, and it stacks with Winterfall Firewater." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-can-become-colossal-with-this-new-warrior-helmet/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sc140ffeee8-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "sc088e17944",
-      time = 1797645169,
-      category = "Hotfixes",
-      headline = "December 18 hotfixes: camping buffs stick, missing riding fixed",
-      dek = "Campfire buffs no longer vanish when a class buff lands, and Paladins and Warlocks short on riding can get it free tonight.",
-      body = { "The last hotfix batch of the week is live, and the headline change is one campers asked for. A Camping buff no longer falls off when a similar buff lands on you. It just drops to zero while the other buff is up, then switches back on once that buff expires or is cancelled.", "Blizzard's example: a Paladin's Blessing of Wisdom on top of Mana Well sets Mana Well to 0 mp5 until the Blessing goes away, and that holds for any rank of Blessing, even a weaker one.", "Paladins and Warlocks who finished the level 40 class quest but never got apprentice riding can now grab the training free from their class NPCs. Sonya Darkhallow raiders also get two fixes, including a Cache of the Wardens that finally opens for everyone." },
-      bullets = { "Camping: Camping buffs now stay when a similar buff lands, sitting at 0 and resuming when it ends.", "Warrior: Iron Will now correctly reduces fear and stun effects.", "Blackmaw Hold: Several party members can now loot the quest item for The Reliquary of Tyr.", "Gadgetzan: Player spells should no longer act erratically while in town.", "Maraudon: Shadowshard Fragments now drop for every member of the group.", "Barrow Deeps, Sonya Darkhallow: Players no longer get stuck in combat inside the Seat of the Raven.", "Barrow Deeps, Sonya Darkhallow: Cache of the Wardens spawns unlocked and is lootable by everyone in the fight.", "Holidays: Winter Wonderform works again in Powderfuse Port, so you can turn into a winter helper.", "Items: Some creature-specific Attack Power set bonuses now also apply to Ranged Attack Power.", "Mounts: Paladins and Warlocks missing apprentice riding after the level 40 class quest can get it free.", "Mounts: Ask Danitha Morr, Lord Grayson Shadowbreaker, Zevrost or Ursula Deline for the free training." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/campfire-dungeon-raid-fixes-wow-forever-hotfixes-december-18th/",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/camping-buffs-improved-no-longer-get-cancelled-by-more-powerful-buff/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
-        },
-        {
-          name = "Blizzard",
-          url = "https://worldofwarcraft.blizzard.com/en-us/news/24315281",
-        },
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/raid-nerfs-class-tuning-herbalism-buffs-wow-forever-weekly-hotfix-summary-december-15-21/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sc088e17944-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\sc088e17944-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sc088e17944-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "se73a9d8aa8",
-      time = 1797643931,
-      category = "News",
-      headline = "Forever team says the flood of daily changes won't be the norm",
-      dek = "After a month of near-daily tuning, Blizzard says the pace will calm down, with talk of future content coming in the new year.",
-      body = { "If it has felt like the game changed under your feet every time you logged in, Blizzard agrees. In a short letter, the Forever team said the size and frequency of changes over the past month are not how things will run going forward.", "The reasoning: lots of fresh data came in as players hit new content, and the team wanted to fix problems decisively while most people are still leveling and gearing.", "The letter closes with thanks to the community and a promise to talk more in the new year about plans for future content, systems and other topics Forever players care about." },
-      bullets = { "The pace of the past month is not meant to be the usual cadence.", "Big early fixes were aimed at players still leveling and gearing.", "More on future content and systems is promised for the new year." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/a-letter-from-the-wow-forever-team-fewer-changes-will-be-the-norm/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
-        },
-      },
-      images = {
-        {
-          file = "news\\se73a9d8aa8-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\se73a9d8aa8-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s235d618eeb",
-      time = 1797632131,
-      category = "News",
-      headline = "Barrow Deeps loot list grows: Felbrand, Umbrinoth tusks and more",
-      dek = "A fresh batch of raid drops has surfaced, including healer legs that double healing power if you hold still for 5 seconds.",
-      body = { "More Barrow Deeps loot has been spotted on live servers, and a few pieces have some odd tricks. Legwraps of Gathering Flame double your healing power once you stay put for 5 seconds, so happy campers among healers may love them.", "Felbrand is a healer item that trades away spirit for crit, haste and a big chunk of healing power. The Left Tusk of Umbrinoth trinket brings passive hit rating plus heavy damage against demons.", "Items only show up once they drop at least once on live, so expect the list to keep growing as more raids clear." },
-      bullets = { "Weapons: Drazhuul, Harvester of Empires, Felbrand and Quel'Shalla, the Perfect Darkness.", "Trinkets: Left and Right Tusk of Umbrinoth.", "Legwraps of Gathering Flame: double healing power after 5 seconds without moving.", "New armor spans cloth, leather, mail and plate, plus the Drape of the Black March cloak." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
-        },
-      },
-      images = {
-        {
-          file = "news\\s235d618eeb-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "se8464f30f2",
-      time = 1797620988,
-      category = "News",
-      headline = "NA Auction House went dark across rulesets, now back up",
-      dek = "North American players briefly couldn't buy or sell on the Auction House; the outage has since been marked fixed.",
-      body = { "North American Auction Houses suddenly shut down on Thursday, with players on several rulesets reporting they could not buy or sell anything.", "No explanation was posted at the time, and the issue has since been reported as fixed. If a listing or purchase failed during the outage, it is worth checking your mailbox and trying again." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\se8464f30f2-1",
-          credit = "Wowhead",
-        },
-        {
-          file = "news\\se8464f30f2-2",
-          credit = "Wowhead",
-          caption = "AH Down",
-        },
-      },
-    },
-    {
-      id = "s5d43b7d171",
-      time = 1797609205,
-      category = "Hotfixes",
-      headline = "Elder Minderel's Hyjal nerfs were missing at first, now fixed",
-      dek = "The Hyjal Summit boss kept full health and damage after the big nerf pass, making it far harder than the rest of the raid until a fix.",
-      body = { "When the big Hyjal Summit nerfs went out, Elder Minderel somehow skipped the line. Logs showed the boss and its adds with the same health and timers as before, from Ala'ro to the Druids of the Claw.", "That left Minderel much tougher than most of the raid. Hotfixes pushed Thursday morning Pacific time appear to have sorted it, and the planned changes are now reported as fixed." },
-      bullets = { "Elder Minderel and Ala'ro: health reduced 20%.", "Moonfire periodic damage down 35%, Enfeeble damage down 35%.", "Wither and Bloom now hit 4 targets instead of 5.", "Huntress Glaives now jump to 2 targets instead of 4." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
-        },
-      },
-      images = {
-        {
-          file = "news\\s5d43b7d171-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s06d48b4925",
-      time = 1797606000,
-      category = "Community",
-      headline = "PULL 10 podcast digs into Warcraft Logs and Forever's first raid week",
-      dek = "Warcraft Logs' Vel and Emallson talk parses, rankings and what week one of Forever raiding looked like in the data.",
-      body = { "Episode 13 of Wowhead's PULL 10 podcast brings on Vel and Emallson from Warcraft Logs and Archon for a look at how parsing and rankings shape the way people play.", "They cover how new raids get handled, spotting cheated logs and whether tier lists create the meta. The back half breaks down Forever's first raid week, upcoming nerfs, class balance, itemization and the Hardcore announcement." },
-      bullets = {},
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384286/everything-about-warcraft-logs-the-pull-10-podcast-featuring-vel-and-emallson",
-        },
-      },
-      images = {
-        {
-          file = "news\\s06d48b4925-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sec15292df5",
-      time = 1797591735,
-      category = "News",
-      headline = "Wild King's Gray Druid Moose was BoE, now hotfixed to BoP",
-      dek = "Lucky early looters reportedly sold the rare mount for around 15,000 gold before Blizzard quietly locked it down.",
-      body = { "One of Hyjal Summit's flashier drops is the Gray Druid Moose, a rare mount from The Wild King. For a short while it was Bind on Equip, which meant the lucky few could trade it or list it on the Auction House.", "Icy Veins reports listings went for around 15,000 gold. Reports now say Blizzard has quietly hotfixed the moose to Bind on Pickup, so from here on you will need to win it yourself. Anyone who sold one early walked away with a very nice payday." },
-      bullets = { "Gray Druid Moose: a rare mount drop from The Wild King in Hyjal Summit.", "It was Bind on Equip and reportedly sold for around 15,000 gold.", "Now reported to be Bind on Pickup after a quiet hotfix." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-found-a-very-expensive-moose-but-was-it-a-mistake/",
-        },
-      },
-      images = {
-        {
-          file = "news\\sec15292df5-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sec15292df5-2",
           credit = "Icy Veins",
         },
       },
