@@ -1,9 +1,30 @@
--- Azeroth After Dark news edition 2026-12-23. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-24. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1798063203,
-  edition = "2026-12-23",
+  generated = 1798149647,
+  edition = "2026-12-24",
   stories = {
+    {
+      id = "s05d3745d9d",
+      time = 1798138691,
+      category = "Guides",
+      headline = "Zul'Farrak is the new go-to solo gold farm after the Tribute nerf",
+      dek = "With Rogue Dire Maul Tribute runs harder after the Cho'Rush change, solo farmers are heading to Tanaris for vendor loot gold.",
+      body = { "The latest hotfixes made Dire Maul Tribute a lot harder for solo Rogues, and farmers have packed up and moved to Tanaris. Zul'Farrak, a gold farm since the vanilla days and a Mage favorite, is busy again. Its big draw is that the money comes from selling boss loot to vendors, so a swing in Auction House prices won't hurt you.", "The simplest route is the wall jump to the graves. Skip the trash, head to Witch Doctor Zum'rah's room and click the grave mounds to spawn non-elite trolls you can gather up and burn down. Then kill Zum'rah or reset and run it again. It pays little, but it's good practice for AoE pulls.", "The better earner is a boss loop: Antu'sul, Zum'rah, Ruuzlu, Chief Ukorz Sandscalp, Hydromancer Velratha and Gahz'rilla. You need a level 60 who can solo all of them, plus the Mallet of Zul'Farrak to summon Gahz'rilla. Bring a mount for the walk between bosses. Players report about 40 to 60 gold an hour depending on class and route." },
+      bullets = { "Instance cap: Blizzard limits you to 5 dungeon entries per hour, so plan your resets.", "Graves route: wall jump past the mobs to Zum'rah's room and AoE the non-elite trolls.", "Boss route: six bosses for a solo level 60, and Gahz'rilla needs the Mallet of Zul'Farrak.", "Reported earnings: about 40 to 60 gold per hour." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-flocking-to-zulfarrak-after-another-major-gold-farm-nerf/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s05d3745d9d-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "sa7c208078f",
       time = 1797973507,
@@ -135,6 +156,27 @@ AzerothAfterDarkNews = {
       images = {
         {
           file = "news\\s0b9f656fc9-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
+      id = "s4340fc8d36",
+      time = 1797961864,
+      category = "Hotfixes",
+      headline = "Nythus nerf backfired: Crushing Brambles hit 35% harder until revert",
+      dek = "The Hyjal Summit change meant to soften Nythus made one ability hurt more. That part is gone, but the rest of the nerfs stay.",
+      body = { "Blizzard's December 16 raid nerfs were supposed to make Nythus the Dreambound in Hyjal Summit easier, and one line said Crushing Brambles would deal 10% less damage. Raiders saw the opposite. Combat logs shared by the community showed each tick going from 1,203 to 1,624 damage, about 35% more.", "On December 17 Blizzard pulled that one change, saying it didn't work as intended. Crushing Brambles damage is back where it started, and every other Nythus nerf is still live, so the fight is easier than it was before the patch. If your group wiped to Brambles that week, it wasn't just you." },
+      bullets = { "Nythus: Crushing Brambles damage change reverted to the original values on December 17.", "Nythus: Boss health still down 20%.", "Nythus: Melee damage still down 25%.", "Nythus: Rootbound Agony and Emerald Lightning damage still down 40%.", "Nythus: Crushing Brambles health still down 30%, and they can no longer be stunned." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-catch-a-problem-with-blizzards-latest-raid-nerfs/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s4340fc8d36-1",
           credit = "Icy Veins",
         },
       },
@@ -310,60 +352,6 @@ AzerothAfterDarkNews = {
         },
         {
           file = "news\\se53889c5d2-2",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s7ace7454a8",
-      time = 1797796448,
-      category = "Guides",
-      headline = "Umbrinoth skips the raid nerfs: how to beat the secret ninth boss",
-      dek = "Barrow Deeps' hidden Pit Lord stays at full strength on purpose, so here is what your raid needs to know before pulling.",
-      body = { "While Blizzard trims health and damage on the eight regular bosses of Barrow Deeps and Hyjal Summit, Umbrinoth is left alone. The optional ninth boss is meant to stay a real challenge, and raid logs put his enrage at about 8 minutes 30 seconds.", "Infernal Slash splits Fire damage across players in front of him and leaves them taking 50% more from the next one for 20 seconds, so rotate two soak groups. Mark of Doom kills in 10 seconds unless dispelled, and the dispel explodes within 3 yards, so step out first.", "Mark of Chaos drops Legion Flames and then an Infernal, so take it to the room's edge. Dodge Rain of Chaos fast. Nether Tears open at 80, 60, 40 and 20%: Fel Imps, an Enraged Felguard to chain stun, then four Felhunters.", "At 20% he gains Might of the Legion and every add type returns at once. Successful guilds ignore that last wave and dump saved cooldowns and Goblin Sapper Charges into the boss." },
-      bullets = { "Infernal Slash: alternate two soak groups to dodge the 50% damage taken debuff.", "Mark of Doom: move away from the raid before the dispel, it explodes within 3 yards.", "Nether Tears at 80, 60, 40 and 20% health, with all adds together in the last wave.", "Enrage lands around 8 minutes 30 seconds, so save cooldowns for the final 20% burn." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/blizzard-wont-nerf-wow-forevers-secret-boss-heres-how-to-beat-umbrinoth/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s7ace7454a8-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s7ace7454a8-2",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\s7ace7454a8-3",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "se3eb321b40",
-      time = 1797710006,
-      category = "Guides",
-      headline = "Arathi Highlands elementals: four camps for Fire, Earth, Air, Water",
-      dek = "A low-level gold loop through Arathi's Circles of Binding nets all four elemental reagents that sell well on the Auction House.",
-      body = { "Looking for gold on an alt? Arathi Highlands hides four elemental camps at its Circles of Binding, each dropping a different reagent: Elemental Fire, Earth, Air and Water. All four are used in plenty of recipes and tend to sell in bulk.", "Run the loop between the camps or park at one. The elementals are level 38 and up, so be close to that level. Expect company, since this is a well-known farming zone and every layer will have competition." },
-      bullets = { "Elemental Fire: Circle of West Binding, /way 25,30.", "Elemental Earth: Circle of Inner Binding, /way 36,58.", "Elemental Air: Circle of Outer Binding, /way 52,50.", "Elemental Water: Circle of East Binding, /way 66,29." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/this-low-level-gold-farm-can-be-easy-to-miss-in-arathi-highlands/",
-        },
-      },
-      images = {
-        {
-          file = "news\\se3eb321b40-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\se3eb321b40-2",
           credit = "Icy Veins",
         },
       },
