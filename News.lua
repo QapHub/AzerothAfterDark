@@ -1,9 +1,30 @@
--- Azeroth After Dark news edition 2026-12-24. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-26. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1798149647,
-  edition = "2026-12-24",
+  generated = 1798324400,
+  edition = "2026-12-26",
   stories = {
+    {
+      id = "se038b0e394",
+      time = 1798301058,
+      category = "Guides",
+      headline = "Finish your Tier 1 quests to summon a Paladin ally against Umbrinoth",
+      dek = "Ravenlock's War Horn calls Loren Ravenlock into the fight, which players think trims about 30 seconds off a kill that races the enrage.",
+      body = { "Umbrinoth, the secret challenge boss at the end of Barrow Deeps, is a real wall, and raids are hunting for any edge. One of them comes from Loren Ravenlock in Hyjal: finish every one of his Tier 1 quests and his final quest rewards a trinket called Ravenlock's War Horn.", "The catch is that you need all six tier token quests done, each of which means running dungeons and bringing him relics. Tier pieces made through the crafted Artisan sets do not count toward it.", "Use the horn once Umbrinoth is in combat and Ravenlock joins the fight. He only hits the boss, adds roughly 200 DPS with melee and Crusader Strike, and about once a minute grants nearby players 10% Haste for 15 seconds. He heals himself with Holy Light, but he is no tank.", "Players estimate he shaves around 30 seconds off the fight, and with many kills landing close to the 8 minute 30 second enrage, that can be the difference. Logs show you can summon him after the pull, so you do not need the trinket equipped the moment you engage." },
+      bullets = { "Reward: Ravenlock's War Horn, from Loren Ravenlock's final quest in Hyjal.", "Requires all 6 Tier 1 token quests; crafted Artisan pieces do not count.", "Ally adds about 200 DPS and hits only Umbrinoth, never the adds.", "Aura of Zeal: 10% Haste for 15 seconds, about once a minute." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/you-can-call-in-a-paladin-to-help-kill-umbrinoth-in-wow-forever/",
+        },
+      },
+      images = {
+        {
+          file = "news\\se038b0e394-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "s05d3745d9d",
       time = 1798138691,
@@ -120,6 +141,35 @@ AzerothAfterDarkNews = {
           file = "news\\s7b77c50804-3",
           credit = "Icy Veins",
           caption = "All percentiles data by Warcraft Logs",
+        },
+      },
+    },
+    {
+      id = "s4fde978475",
+      time = 1797964832,
+      category = "Community",
+      headline = "Raid consumable costs still sting despite Blizzard's elixir and nerf fixes",
+      dek = "Longer elixirs, cheaper recipes and boss nerfs have not ended the grumbling over how much gold a raid night burns in Forever.",
+      body = { "Gearing up for Hyjal Summit and Barrow Deeps has turned into a serious gold sink, and the debate has not cooled. Players report spending hundreds of gold before progression nights, with costs climbing when wipes force everyone to re-flask and re-buff. One player said nearly 359 gold went into a single three-hour session.", "Blizzard has stepped in twice. On December 11 it stretched 30-minute elixirs to 60 minutes and trimmed herb costs on several Alchemy recipes. A December 16 forum post followed with raid boss nerfs aimed at fewer expensive wipes.", "Game Director Josh Greenfield has also weighed in, suggesting guilds do not need every recommended consumable on every attempt and can save the pricey setup for real kill tries. Whether more economic changes are coming is still an open question." },
+      bullets = { "December 11: 30-minute elixirs now last 60 minutes.", "December 11: herb costs reduced on several Alchemy recipes.", "December 16: raid bosses nerfed to cut down on costly wipes." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-still-worried-about-raid-costs-after-blizzards-consumable-changes/",
+        },
+      },
+      images = {
+        {
+          file = "news\\s4fde978475-1",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s4fde978475-2",
+          credit = "Icy Veins",
+        },
+        {
+          file = "news\\s4fde978475-3",
+          credit = "Icy Veins",
         },
       },
     },
@@ -312,47 +362,6 @@ AzerothAfterDarkNews = {
         {
           file = "news\\s6a8c0c8a4c-1",
           credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s2b9dc7fc20",
-      time = 1797865200,
-      category = "Guides",
-      headline = "Tier 1 tokens: which bosses drop them and which dungeons you need",
-      dek = "Each Tier 1 token needs a quest and a dungeon run before it becomes gear, so know your route before loot night.",
-      body = { "Forever spreads six Tier 1 tokens across all three raids, so a full set means raiding Onyxia, Hyjal Summit and Barrow Deeps. Tokens are shared by class groups, listed below.", "A token is not an instant upgrade. Take it to Loren Ravenlock for a quest that sends you through a dungeon, and you get your tier piece when it is done.", "Helm drops from Onyxia and needs UBRS. Shoulders come from Kathris in Hyjal Summit and need Stratholme. Chest drops from the Wild King and needs Shaper's Terrace. Boots come from Tracker Chillwind and need Scholomance.", "In Barrow Deeps, Gloves drop from Ravus and Darlissa and need Dire Maul West, and Legs drop from Sonya Darkhallow and need a Dire Maul Tribute run. None of the six require Blackmaw Hold." },
-      bullets = { "Harbinger tokens: Warrior, Shaman, Warlock.", "Sentinel tokens: Paladin, Rogue, Priest.", "Warden tokens: Hunter, Mage, Druid.", "Turn tokens in to Loren Ravenlock to start the dungeon quest." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons",
-        },
-      },
-      images = {},
-    },
-    {
-      id = "se53889c5d2",
-      time = 1797798159,
-      category = "Community",
-      headline = "Hardcore worries grow before Feb 4: layer swaps, respawns, leashing",
-      dek = "One-life players fear deaths they cannot control, and Blizzard has not yet addressed layering, so tread carefully when it opens.",
-      body = { "The Hardcore ruleset is still weeks away, but players are already uneasy. Reddit threads point to fast respawns, mob packs that latch onto nearby players when someone flees a cave, and layer swaps in the middle of combat as risks that could end a character through no fault of the player.", "Blizzard has not spoken to the layering worries directly. Its Hardcore overview does change PvP: attacking a player no longer flags you automatically, and you must type /pvp to opt in. Hitting an enemy faction NPC still flags you, so stay away from their towns. A Duel to the Death, started with /makgora, is in too." },
-      bullets = { "Hardcore: type /pvp to flag; attacking a player no longer flags you automatically.", "Hardcore: attacking an enemy faction NPC still flags you for PvP.", "Hardcore: /makgora starts a Duel to the Death." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-fear-hardcore-mode-could-be-a-disaster-before-it-even-launches/",
-        },
-      },
-      images = {
-        {
-          file = "news\\se53889c5d2-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\se53889c5d2-2",
-          credit = "Icy Veins",
         },
       },
     },
