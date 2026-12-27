@@ -1,8 +1,8 @@
--- Azeroth After Dark news edition 2026-12-26. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-27. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1798324400,
-  edition = "2026-12-26",
+  generated = 1798408804,
+  edition = "2026-12-27",
   stories = {
     {
       id = "se038b0e394",
@@ -274,6 +274,27 @@ AzerothAfterDarkNews = {
       },
     },
     {
+      id = "secd47355a2",
+      time = 1797929444,
+      category = "Hotfixes",
+      headline = "Weekly hotfix roundup: big raid nerfs, healer buffs and double herbs",
+      dek = "Barrow Deeps got easier, Paladin, Priest and Shaman healers got stronger, and herb nodes now give twice the haul.",
+      body = { "Icy Veins rounded up the Forever hotfixes from December 15 to 21, and it was a heavy week. Raid tuning dominated, with nerfs reaching nearly every boss and trash pack in the Barrow Deeps, from Chillhowl to Khalith the Dreadspinner and Broodweaver Arrax.", "Healers were the big class winners early in the week. Holy Paladins, Discipline-minded Priests and Restoration Shamans all picked up stronger heals and cheaper mana costs, while Arms and Fury Warriors got reworked Spearing Strike, Mortal Strike and Enrage behavior. A few Mage and Warlock fixes landed too.", "Camping got a quality-of-life fix: your camp buff no longer drops when a similar buff lands on you. It simply goes quiet and comes back once the other buff ends. Leader of the Pack and Moonkin Aura also stop stacking with the Camp Chair buff.", "Gatherers, take note: regular herbs now drop twice as much, though special resources are excluded, and Black Lotus shows up more often. Dungeon fixes include group-wide Shadowshard Fragments in Maraudon, shareable quest loot in Blackmaw Hold, and calmer spell behavior in Gadgetzan." },
+      bullets = { "Paladin: Holy Shock base healing doubled, and Oath of Light no longer costs mana.", "Paladin: Infusion of Light now cuts Holy Light cast time by 1 second for its full 15 seconds.", "Priest: Penance base healing doubled; Soul Warding now cuts Power Word: Shield mana cost by 60% (was 15%).", "Shaman: Riptide cooldown down to 8 seconds (was 12), and it now ticks once on application.", "Shaman: Mana Tide Totem grants 25% more mana; Tidal Focus healing discount raised to up to 10%.", "Warrior: Mortal Strike now deals 150% weapon damage (was 100%).", "Warrior: Spearing Strike now generates 15 Rage instead of costing it, on a 15 second cooldown (was 20).", "Camping: camp buffs now pause instead of vanishing when a similar buff, like Blessing of Wisdom, is applied.", "Barrow Deeps: trash health cut 15% and melee damage 10%; Crystal Revenants now immune to crowd control.", "Barrow Deeps: dead players can ask a ghostly Fallen Warden to move their spirit to the Mount Hyjal entrance.", "Chillhowl: health down 14%, melee damage down 10%, and Blizzard damage down 20%.", "Herbalism: herbs now drop double, excluding special resources, and Black Lotus drop rates were raised." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/raid-nerfs-class-tuning-herbalism-buffs-wow-forever-weekly-hotfix-summary-december-15-21/",
+        },
+      },
+      images = {
+        {
+          file = "news\\secd47355a2-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
+    {
       id = "s7adf3739dc",
       time = 1797908296,
       category = "Hotfixes",
@@ -340,27 +361,6 @@ AzerothAfterDarkNews = {
         },
         {
           file = "news\\sb427b9cdaf-2",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "s6a8c0c8a4c",
-      time = 1797877139,
-      category = "News",
-      headline = "Blizzard again says no WoW Token or boosts are planned for Forever",
-      dek = "Rumors said a token was coming after a datamine, but developers say it is still not planned, so your gold stays earned the hard way.",
-      body = { "Social media lit up recently with claims that a WoW Token in Forever's game files proved one was on the way. Blizzard developers stepped in on X to say it is still not planned, repeating what was said at BlizzCon: Forever is about the journey, with no token and no boosts.", "The token entries are not new. Both versions, one tied to the Auction House and one not, have sat in the database since the very first Forever build. Shared files across WoW versions are normal, and datamined content often never reaches live servers." },
-      bullets = { "Both WoW Token entries date back to the first Forever build, 1.60.1.69876.", "No new token was added in the latest build.", "Live Forever is on build 1.60.1.71542; the PTR is on 1.60.2.71567." },
-      sources = {
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever",
-        },
-      },
-      images = {
-        {
-          file = "news\\s6a8c0c8a4c-1",
           credit = "Wowhead",
         },
       },
