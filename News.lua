@@ -1,8 +1,8 @@
--- Azeroth After Dark news edition 2026-12-27. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-28. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1798408804,
-  edition = "2026-12-27",
+  generated = 1798495204,
+  edition = "2026-12-28",
   stories = {
     {
       id = "se038b0e394",
@@ -332,35 +332,6 @@ AzerothAfterDarkNews = {
       images = {
         {
           file = "news\\sfd206f2599-1",
-          credit = "Wowhead",
-        },
-      },
-    },
-    {
-      id = "sb427b9cdaf",
-      time = 1797880114,
-      category = "Hotfixes",
-      headline = "Mages get 9 to 19% Fire and Arcane damage buffs with weekly reset",
-      dek = "Playing a Mage tonight? Your Fireballs, Pyroblasts and Arcane spells hit harder once your region's weekly maintenance wraps up.",
-      body = { "Good news for the blue robes. Blizzard is pushing a round of Mage damage buffs with the December 22 weekly maintenance in each region, touching seven Fire and Arcane spells. The boosts run from 9% on Fire Blast up to 19% on Arcane Wrath.", "Blizzard says the changes are based on early performance data and that it will keep watching class numbers. More class tuning is expected in January once the team sees how these buffs land. Nothing to do on your end: log in after maintenance and the new numbers are live." },
-      bullets = { "Mage: Pyroblast direct impact damage raised 11%.", "Mage: Fire Blast base damage raised 9%.", "Mage: Fireball direct impact damage raised 13%.", "Mage: Scorch damage raised 12%.", "Mage: Arcane Missiles damage raised 13%.", "Mage: Arcane Blast damage raised 14%.", "Mage: Arcane Wrath damage raised 19%." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/mage-tuning-coming-december-22nd/",
-        },
-        {
-          name = "Wowhead",
-          url = "https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset",
-        },
-      },
-      images = {
-        {
-          file = "news\\sb427b9cdaf-1",
-          credit = "Icy Veins",
-        },
-        {
-          file = "news\\sb427b9cdaf-2",
           credit = "Wowhead",
         },
       },
