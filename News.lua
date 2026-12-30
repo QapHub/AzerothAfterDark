@@ -1,9 +1,30 @@
--- Azeroth After Dark news edition 2026-12-29. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-30. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1798583432,
-  edition = "2026-12-29",
+  generated = 1798646753,
+  edition = "2026-12-30",
   stories = {
+    {
+      id = "scc32c1aaa8",
+      time = 1798575162,
+      category = "Guides",
+      headline = "Arcanum enchants: the level 60 helm and leg upgrade many forget",
+      dek = "Librams from level 55+ mobs unlock some of the best helm and leg enchants in Forever, if you gather the materials first.",
+      body = { "Hitting 60 in Forever and polishing your gear? Icy Veins points to Arcanums, a set of helm and leg enchants plenty of players overlook. It all starts with Librams, rare drops from level 55 and up mobs. They are not bound, so you can also buy or sell them on the Auction House. Each Libram opens a quest asking for materials from around the world.", "The Dire Maul set is turned in to Lorekeeper Lydros in the Dire Maul Library. You first need the Feralas quest Elven Legends, plus a way into the Library, such as the Crescent Key from Dire Maul East. Expect to bring a Pristine Black Diamond, Large Brilliant Shards and a special item from a dungeon or the open world.", "The Burning Steppes set goes to Mathredis Firestar in Flame Crest. There is no prerequisite chain, but he only offers a quest when the matching Libram is in your bags, and each one costs 30 gold plus a Black Diamond. Until Zul'Gurub or similar content shows up, these are mostly the best helm and leg enchants you can get." },
+      bullets = { "Arcanum of Focus: +8 spell damage and healing, needs 2 Skin of Shadow from Scholomance.", "Dire Maul also offers Arcanum of Protection (+1% dodge) and Arcanum of Rapidity (+1% haste).", "Lesser Arcanums: +150 health, +150 mana, +125 armor, +20 fire resistance or +8 primary stat.", "Burning Steppes materials come from Blackrock Depths, Un'Goro crystals, Felwood plants and Blasted Lands." },
+      sources = {
+        {
+          name = "Icy Veins",
+          url = "https://www.icy-veins.com/wow-forever/news/this-forgotten-wow-forever-enchant-can-power-up-your-helm-and-legs/",
+        },
+      },
+      images = {
+        {
+          file = "news\\scc32c1aaa8-1",
+          credit = "Icy Veins",
+        },
+      },
+    },
     {
       id = "sa020fca255",
       time = 1798564563,
