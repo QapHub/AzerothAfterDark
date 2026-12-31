@@ -1,8 +1,8 @@
--- Azeroth After Dark news edition 2026-12-30. Written by the After Dark newsroom (tools/addon-news.mjs in
+-- Azeroth After Dark news edition 2026-12-31. Written by the After Dark newsroom (tools/addon-news.mjs in
 -- the show's app); replaced with every addon update. Don't edit by hand.
 AzerothAfterDarkNews = {
-  generated = 1798646753,
-  edition = "2026-12-30",
+  generated = 1798754404,
+  edition = "2026-12-31",
   stories = {
     {
       id = "scc32c1aaa8",
@@ -73,27 +73,6 @@ AzerothAfterDarkNews = {
       images = {
         {
           file = "news\\se038b0e394-1",
-          credit = "Icy Veins",
-        },
-      },
-    },
-    {
-      id = "s05d3745d9d",
-      time = 1798138691,
-      category = "Guides",
-      headline = "Zul'Farrak is the new go-to solo gold farm after the Tribute nerf",
-      dek = "With Rogue Dire Maul Tribute runs harder after the Cho'Rush change, solo farmers are heading to Tanaris for vendor loot gold.",
-      body = { "The latest hotfixes made Dire Maul Tribute a lot harder for solo Rogues, and farmers have packed up and moved to Tanaris. Zul'Farrak, a gold farm since the vanilla days and a Mage favorite, is busy again. Its big draw is that the money comes from selling boss loot to vendors, so a swing in Auction House prices won't hurt you.", "The simplest route is the wall jump to the graves. Skip the trash, head to Witch Doctor Zum'rah's room and click the grave mounds to spawn non-elite trolls you can gather up and burn down. Then kill Zum'rah or reset and run it again. It pays little, but it's good practice for AoE pulls.", "The better earner is a boss loop: Antu'sul, Zum'rah, Ruuzlu, Chief Ukorz Sandscalp, Hydromancer Velratha and Gahz'rilla. You need a level 60 who can solo all of them, plus the Mallet of Zul'Farrak to summon Gahz'rilla. Bring a mount for the walk between bosses. Players report about 40 to 60 gold an hour depending on class and route." },
-      bullets = { "Instance cap: Blizzard limits you to 5 dungeon entries per hour, so plan your resets.", "Graves route: wall jump past the mobs to Zum'rah's room and AoE the non-elite trolls.", "Boss route: six bosses for a solo level 60, and Gahz'rilla needs the Mallet of Zul'Farrak.", "Reported earnings: about 40 to 60 gold per hour." },
-      sources = {
-        {
-          name = "Icy Veins",
-          url = "https://www.icy-veins.com/wow-forever/news/wow-forever-players-are-flocking-to-zulfarrak-after-another-major-gold-farm-nerf/",
-        },
-      },
-      images = {
-        {
-          file = "news\\s05d3745d9d-1",
           credit = "Icy Veins",
         },
       },
